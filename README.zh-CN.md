@@ -5,8 +5,8 @@
 <h1 align="center">源点少年 · ArkheCamp</h1>
 
 <p align="center">
-  <strong>面向 AI 与基础商业实操学习的双语教学工作台，支持用 AI 构建、验证与打磨商业项目想法</strong><br />
-  1,060 门官方双语课程（7 大支柱 × 12 大学部）· 9 个零 API 浏览器 AI 实验室 · 2 款互动知识小游戏（Transformer 王国 5 大世界 + 星火字堡 3D）· DeepTutor 双循环 · OpenMAIC 六幕课堂 · 开源共创社区 · 博士背景真人导师后台
+  <strong>面向所有 AI 学习者的开源学习社区，重点服务非专业开发者、跨行业创业者与青少年</strong><br />
+  只有真正的兴趣，才能带你走向更广阔的世界 · 因材施教（1,060+ 双语课程、9 个零 API 实验室、DeepTutor 与 OpenMAIC）· 持续扩充的沉浸式互动学习游戏库（Transformer 王国 2D + 星火字堡 3D 等）· 幕后高校 AI/商业导师与投资机构伙伴支持
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 <p align="center">
   <strong>快速入口：</strong>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN">Transformer 王国大冒险（5 大世界）</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN">星火字堡：移动炉心城堡（3D）</a>（3 幕闯关 + 8 站图鉴，免安装离线 HTML，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/spark-hearth/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/spark-hearth">独立仓库</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>） ·
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN">星火字堡：移动炉心城堡（3D）</a>（手绘 3D 场景、3 页故事导览、手机虚拟摇杆、3 幕闯关 + 8 站图鉴，免安装离线 HTML，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/spark-hearth/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/spark-hearth">独立仓库</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>） ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html">1,060+ 在线课程图谱</a> ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh">产品演示视频</a>
 </p>
@@ -73,21 +73,31 @@
 
 ## 项目简介
 
-源点少年（ArkheCamp）是一套开源的中英双语在线实操教学工作台，帮助学习者掌握 AI 基础原理与入门商业知识，并在动手实践中借助 AI 构建、测试和完善自己的商业项目想法。
+源点少年（ArkheCamp）是一个面向所有 AI 学习者的中英双语开源学习社区与实操工作台。我们重点服务非专业开发者、跨行业创业者与青少年学习者，同时也向各年龄段的成年学习者开放。
 
-在项目制的 AI 与商业入门学习中，常见的问题集中在四处：通用聊天工具直接替学员写完方案，学员缺少独立思考过程；把模拟对话当成真实客户调研，缺少外部买家验证；只记提示词模板而不了解采样、检索与幻觉机制；遇到卡点时无人察觉而中途放弃。ArkheCamp 通过软件侧的规则约束与后台真人导师审阅机制解决这些问题。
+**只有真正的兴趣，才能带你走向更广阔的世界。** 在 AI 每周都在快速迭代的时代，晦涩的专业术语和编程门槛，不该挡住任何人探索、动手和验证想法的脚步。无论你是想真正看懂大模型如何思考、把一个商业念头拿到真实用户面前测试，还是陪伴孩子迈出 AI 实践的第一步，都可以在这里找到顺手的起点。
 
-- **线上教学与博士背景真人导师后台指导**：导师在后台查看学员进度、对话记录与原型作品，按学员按需指派必修/知识/实验课程，针对卡点发送站内指导留言，或进入协作白板与语音房间现场辅导。
-- **服务线上线下结合的 Arkhe Youth 孵化营**：主要面向 9-18 岁青少年的 Arkhe Youth 孵化营（`Track A：9-11 岁`、`Track B：12-15 岁`、`Track C：16-18 岁`），衔接线下实地观察、客户访谈与线上的 AI 实验、沙盒原型构建及导师跟进。
-- **支持成人（18+）远程在线使用**：开放 `1920-2025` 出生年份自助注册，配备 18+ 成人与 OPC 实战课程，可远程用于成人 AI 教学与实践、AI 教育出海、OPC（一人公司）商业辅导与跨境商业咨询。
+### 因材施教：围绕每个人的兴趣、背景与节奏展开学习
 
-在 Arkhe 系列项目中，ArkheCamp 处于商业推演与作品发行之间的教学实践环节：
+每个学习者的年龄、行业背景、好奇心和知识基础都不一样。ArkheCamp 坚持因材施教，根据你的真实起点与掌握进度灵活匹配路径：
+
+- **按兴趣选择自己的入口**：可以直接从互动游戏起步，打开 9 个零 API 浏览器 AI 实验室动手调参，在 7 大支柱 × 12 大学部的 1,060+ 门结构化双语课程里自由挑课，或顺着六站商业验证流程推进真实项目。
+- **DeepTutor 动态记忆与导师定向指派**：DeepTutor 双循环导学系统在后台持续追踪每个概念的掌握度与前置依赖，用引导式提问帮你理清思路（绝不代写方案）。学习者可以自主选修感兴趣的自选课，导师也能针对个人短板在后台定向指派必修课、知识课与实验课。
+- **沉浸式游戏化学习（持续扩充的游戏库）**：通过游戏闯关和动手互动，学习者可以在接触代码和论文之前先建立扎实的 AI 底层直觉。目前社区已上线两款原创免安装互动游戏（2D 五大世界像素闯关《Transformer 王国大冒险》和手绘 3D 炉心城堡冒险《星火字堡：移动炉心城堡》），更多互动学习游戏正在持续研发并陆续加入。
+- **社区幕后的高校导师与投资机构伙伴**：在开源学习社区背后，我们正在持续搭建一支由高校及科研背景的 AI 导师、商业导师与投资机构（VC）伙伴组成的幕后支持团队。团队协作响应学习者需求、辅导项目落地，并为具备潜力的真实创业项目提供成长与资源对接支持。*（开源与服务边界：软件平台、互动学习游戏、浏览器实验室与开源课程均按 `MIT` + `CC-BY-4.0` 协议免费开源；来自导师与投资伙伴团队的一对一咨询、顾问指导、连线会议与深度孵化属于单独的社区/付费服务。）*
+
+### 日常教学与实践场景
+
+- **线上线下结合的 Arkhe Youth 青少年孵化营（9-18 岁）**：覆盖 `Track A：9-11 岁`、`Track B：12-15 岁`、`Track C：16-18 岁`，将线下实地观察、面对面客户访谈与线上的互动学习游戏、AI 原理实验、沙盒原型构建及导师跟进串联起来。
+- **面向成人与跨行业创业者的远程学习（18+）**：开放 `1920-2025` 出生年份自助注册，配备 18+ 成人与 OPC 实战轨道，适用于非技术背景学习者远程学 AI、跨行业创业者打磨想法、AI 教育出海、OPC（一人公司）商业辅导与跨境商业咨询。
+
+在 Arkhe 系列项目中，ArkheCamp 处于商业推演与作品发行之间的开源学习与项目孵化环节：
 
 ```text
 [1] 源策 · ArkheOS      --> 投入前风险推演：多顾问商业评估、否决规则、现金流测算与盲投表决
         |
         v
-[2] 源点少年 · ArkheCamp --> 学习与项目孵化：AI 原理实验、商业验证流程与博士导师后台指导
+[2] 源点少年 · ArkheCamp --> 开源 AI 学习社区：因材施教课程、持续更新的学习游戏、浏览器实验室、商业验证与幕后导师及投资伙伴支持
         |
         v
 [3] 源创 · ArkheCoplay   --> 作品发行与商业化：开发 -> 上架 -> 月度订阅试玩试用 -> 流量共享与流量红利 -> 众创众筹众付 -> IP 打造 -> 跨界联名变现 -> 迭代裂变与新开发者
@@ -124,9 +134,9 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
 
 ---
 
-## 双互动知识小游戏：Transformer 王国大冒险 + 星火字堡（3D）
+## 沉浸式游戏化学习（持续扩充的游戏库）
 
-ArkheCamp 内置两款互补的离线 HTML 互动知识小游戏（均为 `MIT` 协议、零安装、零外部网络请求、中英双语 `zh-CN` / `en`），直接嵌入 AI 原理启蒙馆、1,060 门课程目录与沉浸课堂，也可通过 GitHub Pages 直接打开或在 [Release v1.1.0](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0) 下载离线单文件包。
+学习 AI 底层原理不必从枯燥的代码和论文起步。ArkheCamp 提供沉浸式游戏化学习路径，让你在闯关和动手互动中掌握真实的大模型机制。目前社区已推出两款原创离线 HTML 互动学习游戏（均为 `MIT` 协议、零安装、零外部网络请求、中英双语 `zh-CN` / `en`），**更多互动学习游戏正在持续研发并不断加入**。两款已上线游戏均直接嵌入 AI 原理启蒙馆、1,060 门课程目录与沉浸课堂，可通过 GitHub Pages 在线即玩，或在 [Release v1.1.0](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0) 下载离线单文件包。
 
 ### 游戏 1：Transformer 王国大冒险（2D 16-bit · 5 大世界）
 
@@ -196,33 +206,35 @@ ArkheCamp 内置两款互补的离线 HTML 互动知识小游戏（均为 `MIT` 
   </tr>
 </table>
 
-### 游戏 2：《星火字堡：移动炉心城堡》（3D Three.js · 3 幕闯关 + 8 站图鉴 · MIT）
+### 游戏 2：《星火字堡：移动炉心城堡》（手绘 3D Three.js · 3 幕闯关 + 8 站图鉴 · MIT）
 
-**《星火字堡：移动炉心城堡》**（*Spark Hearth: Moving Word-Castle*）与《Transformer 王国大冒险》分关深挖互补：学习者驾驶一座能行走也能展翼飞行的 3D 炉心城堡，在 3 幕递进剧情与 8 站交互式大模型原理图鉴中走完从分词到多词续写的完整链路。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/spark-hearth/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/spark-hearth)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [直达 8 站图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN)）。
+**《星火字堡：移动炉心城堡》**（*Spark Hearth: Moving Word-Castle*）采用手绘质感 3D 场景，配有开场 3 页故事导览、手机端虚拟摇杆操作、3 幕递进剧情与 8 站交互式大模型原理图鉴。学习者驾驶一座能行走也能展翼飞行的 3D 炉心城堡，走完从分词到多词续写的完整链路。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/spark-hearth/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/spark-hearth)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [直达 8 站图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN)）。
 
-三幕剧情与交互实验分工清晰：
+故事导览、三幕剧情与交互实验分工清晰：
+- **开场 3 页互动故事导览**：进入第 1 幕前配有 1 分钟图文故事引导，让零基础学习者、非技术背景读者和青少年迅速理解字堡世界的核心机制。
 - **第 1 幕 · 饥饿的城堡（`?chapter=1`）**：以单句（`城堡 饿 了，它 想 吃 [星火]。` / `Castle is hungry now, it wants to eat [Sparks].`）串联门牌号**位置编码**、金色香味丝带**自注意力**、中央锅炉房独立提炼（**FFN**）、楼体外露钢梁（**残差连接**）、3 层楼体堆叠与暮色云海 **Softmax 概率星环**。
 - **第 2 幕 · 真假苹果大迷案（`?chapter=2`）**：围绕一词多义语境（`咬一口 红苹果 很甜，再打开 苹果 去拍照 -> [手机]`）加入可开关的**位置编码打乱**实验（直观演示撤掉门牌号后的语序碰撞），并在后文位置升起**因果遮罩未来迷雾墙**，让前面的词元无法偷看尚未出现的词。
 - **第 3 幕 · 失控的炉温与接力长句（`?chapter=3`）**：开局炉温过热至 `T=1.8`，候选概率被拉平并在云海触发幻觉；旋动界面上的**实时炉温旋钮**降回 `T=0.7` 后，概率星环重新聚焦到正确词元（`宇航员 登上 月球，抬头 看见 闪亮 -> [地球]`），抵达极光终章后可点击**自回归接力**，把刚生成的词拼回句尾继续下一轮预测。
 - **8 站交互式大模型原理图鉴（`?codex=1`）与故事/专业双模式**：内置 8 个可动手小实验（切词与编号、词向量语义地图、位置编码、自注意力权重、因果遮罩迷雾墙、锅炉 FFN 与残差 `+x`、炉温 `T` 与 `Top-p` 抽词、自回归接力），并支持一键切换儿童故事口吻与工程专业术语。
 
-整套 3 幕 3D 关卡与 8 站图鉴打包为 `885.8 KiB` 单个离线 HTML 文件，内嵌 `MIT` 许可的 `Three.js r187`，运行全程零外部网络请求，支持中英双语即时切换（`zh-CN` / `en`）以及桌面键鼠与 `390×844` 手机触控飞行操作。
+整套手绘 3D 关卡、3 页故事导览与 8 站图鉴打包为 `980.0 KiB` 单个离线 HTML 文件，内嵌 `MIT` 许可的 `Three.js r187`，运行全程零外部网络请求，支持中英双语即时切换（`zh-CN` / `en`）、桌面键鼠控制以及 `390×844` 手机端左手虚拟摇杆与触控飞行操作。
 
 #### 3 幕关卡与 8 站图鉴直达入口
 
 | 章节 / 模式 | 涵盖的核心机制 | 内置直达试玩 |
 | :--- | :--- | :--- |
-| **第 1 幕 · 饥饿的城堡** | 切词与门牌号位置编码、香味丝带自注意力、锅炉房 FFN、残差钢梁与三层叠楼 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=en) |
+| **第 1 幕 · 饥饿的城堡** | 3 页故事导览、切词与门牌号位置编码、香味丝带自注意力、锅炉房 FFN、残差钢梁与三层叠楼 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=en) |
 | **第 2 幕 · 真假苹果大迷案** | 一词多义上下文消歧、位置编码打乱切换、未来迷雾墙因果遮罩 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=en) |
 | **第 3 幕 · 失控的炉温** | 实时炉温旋钮（`T=1.8` 幻觉对比 `T=0.7` 稳态星环）与极光自回归长句接力 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=en) |
 | **8 站互动大模型图鉴** | 8 个可动手原理小实验、炉匠徽章进度与故事/专业双模式切换 | [中文打开](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en) |
 
-#### 双游戏对比：Transformer 王国大冒险 vs 星火字堡（3D）
+#### 已上线游戏对比（更多游戏持续开发中）
 
 | 知识小游戏 | 形态与技术栈 | 单局时长 | 最适合的学习重点 | 在线试玩 |
 | :--- | :--- | :--- | :--- | :--- |
 | **Transformer 王国大冒险** | 2D 16-bit 像素闯关，5 大独立世界（单文件离线 HTML，`MIT`） | 15-30 分钟（分关卡） | 逐项拆解底层机制：BPE 分词与词向量、RoPE 旋转位置编码、多头注意力与因果遮罩、残差/RMSNorm/KV-Cache GQA、温度与 `Top-p` 投机解码 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) |
-| **星火字堡：移动炉心城堡** | 3D 步行与飞行城堡，3 幕剧情 + 8 站互动图鉴（`Three.js r187`，`885.8 KiB` 单文件离线 HTML，`MIT`） | 3-10 分钟（单幕或连闯三幕） | 立体空间前向传播直觉：门牌号与位置打乱、因果遮罩迷雾墙、香味丝带自注意力、锅炉房 FFN、残差钢梁、实时炉温幻觉排险、自回归长句接力与 8 站小实验 | [独立 Demo](https://jiangweiken22-cmd.github.io/spark-hearth/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/spark-hearth) |
+| **星火字堡：移动炉心城堡** | 手绘 3D 步行与飞行城堡，3 页故事导览、手机虚拟摇杆、3 幕剧情 + 8 站互动图鉴（`Three.js r187`，`980.0 KiB` 单文件离线 HTML，`MIT`） | 3-10 分钟（单幕或连闯三幕） | 立体空间前向传播直觉：门牌号与位置打乱、因果遮罩迷雾墙、香味丝带自注意力、锅炉房 FFN、残差钢梁、实时炉温幻觉排险、自回归长句接力与 8 站小实验 | [独立 Demo](https://jiangweiken22-cmd.github.io/spark-hearth/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/spark-hearth) |
+| **更多社区互动学习游戏** | 零安装单文件离线 HTML（`MIT`，中英双语） | 模块化短局 | 持续扩展 Agent 工作流、RAG 检索、后训练对齐与商业建模等游戏化主题 | 正在持续研发并陆续上线 |
 
 #### 3D 实机画面图集
 
@@ -261,9 +273,9 @@ ArkheCamp 内置两款互补的离线 HTML 互动知识小游戏（均为 `MIT` 
 
 ## 核心能力预览卡片
 
-| 全景工作台与双语生态 | 1,060 门全学科课程图谱 | 9 大浏览器实验室与 28 排错靶场 |
+| 核心工作台与双语社区 | 1,060 门全学科课程图谱 | 9 大浏览器实验室与 28 排错靶场 |
 | :---: | :---: | :---: |
-| ![ArkheCamp 全景预览](./docs/media/social-preview-main.png) | ![ArkheCamp 课程图谱预览](./docs/media/social-preview-curriculum.png) | ![ArkheCamp 实验室预览](./docs/media/social-preview-labs.png) |
+| ![ArkheCamp 核心工作台预览](./docs/media/social-preview-main.png) | ![ArkheCamp 课程图谱预览](./docs/media/social-preview-curriculum.png) | ![ArkheCamp 实验室预览](./docs/media/social-preview-labs.png) |
 
 ---
 
@@ -308,7 +320,7 @@ ArkheCamp 内置两款互补的离线 HTML 互动知识小游戏（均为 `MIT` 
 - **Track A（9–11 岁启蒙路线，`12` 节）**：采用适合小学生的日常用语和较大字号排版，避免堆砌成人商业术语，支持语音转文字输入与拍照上传。
 - **Track B（12–15 岁开发路线，`16` 节）**：将 AI 原理实验、沙盒原型构建与线下客户访谈和商业验证串联成完整项目练习。
 - **Adult 18+（成人实战路线，`12` 节）**：面向 `1920–2025` 出生年份开放自助注册，适合成人学习者、教师与独立创业者推进实际商业项目。
-- 每节课包含概念图示、对应实验室入口、3 项实操清单与 3 道过关测验（答对至少 `2/3` 解锁下一课）。
+- 每节课包含概念图示、对应实验室入口、3 项实操清单与 3 道过关测验（答对至少 `2/3` 开启下一课）。
 - **306 份结构化双语材料（`content/`）**：包含 `191` 张知识卡、`42` 节互动讲义（默认开放 `40` 节，另 `2` 节处于 `reviewed` 待导师审定状态）、`28` 个排错靶场（默认开放 `26` 个，另 `2` 个处于 `reviewed` 待导师审定状态）、`12` 套站点模板、`12` 套评分量规、`12` 套引导提示阶梯与 `9` 个访谈陪练角色。
 
 ### 2. 九大浏览器 AI 原理实验室、沙盒造物台、ArkheSim 与排错靶场
@@ -355,26 +367,26 @@ ArkheCamp 内置两款互补的离线 HTML 互动知识小游戏（均为 `MIT` 
 
 ---
 
-## 适用场景与服务说明
+## 开源社区、适用场景与幕后支持体系
 
-### 1. 线上线下结合的 Arkhe Youth 孵化营
+### 1. 开源社区与线上线下结合的 Arkhe Youth 孵化营
 
-ArkheCamp 是 Arkhe Youth 青少年线下线上结合孵化营的核心教学系统：线下营期负责实地观察、小组讨论与面对面用户访谈，线上工作台承接 AI 原理实验、沙盒原型构建、72 小时扫码回执回收与博士导师持续批改指导。
+ArkheCamp 既面向各年龄段的开源社区自学者，也是 Arkhe Youth 青少年线下线上结合孵化营（`9-18 岁`）的核心教学平台。线下营期聚焦实地观察、小组复盘与面对面用户访谈，线上工作台承接因材施教课程、互动学习游戏、浏览器 AI 原理实验、沙盒原型构建、72 小时扫码回执回收与导师持续指导。
 
-### 2. 远程成人教学与商业辅导场景
+### 2. 面向非专业开发者、跨行业创业者与成人的远程场景（18+）
 
-除青少年孵化营外，成年学习者、教学机构与独立创业者可全程远程使用本平台，覆盖四类场景：
+非技术背景学习者、跨行业创业者、教学机构与独立开发者可全程远程使用本平台，覆盖四类日常场景：
 
-1. **远程 AI 教学与实践**：支持成人自助注册（`1920–2025`），使用 12 节成人实战课、4 个算法实验室、26 个开放排错靶场、协作白板与 WebRTC 语音房间开展远程实训。
-2. **AI 教育出海**：全站界面、306 份教学材料与 40 节课程支持中英实时切换，可直接用于海外双语课堂与国际训练营。
+1. **远程 AI 学习与动手实践**：支持成人自助注册（`1920-2025`），结合互动学习游戏、1,060+ 双语课程、9 个零 API 浏览器实验室、26 个开放排错靶场、协作白板与 WebRTC 语音房间开展远程学习与实训。
+2. **AI 教育出海与双语课堂**：全站界面、1,060+ 课程与 306 份工作台材料支持中英实时切换，可直接用于海外双语课堂与国际训练营。
 3. **OPC（一人公司）商业辅导**：帮助独立开发者与个体创业者结合 AI 原型工具与外部客户验证流程（访谈演练、72h 扫码回执、定价沙盘、商业画布与证伪任务）。
-4. **跨境商业咨询服务**：完整的双语访谈回执记录与六站项目档案可衔接至 **源策（ArkheOS）** 做进一步的多顾问决策推演。
+4. **跨境商业咨询与项目论证**：完整的双语访谈回执记录与六站项目档案可衔接至 **源策（ArkheOS）** 做进一步的多顾问决策推演。
 
-### 3. 开源许可与付费导师服务范围
+### 3. 开源边界与幕后导师及投资机构支持说明
 
-> **代码、课程开源与服务收费说明**
-> - **软件平台与课程免费开源（[MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT)）**：工作台前后端代码、9 个浏览器实验室、DeepTutor 双循环、OpenMAIC 六幕课堂、上传工坊、开源社区与导师后台按 `MIT` 协议开源；`1,060` 门官方双语课程与 `306` 份工作台教学材料按 `CC-BY-4.0` 协议开源，非商与受限资料严格隔离为仅外链（详见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)）。
-> - **真人商业导师与 AI 导师团队（付费服务）**：平台背后配备由博士背景成员领衔的真人商业导师与 AI 导师团队。无论是参加 Arkhe Youth 孵化营，还是成人远程学习与打磨商业项目，均可申请真人导师咨询、站内留言指导、线上连线或预约专题会议；真人商业导师与 AI 导师的咨询、留言、连线与会议辅导属于单独的付费服务。
+> **开源范围与幕后支持服务边界**
+> - **软件平台、学习游戏、实验室与课程免费开源（[MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT)）**：工作台前后端代码、9 个浏览器实验室、原创互动学习游戏（《Transformer 王国大冒险》《星火字堡 3D》及持续新增的后续游戏）、DeepTutor 双循环、OpenMAIC 六幕课堂、上传工坊、开源社区与导师后台按 `MIT` 协议开源；`1,060` 门官方双语课程与 `306` 份工作台教学材料按 `CC-BY-4.0` 协议开源，非商与受限资料严格隔离为仅外链（详见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)）。
+> - **幕后高校 AI/商业导师与投资机构伙伴（独立社区/付费服务）**：在开源学习社区背后，我们正在持续搭建由高校及科研背景的 AI 导师、商业导师与投资机构（VC）伙伴组成的幕后支持团队。团队协作响应学习者需求、辅导真实项目落地，并为具备潜力的创业项目提供成长与资源对接支持。来自导师与投资伙伴团队的一对一咨询、顾问指导、线上连线、专题会议与深度孵化属于单独的社区/付费服务。
 
 ---
 
@@ -505,7 +517,7 @@ python3 contracts/tools/scan_secrets.py
 | 项目 | 功能范围 | 适用对象 | 开源协议 |
 | :--- | :--- | :--- | :--- |
 | [**源策 · ArkheOS**](https://github.com/jiangweiken22-cmd/arkhe-os) | 多顾问商业推演、否决规则、实时白板与语音投票、12 个多币种财务测算与谈判推演工具 | 创业者、OPC 独立经营者、小团队、跨境顾问 | MIT |
-| [**源点少年 · ArkheCamp**](https://github.com/jiangweiken22-cmd/arkhe-camp) *（本仓库）* | 1,060+ 双语开源课程（7 大支柱 × 12 大学部）、9 个零 API 浏览器实验室、DeepTutor 双循环、OpenMAIC 六幕课堂、课程上传工坊、开源共创社区与博士背景真人导师后台 | 孵化营青少年学员（`9-18` 岁）、`18+` 远程成人学习者、海外双语课程、OPC 创业者 | MIT + CC-BY-4.0 |
+| [**源点少年 · ArkheCamp**](https://github.com/jiangweiken22-cmd/arkhe-camp) *（本仓库）* | 开源 AI 学习社区：因材施教课程（1,060+ 门）、9 个零 API 实验室、持续更新的 2D/3D 学习游戏、DeepTutor、OpenMAIC 与幕后高校导师及投资伙伴支持 | 非专业开发者、跨行业创业者、孵化营青少年（`9-18` 岁）、`18+` 远程成人学习者与 OPC 创业者 | MIT + CC-BY-4.0 |
 | [**源创 · ArkheCoplay**](https://github.com/jiangweiken22-cmd/arkhe-coplay) | 独立游戏与微应用作品发行流程：开发 -> 上架 -> 月度订阅试玩试用 -> 流量共享与流量红利 -> 众创众筹众付 -> IP 打造 -> 跨界联名变现 -> 迭代裂变与新开发者 | 独立游戏与微应用开发者、试玩用户、共创协作者、合作品牌方 | MIT |
 
 ---
@@ -514,23 +526,23 @@ python3 contracts/tools/scan_secrets.py
 
 ### 源点少年（ArkheCamp）是什么，主要面向哪些人使用？
 
-源点少年（ArkheCamp）是一套开源的中英双语教学与实践工作台，帮助学习者系统学习 AI 原理和基础商业知识，并在动手实践中用 AI 构建、验证与打磨自己的商业项目想法。项目最大的特色是在线教学结合博士背景真人导师后台指导，主力服务线上线下结合的 Arkhe Youth 青少年孵化营（覆盖 9-11 岁启蒙路线与 12-15 岁开发路线），同时向 1920-2025 出生年份开放 18+ 成人自助注册与 12 节成人实战课程。
+源点少年（ArkheCamp）是一个面向所有 AI 学习者的中英双语开源学习社区与实操工作台，重点服务非专业开发者、跨行业创业者与青少年群体（`9-18 岁`），同时也欢迎各年龄段成年人自助加入（`1920-2025`）。我们相信只有真正的兴趣才能带你走向更广阔的世界，平台围绕因材施教理念，按学习者的兴趣、背景与掌握度灵活组合课程、浏览器实验室、互动学习游戏与真实项目实践。
 
 ### ArkheCamp 如何防止 AI 替学员写作业或拿模拟对话冒充真实客户调研？
 
 平台在程序逻辑与数据库权限层面写入了四条约束：第一，苏格拉底式对话导师会拒绝代写作业或商业计划书，只依据 150 条经管与教研文献提出追问；第二，客户访谈演练界面不设提交证据入口，数据库规则直接拦截将模拟记录写入实证，学员必须采访真实对象并生成 72 小时免登录手机扫码回执（`/receipt/:token`），服务端同时阻止同设备自填；第三，全站关闭自动语音朗读（`capabilities.tts: false`），保留语音转文字和 WebRTC 真人通话；第四，卡点预警分数只显示在导师后台队列。
 
-### 仓库里内置了哪些 AI 原理实验室、课程和商业验证功能？
+### 仓库里内置了哪些课程、AI 原理实验室、互动学习游戏和商业验证功能？
 
-仓库包含 7 大支柱 × 12 大学部共 1,060 门官方双语课程（必修 120、知识 220、实验 180、自选 180、拓展 140、讨论 120、辩论 100），配套 40 节核心线性课与 306 份结构化工作台教学材料。AI 实践部分内置 9 个零 API 确定性浏览器实验室（分词、自注意力、词向量 RAG 拒答、推理扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由、20 例 Agent 评测与 MCP）、DeepTutor 双循环导学、OpenMAIC 六幕多智能体课堂、课程上传工坊（120 MB MP4/WebM）、Datawhale 式组队学习营、28 个排错靶场、4 个 ArkheSim 仿真沙盒、5 行规格断网沙盒造物台与代码结构透视。商业验证部分提供六站项目流程、72 小时免登录手机扫码回执、预测值锁定、12 人定价沙盘、商业画布、Excalidraw 协作白板和 2-4 人 WebRTC 小队房间。
+仓库包含 7 大支柱 × 12 大学部共 1,060 门官方双语课程（必修 120、知识 220、实验 180、自选 180、拓展 140、讨论 120、辩论 100），配套 40 节核心线性课与 306 份结构化工作台教学材料。游戏化学习方面，已上线两款免安装离线 HTML 游戏（2D 五大世界《Transformer 王国大冒险》与手绘 3D 《星火字堡：移动炉心城堡》，含 3 页故事导览、手机虚拟摇杆与 8 站图鉴），更多互动学习游戏仍在持续开发和扩充。AI 实践部分内置 9 个零 API 确定性浏览器实验室（分词、自注意力、词向量 RAG 拒答、推理扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由、20 例 Agent 评测与 MCP）、DeepTutor 动态掌握度导学、OpenMAIC 六幕多智能体课堂、课程上传工坊（120 MB MP4/WebM）、Datawhale 式组队学习营、28 个排错靶场、4 个 ArkheSim 仿真沙盒、5 行规格断网沙盒造物台与代码结构透视。商业验证部分提供六站项目流程、72 小时免登录手机扫码回执、预测值锁定、12 人定价沙盘、商业画布、Excalidraw 协作白板和 2-4 人 WebRTC 小队房间。
 
 ### 没有配置大模型 API 密钥能在本地跑起 ArkheCamp 吗？需要哪些环境？
 
 可以。本机运行需要 Node.js 22+、Python 3.10+（含 `jsonschema`）和 PocketBase 0.40.6。无需申请任何外部 API 密钥，直接执行 `./server/dev-up.sh` 即可离线启动 PocketBase（8090 端口）、导师与协作服务（8787 端口）和 React 19 前端（5173 端口），首次启动会自动导入 28 个数据集合、306 份双语教学材料以及导师、青少年和成人演示账号。如需接入 OpenAI 兼容模型网关，在 `.env` 填写地址即可；仓库同时提供 Docker Compose 和 Caddy HTTPS 远程部署配置。
 
-### 成年人可以远程使用 ArkheCamp 吗？开源代码和真人导师服务怎么区分？
+### 幕后导师与投资机构伙伴如何支持社区？免费开源和付费服务的边界是什么？
 
-可以。成人学习者、培训机构和独立创业者可远程将其用于四类场景：远程 AI 教学与实践、AI 教育出海与双语班型、OPC（一人公司）商业辅导，以及可与源策（ArkheOS）衔接的跨境商业咨询。工作台前后端代码、306 份教学材料、40 节课程、AI 实验室、协作白板与导师后台均按 MIT 协议免费开源，支持自行部署。平台背后的博士团队真人商业与 AI 导师属于单独按需计费的付费服务，支持随时咨询、站内留言指导、一对一连线或预约专题会议。
+工作台前后端代码、互动学习游戏、9 个浏览器 AI 实验室、DeepTutor、OpenMAIC、协作白板与导师后台均按 `MIT` 协议免费开源，1,060 门官方课程与 306 份工作台材料按 `CC-BY-4.0` 协议免费开放，支持自行部署。在开源学习社区背后，我们正在持续搭建由高校及科研背景的 AI 导师、商业导师与投资机构（VC）伙伴组成的幕后支持团队，协作响应学习者需求、辅导真实项目落地，并支持有潜力的创业项目成长（覆盖混合青少年孵化营、18+ 远程成人学习、OPC 创业者、海外双语班型与跨境商业咨询）。来自导师与投资伙伴团队的一对一咨询、顾问指导、线上连线、专题会议与深度孵化属于单独的社区/付费服务。
 
 ---
 

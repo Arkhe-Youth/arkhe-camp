@@ -5,8 +5,8 @@
 <h1 align="center">ArkheCamp · 源点少年</h1>
 
 <p align="center">
-  <strong>Bilingual workbench for learning AI and foundational business skills through hands-on project work</strong><br />
-  1,060 official bilingual courses (7 pillars x 12 departments) · 9 zero-API browser AI labs · 2 interactive knowledge mini-games (Transformer Kingdom 5 Worlds + Spark Hearth 3D) · DeepTutor dual-loop · OpenMAIC 6-scene classroom · Open community · PhD-led human mentor desk
+  <strong>An open-source AI learning community for non-technical builders, cross-industry founders, youth, and adults</strong><br />
+  Only genuine interest leads you into a broader world · Personalized learning across 1,060+ bilingual courses &amp; 9 zero-API labs · Growing library of interactive learning games (Transformer Kingdom 2D + Spark Hearth 3D &amp; more) · DeepTutor &amp; OpenMAIC · Behind-the-scenes academic AI/business mentors &amp; investment partners
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 <p align="center">
   <strong>Quick links:</strong>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en">Transformer Kingdom (5 Worlds)</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en">Spark Hearth 3D</a> (3 chapters + 8-lab Codex, zero-install offline HTML, bilingual <code>en</code> / <code>zh-CN</code>; <a href="https://jiangweiken22-cmd.github.io/spark-hearth/">Standalone Demo</a> · <a href="https://github.com/jiangweiken22-cmd/spark-hearth">Standalone Repo</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>) ·
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en">Spark Hearth 3D</a> (hand-painted 3D, 3-page story tour, mobile virtual joystick, 3 chapters + 8-lab Codex, zero-install offline HTML, bilingual <code>en</code> / <code>zh-CN</code>; <a href="https://jiangweiken22-cmd.github.io/spark-hearth/">Standalone Demo</a> · <a href="https://github.com/jiangweiken22-cmd/spark-hearth">Standalone Repo</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>) ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html">Interactive 1,060+ Course Atlas</a> ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=en">Walkthrough Video</a>
 </p>
@@ -73,13 +73,23 @@
 
 ## Overview
 
-ArkheCamp (源点少年) is an open-source, bilingual (English and Chinese) workbench for learning AI fundamentals and foundational business concepts through hands-on practice. Learners use the platform to understand how modern AI models behave, build working prototypes, validate demand with real people, and refine their own business project ideas.
+ArkheCamp (源点少年) is an open-source, bilingual (English and Chinese) learning community and hands-on workbench for all AI learners. We built it with special care for non-technical and non-professional developers, cross-industry founders and entrepreneurs, and young learners, while welcoming adult learners of every age.
 
-Project-based AI and entrepreneurship courses often break down in predictable ways: general chatbots write the plan on the student's behalf, simulated personas agree with unviable ideas, prompt tutorials skip why models hallucinate or miss costs, and stalled learners drop out before an instructor notices. ArkheCamp addresses these problems by pairing software constraints with background review from a PhD-led human mentor team.
+**Only genuine interest leads you into a broader world.** AI iterates every week, and dense technical terminology or coding barriers should never stop curious people from exploring, experimenting, and building their own ideas. Whether you are curious about how modern language models actually work, testing a business concept with real buyers, or helping a child build a first AI project, ArkheCamp gives you a friendly place to start and grow.
 
-- **Online coursework paired with PhD-led human mentors**: Instructors monitor learner progress from the Mentor Desk, review conversation logs and prototypes, assign required or lab courses per learner, and send written guidance or join live rooms when a learner gets stuck.
-- **Hybrid Arkhe Youth Incubator Camp**: Built primarily for our online-offline Arkhe Youth Incubator Camp for ages 9-18 (`Track A: Ages 9-11`, `Track B: Ages 12-15`, and `Track C: Ages 16-18`), linking in-person field observation and customer interviews with online AI labs, sandboxed prototyping, and mentor follow-up.
-- **Remote learning and advisory for adults (18+)**: Runs remotely for adult learners and independent founders (`Adult Builder Studio 18+`, open self-registration for birth years `1920-2025`), supporting remote AI teaching and practice, overseas AI education programs, One-Person Company (OPC) business coaching, and cross-border business advisory.
+### Personalized learning built around each individual
+
+People arrive with different ages, backgrounds, goals, and starting points. ArkheCamp adapts to each learner's curiosity and mastery:
+
+- **Multiple ways to start**: Begin with an interactive learning game, test concepts inside 9 zero-API browser AI labs, explore 1,060+ structured courses across 7 pillars and 12 departments, or move through a six-station business validation path.
+- **Adaptive pacing with DeepTutor and human mentors**: DeepTutor tracks concept mastery and prerequisite dependencies behind the scenes while guiding learners with Socratic questions (never writing assignments for them). Learners self-enroll in electives that catch their curiosity, while mentors can assign required, knowledge, or lab courses tailored to each person.
+- **Immersive game-based learning (continuously growing library)**: You can build real AI intuition through play before ever opening a paper or code editor. Two original zero-install games are already live (**Transformer Kingdom**, a 5-world 2D adventure, and **Spark Hearth: Moving Word-Castle**, a hand-painted 3D adventure), and more interactive learning games are continuously being built and added.
+- **Academic mentors and investment partners behind the community**: Behind this open-source learning community, we are building a dedicated support team of academic and institutional mentors (both AI mentors and business mentors) working alongside investment institution and VC partners. Together they answer learner requests behind the scenes, coach hands-on project execution, and support promising real-world ventures as they grow. *(Licensing and service boundary: the software platform, learning games, browser labs, and open curriculum are free open source under `MIT` + `CC-BY-4.0`. Live 1-on-1 consultations, written advisory, coaching calls, and incubation services from the mentor and investment partner team are separate community/paid services.)*
+
+### Where ArkheCamp fits in daily practice
+
+- **Hybrid Arkhe Youth Incubator Camp (ages 9-18)**: Powers our online-offline Arkhe Youth Incubator Camp across `Track A: Ages 9-11`, `Track B: Ages 12-15`, and `Track C: Ages 16-18`, linking in-person field observation and customer interviews with online games, AI labs, sandboxed prototyping, and mentor follow-up.
+- **Remote learning and venture coaching for adults (18+)**: Open self-registration across birth years `1920-2025` (`Adult Builder Studio 18+`) for non-technical builders, cross-industry founders, remote AI teaching and practice, overseas bilingual AI education, One-Person Company (OPC) business coaching, and cross-border business advisory.
 
 ArkheCamp sits between ArkheOS and ArkheCoplay in the Arkhe project suite:
 
@@ -87,7 +97,7 @@ ArkheCamp sits between ArkheOS and ArkheCoplay in the Arkhe project suite:
 [1] ArkheOS (源策)      --> Pre-investment stress testing: multi-advisor review, veto rules, cashflow checks, and blind voting
         |
         v
-[2] ArkheCamp (源点少年) --> Learning and project incubation: hands-on AI labs, business validation, and PhD-led human mentoring
+[2] ArkheCamp (源点少年) --> Open-source AI learning community: personalized paths, growing game library, browser labs, business validation, and behind-the-scenes mentors & investor support
         |
         v
 [3] ArkheCoplay (源创)   --> Publishing and commercialization: develop -> publish -> monthly subscription trials -> shared traffic and referral revenue -> co-creation, crowdfunding, and co-payment -> IP building -> brand co-branding -> derivative iterations and new developers
@@ -124,9 +134,9 @@ ArkheCamp includes **1,060 official bilingual courses** organized across **7 cur
 
 ---
 
-## Dual Knowledge Mini-Games · Transformer Kingdom + Spark Hearth 3D
+## Immersive Game-Based Learning (Growing Library)
 
-ArkheCamp includes two complementary offline HTML knowledge mini-games (`MIT` license, zero install, zero network requests, bilingual `en` / `zh-CN`). Both embed directly inside the AI Enlightenment Hub, 1,060-course Catalog, and Immersive Classroom, run online on GitHub Pages, and ship as standalone offline HTML files on [Release v1.1.0](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0).
+If dry code or dense papers feel like a steep first step, ArkheCamp lets you start with immersive game-based learning and build real intuition for how AI works through play. We have launched two original offline HTML learning games (`MIT` license, zero install, zero network requests, bilingual `en` / `zh-CN`), and **more interactive learning games are continuously being built and added to the library**. Both live games embed directly inside the AI Enlightenment Hub, 1,060-course Catalog, and Immersive Classroom, run online on GitHub Pages, and ship as standalone offline HTML files on [Release v1.1.0](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0).
 
 ### Game 1: Transformer Kingdom (2D 16-Bit · 5 Worlds)
 
@@ -196,33 +206,35 @@ Across 5 distinct gameplay modes, learners walk through the complete Transformer
   </tr>
 </table>
 
-### Game 2: *Spark Hearth: Moving Word-Castle* (3D Three.js · 3 Chapters + 8-Lab Codex, MIT)
+### Game 2: *Spark Hearth: Moving Word-Castle* (Hand-Painted 3D Three.js · 3 Chapters + 8-Lab Codex, MIT)
 
-***Spark Hearth: Moving Word-Castle*** (`星火字堡：移动炉心城堡`) complements *Transformer Kingdom* with a 3-chapter walking-and-flying 3D furnace castle adventure plus an 8-station interactive LLM Codex. Play directly on the [Standalone Demo Page](https://jiangweiken22-cmd.github.io/spark-hearth/) ([Standalone GitHub Repo](https://github.com/jiangweiken22-cmd/spark-hearth)), or launch ArkheCamp's built-in build ([Play Built-in (EN)](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [8-Station Codex](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en)).
+***Spark Hearth: Moving Word-Castle*** (`星火字堡：移动炉心城堡`) pairs hand-painted 3D scenery with a 3-chapter walking-and-flying furnace castle adventure, a 3-page interactive story tour for first-time players, mobile virtual joystick controls, and an 8-station interactive LLM Codex. Play directly on the [Standalone Demo Page](https://jiangweiken22-cmd.github.io/spark-hearth/) ([Standalone GitHub Repo](https://github.com/jiangweiken22-cmd/spark-hearth)), or launch ArkheCamp's built-in build ([Play Built-in (EN)](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [8-Station Codex](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en)).
 
 Across three progressive chapters, learners pilot the 3D castle from raw sentence tokenization to multi-token generation:
+- **3-Page Interactive Story Tour**: A one-minute visual introduction before Chapter 1 helps complete beginners, youth, and non-technical readers pick up the core castle metaphor immediately.
 - **Chapter 1 · The Hungry Castle (`?chapter=1`)**: Walks through one complete forward pass (`Castle is hungry now, it wants to eat [Sparks].` / `城堡 饿 了，它 想 吃 [星火]。`), linking numbered Word-Castles (`Positional Encoding`), golden scent beams (`Self-Attention`), the central Boiler House (`FFN`), exterior structural steel beams (`Residual Connection`), 3-story vertical stacking, and cloud-sea `Softmax` Star Rings.
 - **Chapter 2 · The Two-Apples Mystery (`?chapter=2`)**: Uses context disambiguation (`Bite red apple so sweet, then open Apple for photos -> [Phone]` / `咬一口 红苹果 很甜，再打开 苹果 去拍照 -> [手机]`), adds a live **Position Scramble** toggle to show bag-of-words collisions when order vanishes, and raises a **Causal Mask** future fog wall so earlier tokens cannot peek ahead.
 - **Chapter 3 · Runaway Furnace & Word Relay (`?chapter=3`)**: Starts with an overheated furnace (`T=1.8`) that flattens candidate probabilities into hallucinations on `Astronaut lands on the Moon, looks up and sees glowing -> [Earth]`. Turning the **live Furnace Temperature dial** back to `T=0.7` sharpens the cloud-sea Star Rings, and the Aurora Finale opens an **Autoregressive Word Relay** that feeds each chosen token back into the sentence to predict the next one.
 - **8-Station Interactive LLM Codex (`?codex=1`) & Story/Pro Toggle**: Includes eight hands-on mini-labs (Tokenization & IDs, Embedding Meaning Map, Positional Encoding, Self-Attention Weights, Causal Mask Fog Wall, Boiler FFN & Residual `+x`, Furnace Temp `T` & `Top-p` Sampling, and Autoregressive Relay) alongside an instant Kid/Story vs. Pro terminology switch.
 
-The full 3-chapter game and 8-station Codex ship inside a single `885.8 KiB` offline HTML file with vendored MIT `Three.js r187` and zero external network requests, supporting live `en` / `zh-CN` switching plus desktop keyboard/mouse and `390×844` mobile touch flight controls.
+The full hand-painted 3-chapter game, 3-page story tour, and 8-station Codex ship inside a single `980.0 KiB` offline HTML file with vendored MIT `Three.js r187` and zero external network requests, supporting live `en` / `zh-CN` switching, desktop keyboard/mouse controls, and a responsive `390×844` mobile virtual joystick for walking and flying on phones.
 
 #### 3-Chapter & Codex Direct Links
 
 | Chapter / Mode | Core Mechanics & Concepts | Direct Built-in Play Link |
 | :--- | :--- | :--- |
-| **Ch 1 · Hungry Castle** | Tokenization, door-number Positional Encoding, Self-Attention scent beams, FFN boiler, Residual steel beams, 3-story stacking | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=zh-CN) |
+| **Ch 1 · Hungry Castle** | 3-page story tour, tokenization, door-number Positional Encoding, Self-Attention scent beams, FFN boiler, Residual steel beams, 3-story stacking | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=zh-CN) |
 | **Ch 2 · Two-Apples Mystery** | Polysemy context disambiguation, live Position Scramble toggle, Causal Mask future fog wall | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=zh-CN) |
 | **Ch 3 · Runaway Furnace** | Live Furnace Temperature dial (`T=1.8` hallucination vs `T=0.7` balanced rings), Autoregressive Word Relay | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=zh-CN) |
 | **8-Station LLM Codex** | Eight interactive principle mini-labs with badge tracking and live Story/Pro mode switch | [Open EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN) |
 
-#### Comparison: Transformer Kingdom vs. Spark Hearth 3D
+#### Comparison: Current Live Games (More in Development)
 
 | Mini-Game | Format & Stack | Session Length | Best Learning Focus | Live Play |
 | :--- | :--- | :--- | :--- | :--- |
 | **Transformer Kingdom** | 2D 16-bit pixel platformer, 5 standalone worlds (single offline HTML, `MIT`) | 15-30 min (stage by stage) | Mechanism-by-mechanism depth: BPE and embeddings, RoPE clocks, causal masking and polysemy attention, residuals/RMSNorm/KV-Cache GQA, and Temperature/`Top-p` speculative decoding | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) |
-| **Spark Hearth: Moving Word-Castle** | 3D walking and flying castle, 3 chapters + 8-station Codex (`Three.js r187`, `885.8 KiB` single offline HTML, `MIT`) | 3-10 min (1 chapter or full 3-act run) | Spatial 3D forward-pass intuition: positional door numbers & scrambling, Causal Mask fog wall, attention beams, FFN boiler, residual steel beams, live Furnace Temperature hallucination dial, Autoregressive Relay, and 8 interactive Codex labs | [Standalone Demo](https://jiangweiken22-cmd.github.io/spark-hearth/) · [Built-in EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [Repo](https://github.com/jiangweiken22-cmd/spark-hearth) |
+| **Spark Hearth: Moving Word-Castle** | Hand-painted 3D walking and flying castle, 3-page story tour, mobile virtual joystick, 3 chapters + 8-station Codex (`Three.js r187`, `980.0 KiB` single offline HTML, `MIT`) | 3-10 min (1 chapter or full 3-act run) | Spatial 3D forward-pass intuition: positional door numbers & scrambling, Causal Mask fog wall, attention beams, FFN boiler, residual steel beams, live Furnace Temperature hallucination dial, Autoregressive Relay, and 8 interactive Codex labs | [Standalone Demo](https://jiangweiken22-cmd.github.io/spark-hearth/) · [Built-in EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [Repo](https://github.com/jiangweiken22-cmd/spark-hearth) |
+| **Upcoming Community Learning Games** | Zero-install interactive HTML games (`MIT`, bilingual `en` / `zh-CN`) | Modular short runs | Continuously expanding coverage of agent workflows, RAG retrieval, post-training, and business modeling through play | In active development inside ArkheCamp |
 
 #### 3D Gameplay Screenshots
 
@@ -355,26 +367,26 @@ Learners move through six project stations: 1. Problem identification -> 2. User
 
 ---
 
-## Use cases and mentor services
+## Open-Source Community & Behind-the-Scenes Support
 
-### 1. Hybrid Arkhe Youth Incubator Camp
+### 1. Open community and Hybrid Arkhe Youth Incubator Camp
 
-ArkheCamp is the primary software platform for our online-offline Arkhe Youth Incubator Camp. Offline camp sessions focus on field observation, group critiques, and face-to-face customer interviews, while the online workbench handles AI labs, sandboxed prototyping, 72-hour QR receipts, and ongoing mentor review.
+ArkheCamp serves both open-source community learners of any age and our online-offline Arkhe Youth Incubator Camp (`ages 9-18`). In the hybrid youth camp, in-person sessions focus on field observation, group critiques, and face-to-face customer interviews, while the online workbench carries personalized paths, interactive learning games, browser AI labs, sandboxed prototyping, 72-hour QR receipts, and mentor review.
 
-### 2. Remote use for adult learners
+### 2. Remote use for non-technical builders, founders, and adult learners (18+)
 
-Adult learners, educators, and independent founders can also use ArkheCamp remotely across four scenarios:
+Non-technical learners, cross-industry founders, educators, and independent builders use ArkheCamp remotely across four everyday scenarios:
 
-1. **Remote AI teaching and hands-on practice**: Self-registration (`1920–2025`), 12-lesson Adult Builder Studio, 4 browser AI labs, 26 open fault ranges, shared whiteboards, and WebRTC rooms.
-2. **Overseas and bilingual AI education**: Live `EN` / `中文` switching across all 306 teaching assets and 40 lessons for international cohorts and bilingual training programs.
-3. **One-Person Company (OPC) business coaching**: Pairs rapid AI prototyping with customer validation tools (skeptical interview drills, 72-hour QR receipts, locked forecasts, pricing curves, and falsification tasks).
-4. **Cross-border business advisory**: Structured bilingual evidence logs and six-station project dossiers that can feed into ArkheOS for pre-investment decision review.
+1. **Remote AI learning and hands-on practice**: Self-registration (`1920-2025`), interactive learning games, 1,060+ courses, 9 zero-API browser AI labs, 26 open fault ranges, shared whiteboards, and WebRTC rooms.
+2. **Overseas and bilingual AI education**: Live `EN` / `中文` switching across all 1,060+ courses and 306 workbench assets for international cohorts and bilingual training programs.
+3. **One-Person Company (OPC) business coaching**: Pairs rapid AI prototyping with real customer validation tools (skeptical interview drills, 72-hour QR receipts, locked forecasts, pricing curves, and falsification tasks).
+4. **Cross-border business advisory**: Structured bilingual evidence logs and six-station project dossiers that connect directly into ArkheOS for pre-investment decision review.
 
-### 3. Open-source software, curriculum, and paid mentor services
+### 3. Open-source boundary vs. behind-the-scenes mentors and investment partners
 
-> **Licensing and service scope**
-> - **Software platform and curriculum (free under [MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT))**: The workbench codebase, 9 browser AI labs, DeepTutor dual-loop engine, OpenMAIC classroom, Upload Studio, Open Community Hub, and Mentor Desk are released under `MIT`; original bilingual curriculum units (`1,060` official courses and `306` workbench assets) are released under `CC-BY-4.0` with non-commercial references strictly isolated as `External-Link-Only` (see [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)).
-> - **Human business and AI mentor team (paid service)**: Behind the platform is a PhD-led team of human business and AI mentors serving both our hybrid youth camp and remote adult users. Learners and founders can consult mentors, leave messages, request 1-on-1 calls, or book coaching meetings. Consultations, messaging, live calls, and meetings with the mentor team are separate paid services.
+> **Clear boundary between open source and human advisory/incubation**
+> - **Free open-source platform, games, labs, and curriculum ([MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT))**: The workbench codebase, 9 browser AI labs, interactive learning games (Transformer Kingdom, Spark Hearth 3D, and upcoming releases), DeepTutor dual-loop engine, OpenMAIC classroom, Upload Studio, Open Community Hub, and Mentor Desk are released under `MIT`. Original bilingual curriculum units (`1,060` official courses and `306` workbench assets) are released under `CC-BY-4.0`, with non-commercial references isolated strictly as `External-Link-Only` (see [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)).
+> - **Behind-the-scenes mentors and investment partners (separate community/paid services)**: Behind the open-source learning community, we are building a dedicated support team of academic and institutional mentors (AI mentors and business mentors) alongside investment institution / VC partners. They collaborate behind the scenes to answer learner requests, guide hands-on project execution, and support promising real-world ventures. Live 1-on-1 consultations, written advisory, coaching calls, meetings, and venture incubation services from the mentor and investment team are separate community/paid services.
 
 ---
 
@@ -505,7 +517,7 @@ python3 contracts/tools/scan_secrets.py
 | Project | Scope | Users | License |
 | :--- | :--- | :--- | :--- |
 | [**ArkheOS · 源策**](https://github.com/jiangweiken22-cmd/arkhe-os) | Multi-advisor business stress testing, veto rules, shared whiteboard, voice/screen share, blind voting, and 12 multi-currency calculators | Founders, OPC solo builders, small teams, cross-border advisors | MIT |
-| [**ArkheCamp · 源点少年**](https://github.com/jiangweiken22-cmd/arkhe-camp) *(this repo)* | 1,060+ bilingual courses (7 pillars x 12 departments), 9 zero-API browser AI labs, DeepTutor dual-loop, OpenMAIC 6-scene classroom, Upload Studio, open community, and PhD-led human mentor desk | Youth (`9-18`) in hybrid camps, `18+` remote adult learners, overseas AI courses, OPC founders | MIT + CC-BY-4.0 |
+| [**ArkheCamp · 源点少年**](https://github.com/jiangweiken22-cmd/arkhe-camp) *(this repo)* | Open-source AI learning community: personalized paths across 1,060+ courses, 9 zero-API labs, growing 2D/3D learning games, DeepTutor, OpenMAIC, and behind-the-scenes academic mentors & investor support | Non-technical learners, cross-industry founders, youth (`9-18`) in hybrid camps, `18+` remote adults, OPC builders | MIT + CC-BY-4.0 |
 | [**ArkheCoplay · 源创**](https://github.com/jiangweiken22-cmd/arkhe-coplay) | Indie game and micro-app publishing workflow: develop -> publish -> monthly subscription trials -> shared traffic and referral revenue -> co-creation, crowdfunding, and co-payment -> IP building -> brand co-branding -> derivative iterations and new developers | Indie game and micro-app developers, playtesters, co-creators, brand partners | MIT |
 
 ---
@@ -514,23 +526,23 @@ python3 contracts/tools/scan_secrets.py
 
 ### What is ArkheCamp, and who is it built for?
 
-ArkheCamp is an open-source, bilingual English and Chinese workbench for learning AI principles and foundational business skills through hands-on project building. Learners study how models work, build sandboxed web prototypes, gather feedback from real people, and refine their own business project ideas. Its core model pairs online coursework and interactive labs with a PhD-led human mentor team monitoring progress from the Mentor Desk. ArkheCamp primarily serves the online-offline Arkhe Youth Incubator Camp for ages 9-15 (Track A for ages 9-11 and Track B for ages 12-15), and also opens self-registration for 18+ adults across birth years 1920-2025.
+ArkheCamp is an open-source, bilingual English and Chinese learning community and hands-on workbench for all AI learners. It is designed with particular care for non-technical and non-professional developers, cross-industry founders and entrepreneurs, and youth learners (`ages 9-18`), while welcoming adult learners of every age (`1920-2025`). Guided by the belief that only genuine interest leads you into a broader world, ArkheCamp adapts to each learner's background, curiosity, and mastery across courses, browser labs, interactive games, and real project validation.
 
 ### How does ArkheCamp prevent AI from writing assignments or faking customer validation?
 
 ArkheCamp enforces four rules in software and database permissions. First, the Socratic tutor refuses requests to write assignments or business plans, responding with guiding questions grounded in 150 management and pedagogy references. Second, practice customer interview rooms omit evidence submission buttons, and backend database rules reject simulated chat logs as proof; learners must collect real external feedback through 72-hour login-free mobile QR receipts (`/receipt/:token`) with same-device self-submission blocked. Third, automatic AI voice read-aloud is disabled (`capabilities.tts: false`) while speech-to-text input and live WebRTC calls stay active. Fourth, stuck scores appear only on the Mentor Desk queue.
 
-### What AI labs, lessons, and business validation tools are included in the repository?
+### What courses, AI labs, interactive learning games, and validation tools are included in the repository?
 
-The repository ships 1,060 official bilingual courses across 7 pillars (Core Required 120, Knowledge Frontier 220, Lab Practicum 180, Electives 180, Cross-Disciplinary 140, Case Seminar 120, Structured Debate 100) and 12 departments, alongside 40 core linear lessons and 306 structured workbench teaching assets. Nine deterministic zero-API browser labs cover tokenization, self-attention, RAG refusal gates, reasoning and diffusion, Micrograd autograd, SFT/DPO/GRPO post-training and RLVR, KV-Cache Roofline, AI Unit Margin routing, and 20-Case Agent Eval & MCP. Learners also use DeepTutor dual-loop tutoring, OpenMAIC 6-scene multi-agent classrooms, Upload Studio (120 MB MP4/WebM), Datawhale-style Study Squads, 28 fault-debugging ranges, 4 ArkheSim simulations, a 5-line spec offline Build Bench with Code X-Ray, 72-hour QR customer receipts, a 12-persona pricing sandbox, Excalidraw and Yjs whiteboards, and 2-4 person WebRTC rooms.
+The repository ships 1,060 official bilingual courses across 7 pillars (Core Required 120, Knowledge Frontier 220, Lab Practicum 180, Electives 180, Cross-Disciplinary 140, Case Seminar 120, Structured Debate 100) and 12 departments, alongside 40 core linear lessons and 306 structured workbench teaching assets. For game-based learning, two zero-install offline HTML games are live today (**Transformer Kingdom** 2D 5-world adventure and **Spark Hearth: Moving Word-Castle** hand-painted 3D adventure with a 3-page story tour, mobile virtual joystick, and 8-station Codex), with more interactive learning games continuously being built and added. Nine deterministic zero-API browser labs cover tokenization, self-attention, RAG refusal gates, reasoning and diffusion, Micrograd autograd, SFT/DPO/GRPO post-training and RLVR, KV-Cache Roofline, AI Unit Margin routing, and 20-Case Agent Eval & MCP. Learners also use DeepTutor adaptive mastery tracking, OpenMAIC 6-scene classrooms, Upload Studio (120 MB MP4/WebM), Datawhale-style Study Squads, 28 fault-debugging ranges, 4 ArkheSim simulations, a 5-line spec offline Build Bench with Code X-Ray, 72-hour QR customer receipts, a 12-persona pricing sandbox, Excalidraw and Yjs whiteboards, and 2-4 person WebRTC rooms.
 
 ### How do I install and run ArkheCamp locally without paying for LLM API keys?
 
 Local setup requires Node.js 22 or newer, Python 3.10 or newer with `jsonschema`, and PocketBase 0.40.6. You can start the entire stack offline with zero API keys by running `./server/dev-up.sh`, which launches PocketBase on port 8090, the Tutor and collaboration service on port 8787, and the React 19 Vite frontend on port 5173. On first boot, the script imports all 28 PocketBase collections, 306 bilingual assets, and pre-seeded mentor, youth, and adult demo accounts. Optional OpenAI-compatible LLM gateways can be configured via `.env`. Docker Compose files and a Caddy HTTPS guide are included for remote self-hosting.
 
-### Can adults use ArkheCamp remotely, and what is the difference between open-source code and paid mentors?
+### How do the behind-the-scenes mentors and investment partners work, and what is free vs. paid?
 
-Yes. Adult learners, educators, and independent founders use ArkheCamp remotely for four scenarios: remote AI teaching and hands-on practice, bilingual or overseas AI education programs, one-person company (OPC) business coaching, and cross-border business advisory that feeds directly into ArkheOS for pre-investment stress testing. All software code, 306 bilingual assets, 40 lessons, browser labs, whiteboards, WebRTC rooms, and the Mentor Desk are MIT-licensed and free to self-host. Behind the platform, the PhD-led team of real human business and AI mentors offers separate paid services on request, including written consultations, async messaging, live 1-on-1 calls, and scheduled review meetings.
+All software code, interactive learning games, 9 browser AI labs, DeepTutor, OpenMAIC, whiteboards, WebRTC rooms, and Mentor Desk are free open source under `MIT`, and the 1,060 official courses plus 306 workbench assets are free under `CC-BY-4.0`. Behind the open-source community, we are building a dedicated support team of academic and institutional AI mentors, business mentors, and investment institution / VC partners who respond to learner requests, coach project execution, and support promising real-world ventures (including hybrid youth camps, remote adult learners, OPC founders, overseas bilingual courses, and cross-border advisory). Live 1-on-1 consultations, written advisory, coaching calls, scheduled meetings, and incubation services from the mentor and investment partner team are separate community/paid services.
 
 ---
 
