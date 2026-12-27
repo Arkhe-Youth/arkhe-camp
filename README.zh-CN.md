@@ -6,14 +6,14 @@
 
 <p align="center">
   <strong>面向所有 AI 学习者的开源学习社区，重点服务非专业开发者、跨行业创业者与青少年</strong><br />
-  只有真正的兴趣，才能带你走向更广阔的世界 · 因材施教（1,060+ 双语课程、9 个零 API 实验室、DeepTutor 与 OpenMAIC）· 持续扩充的沉浸式互动学习游戏库（Transformer 王国 2D + 星火字堡 3D 等）· 幕后高校 AI/商业导师与投资机构伙伴支持
+  只有真正的兴趣，才能带你走向更广阔的世界 · 因材施教（1,060+ 双语课程、9 个零 API 实验室、DeepTutor 与 OpenMAIC）· 持续扩充的沉浸式互动学习游戏库（Transformer 王国 2D + 词灵号 3D 等）· 幕后高校 AI/商业导师与投资机构伙伴支持
 </p>
 
 <p align="center">
   <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/actions/workflows/ci.yml"><img src="https://github.com/jiangweiken22-cmd/arkhe-camp/actions/workflows/ci.yml/badge.svg" alt="CI 状态" /></a>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html"><img src="https://img.shields.io/badge/在线课程图谱-1%2C060%2B%20门双语课程-0284c7.svg" alt="1,060+ 在线课程图谱" /></a>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN"><img src="https://img.shields.io/badge/在线试玩-Transformer%20王国%20(5%20大世界)-ea580c.svg" alt="在线试玩 Transformer 王国 5 大世界知识小游戏" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN"><img src="https://img.shields.io/badge/3D%20在线试玩-星火字堡%20(Spark%20Hearth%203D)-b45309.svg" alt="在线试玩星火字堡 3D 移动炉心城堡" /></a>
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN"><img src="https://img.shields.io/badge/3D%20在线试玩-词灵号%20(TokenCraft%203D)-b45309.svg" alt="在线试玩词灵号 3D 玩懂大模型" /></a>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/"><img src="https://img.shields.io/badge/产品视频-在线播放%20(中文%20%7C%20EN)-0f766e.svg" alt="双语产品演示视频" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/开源协议-MIT%20%2B%20CC--BY--4.0-0f5c66.svg" alt="License: MIT + CC-BY-4.0" /></a>
   <img src="https://img.shields.io/badge/浏览器实验室-9%20个零%20API%20实验台-3178c6.svg" alt="9 个零 API 浏览器实验室" />
@@ -25,7 +25,7 @@
 <p align="center">
   <strong>快速入口：</strong>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN">Transformer 王国大冒险（5 大世界）</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN">星火字堡：移动炉心城堡（3D）</a>（手绘 3D 场景、3 页故事导览、手机虚拟摇杆、3 幕闯关 + 8 站图鉴，免安装离线 HTML，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/spark-hearth/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/spark-hearth">独立仓库</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>） ·
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN">词灵号：玩懂大模型（TokenCraft 3D）</a>（3D 蒸汽轨道飞船、6 大可生长机械器官、同船三档分级、夜班急诊台与 5 槽词灵造物台，免安装离线 HTML，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/tokencraft/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/tokencraft">独立仓库</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>） ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html">1,060+ 在线课程图谱</a> ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh">产品演示视频</a>
 </p>
@@ -83,7 +83,7 @@
 
 - **按兴趣选择自己的入口**：可以直接从互动游戏起步，打开 9 个零 API 浏览器 AI 实验室动手调参，在 7 大支柱 × 12 大学部的 1,060+ 门结构化双语课程里自由挑课，或顺着六站商业验证流程推进真实项目。
 - **DeepTutor 动态记忆与导师定向指派**：DeepTutor 双循环导学系统在后台持续追踪每个概念的掌握度与前置依赖，用引导式提问帮你理清思路（绝不代写方案）。学习者可以自主选修感兴趣的自选课，导师也能针对个人短板在后台定向指派必修课、知识课与实验课。
-- **沉浸式游戏化学习（持续扩充的游戏库）**：通过游戏闯关和动手互动，学习者可以在接触代码和论文之前先建立扎实的 AI 底层直觉。目前社区已上线两款原创免安装互动游戏（2D 五大世界像素闯关《Transformer 王国大冒险》和手绘 3D 炉心城堡冒险《星火字堡：移动炉心城堡》），更多互动学习游戏正在持续研发并陆续加入。
+- **沉浸式游戏化学习（持续扩充的游戏库）**：通过游戏闯关和动手互动，学习者可以在接触代码和论文之前先建立扎实的 AI 底层直觉。目前社区已上线两款原创免安装互动游戏（2D 五大世界像素闯关《Transformer 王国大冒险》和 3D 蒸汽轨道飞船冒险《词灵号：玩懂大模型》），更多互动学习游戏正在持续研发并陆续加入。
 - **社区幕后的高校导师与投资机构伙伴**：在开源学习社区背后，我们正在持续搭建一支由高校及科研背景的 AI 导师、商业导师与投资机构（VC）伙伴组成的幕后支持团队。团队协作响应学习者需求、辅导项目落地，并为具备潜力的真实创业项目提供成长与资源对接支持。*（开源与服务边界：软件平台、互动学习游戏、浏览器实验室与开源课程均按 `MIT` + `CC-BY-4.0` 协议免费开源；来自导师与投资伙伴团队的一对一咨询、顾问指导、连线会议与深度孵化属于单独的社区/付费服务。）*
 
 ### 日常教学与实践场景
@@ -206,65 +206,68 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
   </tr>
 </table>
 
-### 游戏 2：《星火字堡：移动炉心城堡》（手绘 3D Three.js · 3 幕闯关 + 8 站图鉴 · MIT）
+### 游戏 2：《词灵号：玩懂大模型》（3D Three.js · 6 座研究岛 + 双终章实战 + 同船三档分级 · MIT）
 
-**《星火字堡：移动炉心城堡》**（*Spark Hearth: Moving Word-Castle*）采用手绘质感 3D 场景，配有开场 3 页故事导览、手机端虚拟摇杆操作、3 幕递进剧情与 8 站交互式大模型原理图鉴。学习者驾驶一座能行走也能展翼飞行的 3D 炉心城堡，走完从分词到多词续写的完整链路。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/spark-hearth/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/spark-hearth)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [直达 8 站图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN)）。
+**《词灵号：玩懂大模型》**（*TokenCraft: Steam-Rail LLM Cruiser*）构建了自洽的 3D 蒸汽轨道飞船世界：磁暴断信后，《词灵号》沿空中蒸汽轨道收集半封残信并完成切词续写。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [夜班急诊台](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [5 槽词灵造物台](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [原理图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN)，同时保留 `spark-hearth.html` 路径兼容）。
 
-故事导览、三幕剧情与交互实验分工清晰：
-- **开场 3 页互动故事导览**：进入第 1 幕前配有 1 分钟图文故事引导，让零基础学习者、非技术背景读者和青少年迅速理解字堡世界的核心机制。
-- **第 1 幕 · 饥饿的城堡（`?chapter=1`）**：以单句（`城堡 饿 了，它 想 吃 [星火]。` / `Castle is hungry now, it wants to eat [Sparks].`）串联门牌号**位置编码**、金色香味丝带**自注意力**、中央锅炉房独立提炼（**FFN**）、楼体外露钢梁（**残差连接**）、3 层楼体堆叠与暮色云海 **Softmax 概率星环**。
-- **第 2 幕 · 真假苹果大迷案（`?chapter=2`）**：围绕一词多义语境（`咬一口 红苹果 很甜，再打开 苹果 去拍照 -> [手机]`）加入可开关的**位置编码打乱**实验（直观演示撤掉门牌号后的语序碰撞），并在后文位置升起**因果遮罩未来迷雾墙**，让前面的词元无法偷看尚未出现的词。
-- **第 3 幕 · 失控的炉温与接力长句（`?chapter=3`）**：开局炉温过热至 `T=1.8`，候选概率被拉平并在云海触发幻觉；旋动界面上的**实时炉温旋钮**降回 `T=0.7` 后，概率星环重新聚焦到正确词元（`宇航员 登上 月球，抬头 看见 闪亮 -> [地球]`），抵达极光终章后可点击**自回归接力**，把刚生成的词拼回句尾继续下一轮预测。
-- **8 站交互式大模型原理图鉴（`?codex=1`）与故事/专业双模式**：内置 8 个可动手小实验（切词与编号、词向量语义地图、位置编码、自注意力权重、因果遮罩迷雾墙、锅炉 FFN 与残差 `+x`、炉温 `T` 与 `Top-p` 抽词、自回归接力），并支持一键切换儿童故事口吻与工程专业术语。
+核心教学机制涵盖三大支柱：
+- **自洽蒸汽轨道飞船世界观 + 6 大可生长 3D 机械器官**：每通关一座研究岛，3D 船身真实长出对应机械器官，依次包含**三层提炼塔**（Transformer 底座）、**双指针偏好罗盘**（SFT/DPO 对齐）、**透明 KV 记忆水箱与档案飞艇**（KV Cache 与开卷 RAG）、**慢思考螺旋副炉**（多步推理与 RLVR）、**双联 MCP 机械臂与验权盾**（Tool Use 与多智能体职责分离）、以及 **8 瓣 MoE 分流灯塔与伴飞蒸馏徒弟艇**（混合专家与知识蒸馏）。
+- **同船三档分级（`9-11 岁` / `12-15 岁` / `16+ 与成人深度学习`）+ 100% 离线真计算核**：同一艘船上可随时切换三档深度，其中 `12-15` 档提供算力预算 3 星评价与 `#challenge=` URL 谜题对战，`16+` 档展开 8D 注意力矩阵、残差流、DPO/RLVR/KV 账单与 PyTorch/MCP 代码对照。底层采用 100% 离线真计算核，取消写死概率与糊锅强制拦截，选错线索照样升空并在云海实时算出偏移后的概率分布。
+- **6 座研究岛 + 双终章实战（夜班盲盒急诊台 + 5 槽词灵造物台）**：从 Transformer 底座一路覆盖到后训练、RAG、推理强化、MCP 多智能体与 MoE 蒸馏；终章支持在**夜班盲盒急诊台（`?mode=clinic`）**做随机故障盲盒排障自测，并在 **5 槽词灵造物台（`?mode=forge`）**调用 30 步微调曲线、可改写私有 RAG 故障规则与带验权锁的 MCP 接口，亲手拼装**古风作诗机**与**智能家电排障联动上门派单 Agent**。
 
-整套手绘 3D 关卡、3 页故事导览与 8 站图鉴打包为 `980.0 KiB` 单个离线 HTML 文件，内嵌 `MIT` 许可的 `Three.js r187`，运行全程零外部网络请求，支持中英双语即时切换（`zh-CN` / `en`）、桌面键鼠控制以及 `390×844` 手机端左手虚拟摇杆与触控飞行操作。
+整套 3D 飞船、6 座研究岛、双终章与原理图鉴打包为单个离线 HTML 文件，内嵌 `MIT` 许可的 `Three.js r187`，运行全程零外部网络请求，支持中英双语即时切换（`zh-CN` / `en`）、桌面键鼠控制与移动端触控操作。
 
-#### 3 幕关卡与 8 站图鉴直达入口
+#### 6 座研究岛、双终章与原理图鉴直达入口
 
-| 章节 / 模式 | 涵盖的核心机制 | 内置直达试玩 |
+| 研究岛 / 模式 | 船身 3D 机械器官与涵盖的核心机制 | 内置直达试玩 |
 | :--- | :--- | :--- |
-| **第 1 幕 · 饥饿的城堡** | 3 页故事导览、切词与门牌号位置编码、香味丝带自注意力、锅炉房 FFN、残差钢梁与三层叠楼 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=en) |
-| **第 2 幕 · 真假苹果大迷案** | 一词多义上下文消歧、位置编码打乱切换、未来迷雾墙因果遮罩 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=en) |
-| **第 3 幕 · 失控的炉温** | 实时炉温旋钮（`T=1.8` 幻觉对比 `T=0.7` 稳态星环）与极光自回归长句接力 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=en) |
-| **8 站互动大模型图鉴** | 8 个可动手原理小实验、炉匠徽章进度与故事/专业双模式切换 | [中文打开](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en) |
+| **第 1 岛 · Transformer 底座** | 三层提炼塔：残信切词、位置编码、自注意力、因果遮罩、FFN、残差流与云海 Softmax 星环 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=en) |
+| **第 2 岛 · SFT 与 DPO 对齐** | 双指针偏好罗盘：指令对话模板微调、正负回答偏好对比与 DPO 对齐边界 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=en) |
+| **第 3 岛 · KV Cache 与 RAG** | 透明 KV 记忆水箱与档案飞艇：KV 缓存显存复用账单、文档切片向量检索与开卷证据锚定 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=en) |
+| **第 4 岛 · 慢思考与 RLVR** | 慢思考螺旋副炉：多步推理链算力预算分配、确定性验证器与 RLVR 可验证奖励 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=en) |
+| **第 5 岛 · Tool Use 与 MCP** | 双联 MCP 机械臂与验权盾：结构化工具调用、验权锁护栏与多智能体职责分离 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=en) |
+| **第 6 岛 · MoE 与知识蒸馏** | 8 瓣 MoE 分流灯塔与伴飞蒸馏徒弟艇：稀疏专家门控分流、负载均衡与知识蒸馏 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=en) |
+| **终章 A · 夜班盲盒急诊台** | 随机抽取大模型故障盲盒，实战排查幻觉、上下文失忆、RAG 脱靶、推理跳步与 MCP 越权 | [中文打开](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=en) |
+| **终章 B · 5 槽词灵造物台** | 30 步微调曲线 + 可改写私有 RAG 故障规则 + 带验权锁 MCP 接口，拼装古风作诗机与智能家电排障派单 Agent | [中文打开](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=en) |
+| **原理图鉴（`?codex=1`）** | 6 大机械器官拆解、同船三档切换、8D 注意力矩阵、DPO/RLVR/KV 账单与 PyTorch/MCP 代码对照 | [中文打开](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=en) |
 
 #### 已上线游戏对比（更多游戏持续开发中）
 
 | 知识小游戏 | 形态与技术栈 | 单局时长 | 最适合的学习重点 | 在线试玩 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Transformer 王国大冒险** | 2D 16-bit 像素闯关，5 大独立世界（单文件离线 HTML，`MIT`） | 15-30 分钟（分关卡） | 逐项拆解底层机制：BPE 分词与词向量、RoPE 旋转位置编码、多头注意力与因果遮罩、残差/RMSNorm/KV-Cache GQA、温度与 `Top-p` 投机解码 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) |
-| **星火字堡：移动炉心城堡** | 手绘 3D 步行与飞行城堡，3 页故事导览、手机虚拟摇杆、3 幕剧情 + 8 站互动图鉴（`Three.js r187`，`980.0 KiB` 单文件离线 HTML，`MIT`） | 3-10 分钟（单幕或连闯三幕） | 立体空间前向传播直觉：门牌号与位置打乱、因果遮罩迷雾墙、香味丝带自注意力、锅炉房 FFN、残差钢梁、实时炉温幻觉排险、自回归长句接力与 8 站小实验 | [独立 Demo](https://jiangweiken22-cmd.github.io/spark-hearth/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/spark-hearth) |
-| **更多社区互动学习游戏** | 零安装单文件离线 HTML（`MIT`，中英双语） | 模块化短局 | 持续扩展 Agent 工作流、RAG 检索、后训练对齐与商业建模等游戏化主题 | 正在持续研发并陆续上线 |
+| **Transformer 王国大冒险** | 2D 16-bit 像素闯关，5 大独立世界（单文件离线 HTML，`MIT`） | 15-30 分钟（分关卡） | 逐项拆解 Transformer 推理底层机制：BPE 分词与词向量、RoPE 旋转位置编码、多头注意力与因果遮罩、残差/RMSNorm/KV-Cache GQA、温度与 `Top-p` 投机解码 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) |
+| **词灵号：玩懂大模型（TokenCraft）** | 3D 蒸汽轨道飞船，6 大可生长机械器官、同船三档分级（`9-11` / `12-15` / `16+`）、100% 离线真计算核、夜班急诊台与 5 槽词灵造物台（`Three.js r187`，单文件离线 HTML，`MIT`） | 5-25 分钟（单岛或 6 岛 + 双终章） | 现代大模型与 Agent 全栈直觉：从底座到 SFT/DPO、KV Cache 与 RAG、慢思考与 RLVR、MCP 多智能体、MoE 与知识蒸馏、`#challenge=` 谜题对战、8D 矩阵/PyTorch 代码与亲手拼装 Agent | [独立 Demo](https://jiangweiken22-cmd.github.io/tokencraft/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) |
+| **更多社区互动学习游戏** | 零安装单文件离线 HTML（`MIT`，中英双语） | 模块化短局 | 持续扩展多模态系统、评测基准与商业推演仿真等游戏化主题 | 正在持续研发并陆续上线 |
 
 #### 3D 实机画面图集
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-01-title.jpg" alt="星火字堡 3D 开场与 3 幕选关界面" width="100%" />
-      <p><strong>1. 开场与 3 幕选关</strong><br /><sub>左侧直接切换 3 幕剧情、故事/专业模式或 8 站图鉴，右侧展示带门牌序号的 3D 字堡与炉心城堡。</sub></p>
+      <img src="docs/media/game-sh-01-title.jpg" alt="词灵号 3D 蒸汽轨道飞船与同船三档分级选关界面" width="100%" />
+      <p><strong>1. 蒸汽轨道飞船与三档分级</strong><br /><sub>同船切换 <code>9-11 岁</code>、<code>12-15 岁</code>（算力预算 3 星与 <code>#challenge=</code> 对战）与 <code>16+</code> 深度学习档。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-02-ground-attention.jpg" alt="第 2 幕真假苹果大迷案与因果遮罩迷雾墙及金色注意力丝带" width="100%" />
-      <p><strong>2. 第 2 幕：因果遮罩与注意力</strong><br /><sub>未来迷雾墙挡住后文词元，金色香味丝带引导城堡结合语境区分红苹果水果与苹果手机。</sub></p>
+      <img src="docs/media/game-sh-02-ground-attention.jpg" alt="第 1-2 岛三层提炼塔与双指针偏好罗盘" width="100%" />
+      <p><strong>2. 第 1-2 岛：提炼塔与偏好罗盘</strong><br /><sub>收集残信切词续写，3D 船身依次长出三层提炼塔与 SFT/DPO 双指针偏好罗盘。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-05-ch3-hot-temp.jpg" alt="第 3 幕炉温 T=1.8 过热引发幻觉的概率星环" width="100%" />
-      <p><strong>3. 第 3 幕：失控炉温（<code>T=1.8</code>）</strong><br /><sub>高温状态把云海各候选词概率拉平，直接演示大模型在高温度下为何容易产生幻觉。</sub></p>
+      <img src="docs/media/game-sh-05-ch3-hot-temp.jpg" alt="100% 离线真计算核实时算出偏移概率星环" width="100%" />
+      <p><strong>3. 100% 离线真计算核</strong><br /><sub>取消写死概率与糊锅拦截，选错线索照样升空并在云海实时算出偏移概率分布。</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-03-flight-rings.jpg" alt="第 3 幕炉温调回 T=0.7 后的云海 Softmax 星环" width="100%" />
-      <p><strong>4. 第 3 幕：炉温归稳（<code>T=0.7</code>）</strong><br /><sub>旋低实时炉温旋钮收紧概率分布，三层叠楼展翼滑翔穿过云海里的目标 Softmax 星环。</sub></p>
+      <img src="docs/media/game-sh-03-flight-rings.jpg" alt="第 3-6 岛透明 KV 水箱、慢思考副炉、MCP 机械臂与 8 瓣 MoE 灯塔" width="100%" />
+      <p><strong>4. 第 3-6 岛：6 大可生长器官</strong><br /><sub>船身继续长出透明 KV 水箱与档案飞艇、慢思考螺旋副炉、双联 MCP 机械臂与 8 瓣 MoE 灯塔。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-04-aurora-finale.jpg" alt="极光尾声与自回归长句接力复盘" width="100%" />
-      <p><strong>5. 极光终章与自回归接力</strong><br /><sub>把刚选出的新词接回句尾继续下一轮预测，在带外露残差钢梁的三层字堡旁复盘整条流程。</sub></p>
+      <img src="docs/media/game-sh-04-aurora-finale.jpg" alt="夜班盲盒急诊台与 5 槽词灵造物台双终章实战" width="100%" />
+      <p><strong>5. 夜班急诊台与 5 槽词灵造物台</strong><br /><sub>盲盒排障自测，并用 30 步微调曲线、私有 RAG 规则与验权 MCP 拼装作诗机与家电派单 Agent。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-06-codex-labs.jpg" alt="8 站交互式大模型原理图鉴弹窗" width="100%" />
-      <p><strong>6. 8 站交互式原理图鉴</strong><br /><sub>涵盖切词、词向量、位置编码、自注意力、因果遮罩、FFN/残差、炉温采样与自回归接力 8 个互动小实验。</sub></p>
+      <img src="docs/media/game-sh-06-codex-labs.jpg" alt="词灵号原理图鉴与 16+ 档 8D 注意力矩阵及 PyTorch/MCP 代码对照" width="100%" />
+      <p><strong>6. 原理图鉴与 16+ 代码对照</strong><br /><sub>展开 8D 注意力矩阵、残差流、DPO/RLVR/KV 账单与 PyTorch / MCP 代码对照。</sub></p>
     </td>
   </tr>
 </table>
@@ -300,7 +303,7 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
     </td>
     <td width="50%" valign="top">
       <img src="./docs/media/shot-zh-02.jpg" alt="AI 原理启蒙馆：双互动知识小游戏与 9 个零 API 浏览器实验室" width="100%" />
-      <p><strong>2. AI 原理启蒙馆：双互动知识小游戏 + 9 个零 API 浏览器实验室</strong><br /><sub>顶部并排呈现《Transformer 王国大冒险（5 大世界）》与《星火字堡（3D）》入口卡片，下方衔接 4 个基础算法实验室与 5 个硬核工程实验室。</sub></p>
+      <p><strong>2. AI 原理启蒙馆：双互动知识小游戏 + 9 个零 API 浏览器实验室</strong><br /><sub>顶部并排呈现《Transformer 王国大冒险（5 大世界）》与《词灵号（TokenCraft 3D）》入口卡片，下方衔接 4 个基础算法实验室与 5 个硬核工程实验室。</sub></p>
     </td>
   </tr>
   <tr>
@@ -385,7 +388,7 @@ ArkheCamp 既面向各年龄段的开源社区自学者，也是 Arkhe Youth 青
 ### 3. 开源边界与幕后导师及投资机构支持说明
 
 > **开源范围与幕后支持服务边界**
-> - **软件平台、学习游戏、实验室与课程免费开源（[MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT)）**：工作台前后端代码、9 个浏览器实验室、原创互动学习游戏（《Transformer 王国大冒险》《星火字堡 3D》及持续新增的后续游戏）、DeepTutor 双循环、OpenMAIC 六幕课堂、上传工坊、开源社区与导师后台按 `MIT` 协议开源；`1,060` 门官方双语课程与 `306` 份工作台教学材料按 `CC-BY-4.0` 协议开源，非商与受限资料严格隔离为仅外链（详见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)）。
+> - **软件平台、学习游戏、实验室与课程免费开源（[MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT)）**：工作台前后端代码、9 个浏览器实验室、原创互动学习游戏（《Transformer 王国大冒险》《词灵号 3D》及持续新增的后续游戏）、DeepTutor 双循环、OpenMAIC 六幕课堂、上传工坊、开源社区与导师后台按 `MIT` 协议开源；`1,060` 门官方双语课程与 `306` 份工作台教学材料按 `CC-BY-4.0` 协议开源，非商与受限资料严格隔离为仅外链（详见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)）。
 > - **幕后高校 AI/商业导师与投资机构伙伴（独立社区/付费服务）**：在开源学习社区背后，我们正在持续搭建由高校及科研背景的 AI 导师、商业导师与投资机构（VC）伙伴组成的幕后支持团队。团队协作响应学习者需求、辅导真实项目落地，并为具备潜力的创业项目提供成长与资源对接支持。来自导师与投资伙伴团队的一对一咨询、顾问指导、线上连线、专题会议与深度孵化属于单独的社区/付费服务。
 
 ---
@@ -534,7 +537,7 @@ python3 contracts/tools/scan_secrets.py
 
 ### 仓库里内置了哪些课程、AI 原理实验室、互动学习游戏和商业验证功能？
 
-仓库包含 7 大支柱 × 12 大学部共 1,060 门官方双语课程（必修 120、知识 220、实验 180、自选 180、拓展 140、讨论 120、辩论 100），配套 40 节核心线性课与 306 份结构化工作台教学材料。游戏化学习方面，已上线两款免安装离线 HTML 游戏（2D 五大世界《Transformer 王国大冒险》与手绘 3D 《星火字堡：移动炉心城堡》，含 3 页故事导览、手机虚拟摇杆与 8 站图鉴），更多互动学习游戏仍在持续开发和扩充。AI 实践部分内置 9 个零 API 确定性浏览器实验室（分词、自注意力、词向量 RAG 拒答、推理扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由、20 例 Agent 评测与 MCP）、DeepTutor 动态掌握度导学、OpenMAIC 六幕多智能体课堂、课程上传工坊（120 MB MP4/WebM）、Datawhale 式组队学习营、28 个排错靶场、4 个 ArkheSim 仿真沙盒、5 行规格断网沙盒造物台与代码结构透视。商业验证部分提供六站项目流程、72 小时免登录手机扫码回执、预测值锁定、12 人定价沙盘、商业画布、Excalidraw 协作白板和 2-4 人 WebRTC 小队房间。
+仓库包含 7 大支柱 × 12 大学部共 1,060 门官方双语课程（必修 120、知识 220、实验 180、自选 180、拓展 140、讨论 120、辩论 100），配套 40 节核心线性课与 306 份结构化工作台教学材料。游戏化学习方面，已上线两款免安装离线 HTML 游戏（2D 五大世界《Transformer 王国大冒险》与 3D 蒸汽轨道飞船《词灵号：玩懂大模型》，含 6 大可生长 3D 机械器官、同船三档分级、夜班盲盒急诊台与 5 槽词灵造物台），更多互动学习游戏仍在持续开发和扩充。AI 实践部分内置 9 个零 API 确定性浏览器实验室（分词、自注意力、词向量 RAG 拒答、推理扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由、20 例 Agent 评测与 MCP）、DeepTutor 动态掌握度导学、OpenMAIC 六幕多智能体课堂、课程上传工坊（120 MB MP4/WebM）、Datawhale 式组队学习营、28 个排错靶场、4 个 ArkheSim 仿真沙盒、5 行规格断网沙盒造物台与代码结构透视。商业验证部分提供六站项目流程、72 小时免登录手机扫码回执、预测值锁定、12 人定价沙盘、商业画布、Excalidraw 协作白板和 2-4 人 WebRTC 小队房间。
 
 ### 没有配置大模型 API 密钥能在本地跑起 ArkheCamp 吗？需要哪些环境？
 

@@ -40,6 +40,7 @@ import {
   SPARK_HEARTH_CHAPTERS,
   SparkHearthModal,
   type SparkHearthChapter,
+  type SparkHearthMode,
 } from '@/components/SparkHearthModal';
 import type { CourseLabTabId, ExtendedLabTabId } from '@/data/coursePaths';
 import {
@@ -134,6 +135,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
   const [tkInitialWorld, setTkInitialWorld] = useState<number>(0);
   const [shModalOpen, setShModalOpen] = useState(false);
   const [shInitialChapter, setShInitialChapter] = useState<SparkHearthChapter>(1);
+  const [shInitialMode, setShInitialMode] = useState<SparkHearthMode>(1);
   const [shInitialCodex, setShInitialCodex] = useState(false);
 
   const openTransformerKingdom = (world = 0) => {
@@ -141,9 +143,15 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
     setTkModalOpen(true);
   };
 
-  const openSparkHearth = (opts?: { chapter?: SparkHearthChapter; codex?: boolean }) => {
-    setShInitialChapter(opts?.chapter ?? 1);
+  const openSparkHearth = (opts?: {
+    chapter?: SparkHearthChapter;
+    mode?: SparkHearthMode;
+    codex?: boolean;
+  }) => {
+    const nextChapter = opts?.chapter ?? 1;
+    setShInitialChapter(nextChapter);
     setShInitialCodex(Boolean(opts?.codex));
+    setShInitialMode(opts?.mode ?? (opts?.codex ? 'codex' : nextChapter));
     setShModalOpen(true);
   };
 
@@ -402,7 +410,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
       {/* ==================== 馆区一：9 大原生交互式 AI 原理与硬核实验室 ==================== */}
       {hall === 'labs' && (
         <section className="ai-labs-container" data-testid="ai-principle-labs">
-          {/* 双精选互动知识小游戏：Transformer 王国大冒险 (2D) + 星火字堡：移动炉心城堡 (3D) */}
+          {/* 双精选互动知识小游戏：Transformer 王国大冒险 (2D) + 词灵号：玩懂大模型 (TokenCraft 3D) */}
           <div
             data-testid="hub-dual-minigames-grid"
             style={{
@@ -490,7 +498,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
               </div>
             </div>
 
-            {/* 小游戏 2：星火字堡：移动炉心城堡（3D Three.js 全链路畅玩） */}
+            {/* 小游戏 2：词灵号：玩懂大模型（TokenCraft 3D 蒸汽轨道飞船） */}
             <div
               className="section-card"
               data-testid="hub-spark-hearth-card"
@@ -516,17 +524,17 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                       }}
                     >
                       <IconSpark size={12} />
-                      {tr('3D Three.js 小游戏 · 零 API 离线可玩', '3D Three.js Mini-Game · Zero-API Offline')}
+                      {tr('3D Three.js 小游戏 · 100% 离线真计算核', '3D Three.js Mini-Game · 100% Offline Real Compute')}
                     </span>
-                    <span className="chip num">{tr('3 幕闯关 · 炉温旋钮 · 8 站图鉴', '3 Chapters · Live Temp · 8-Lab Codex')}</span>
+                    <span className="chip num">{tr('6 岛生长器官 · 三档分级 · 双终章', '6 Ship Organs · 3 Tiers · Dual Finales')}</span>
                   </div>
                   <h2 className="h3" style={{ marginTop: 2 }}>
-                    {tr('星火字堡：移动炉心城堡（3D）', 'Spark Hearth: Moving Word-Castle (3D)')}
+                    {tr('词灵号：玩懂大模型（TokenCraft 3D）', 'TokenCraft: Steam-Rail LLM Cruiser (3D)')}
                   </h2>
                   <p className="xs muted" style={{ maxWidth: '64ch' }}>
                     {tr(
-                      '与《Transformer 王国大冒险》分关深挖互补：在会走会飞的 3D 城堡中连续体验 3 幕互动剧情（饥饿城堡、真假苹果因果遮罩、失控炉温与自回归长句接力），可实时旋动炉温 T 观察幻觉、打乱门牌号位置编码、切换故事与专业术语，并内置 8 站交互式大模型原理图鉴。',
-                      'Complements Transformer Kingdom with 3 playable 3D Three.js chapters (Hungry Castle, Two-Apples Causal Mask, and Runaway Furnace & Word Relay). Turn the live Temperature dial to trigger and tame hallucinations, test positional scrambling, toggle Story/Pro terms, and explore 8 interactive LLM Codex labs.',
+                      '磁暴断信后驾驶《词灵号》沿蒸汽轨道收集残信切词续写；通关 6 座研究岛让 3D 船身真实长出三层提炼塔、偏好罗盘、透明 KV 水箱与档案飞艇、慢思考螺旋副炉、双联 MCP 机械臂与 8 瓣 MoE 灯塔；支持 9-11 / 12-15 / 16+ 同船三档分级、实时真计算概率升空，以及夜班盲盒急诊台与 5 槽词灵造物台实战。',
+                      'Pilot the steam-rail cruiser TokenCraft after a magnetic storm to collect and complete broken letters. Clear 6 research islands to grow 3D mechanical ship organs across Transformer base, SFT/DPO, KV Cache & RAG, Slow Thinking & RLVR, MCP Multi-Agent tools, and MoE & Distillation, with 3 tiers (9-11 / 12-15 / 16+), live sky probability compute, Night-Shift Triage, and a 5-Slot Agent Forge.',
                     )}
                   </p>
                 </div>
@@ -542,14 +550,14 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   }}
                 >
                   <IconSpark size={14} />
-                  {tr('启动 3D 移动字堡冒险', 'Launch 3D Word-Castle')}
+                  {tr('登船启动《词灵号 3D》', 'Launch TokenCraft 3D')}
                 </button>
               </div>
 
               <div
                 style={{
                   display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(145px, 1fr))',
                   gap: 8,
                 }}
               >
@@ -573,11 +581,67 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                     }}
                   >
                     <strong className="xs" style={{ color: '#9a3412' }}>
-                      {isEn ? chapter.titleEn : chapter.titleZh}
+                      {isEn ? chapter.shortEn : chapter.shortZh}
                     </strong>
                     <span className="xs muted">{isEn ? chapter.conceptEn : chapter.conceptZh}</span>
                   </button>
                 ))}
+
+                <button
+                  type="button"
+                  data-testid="hub-sh-clinic"
+                  onClick={() => openSparkHearth({ mode: 'clinic' })}
+                  style={{
+                    textAlign: 'left',
+                    padding: '8px 10px',
+                    borderRadius: 'var(--r-btn)',
+                    border: '1px solid #5eead4',
+                    background: '#f0fdfa',
+                    color: 'var(--ink)',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 3,
+                  }}
+                >
+                  <strong className="xs" style={{ color: '#0f766e' }}>
+                    {tr('夜班盲盒急诊台', 'Night-Shift Triage')}
+                  </strong>
+                  <span className="xs muted">
+                    {tr(
+                      '随机故障盲盒自测：排查幻觉、失忆、RAG 脱靶与越权工具调用',
+                      'Blind-box fault diagnosis across hallucination, KV memory, RAG & MCP',
+                    )}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  data-testid="hub-sh-forge"
+                  onClick={() => openSparkHearth({ mode: 'forge' })}
+                  style={{
+                    textAlign: 'left',
+                    padding: '8px 10px',
+                    borderRadius: 'var(--r-btn)',
+                    border: '1px solid #fb923c',
+                    background: '#fff7ed',
+                    color: 'var(--ink)',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 3,
+                  }}
+                >
+                  <strong className="xs" style={{ color: '#9a3412' }}>
+                    {tr('5 槽词灵造物台', '5-Slot Agent Forge')}
+                  </strong>
+                  <span className="xs muted">
+                    {tr(
+                      '30 步微调 + 私有 RAG + 验权 MCP 拼装古风作诗机与家电派单 Agent',
+                      '30-step fine-tune, editable RAG & auth MCP for Poetry & Dispatch Agents',
+                    )}
+                  </span>
+                </button>
 
                 <button
                   type="button"
@@ -597,12 +661,12 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   }}
                 >
                   <strong className="xs" style={{ color: '#92400e' }}>
-                    {tr('8 站互动图鉴', '8-Station LLM Codex')}
+                    {tr('原理图鉴', 'Principle Codex')}
                   </strong>
                   <span className="xs muted">
                     {tr(
-                      '切词 · 词向量 · 位置 · 注意力 · 因果遮罩 · FFN/残差 · 炉温 · 接力',
-                      'Tokens, Embeddings, Position, Attention, Mask, FFN/+x, Temp & Relay',
+                      '6 大机械器官 · 同船三档分级 · 8D 矩阵与 PyTorch/MCP 代码对照',
+                      '6 ship organs, 3 learner tiers, 8D matrices & PyTorch/MCP code',
                     )}
                   </span>
                 </button>
@@ -1879,6 +1943,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
       <SparkHearthModal
         open={shModalOpen}
         initialChapter={shInitialChapter}
+        initialMode={shInitialMode}
         initialCodex={shInitialCodex}
         lang={isEn ? 'en' : 'zh-CN'}
         onClose={() => setShModalOpen(false)}

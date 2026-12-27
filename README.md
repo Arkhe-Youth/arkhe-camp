@@ -6,14 +6,14 @@
 
 <p align="center">
   <strong>An open-source AI learning community for non-technical builders, cross-industry founders, youth, and adults</strong><br />
-  Only genuine interest leads you into a broader world · Personalized learning across 1,060+ bilingual courses &amp; 9 zero-API labs · Growing library of interactive learning games (Transformer Kingdom 2D + Spark Hearth 3D &amp; more) · DeepTutor &amp; OpenMAIC · Behind-the-scenes academic AI/business mentors &amp; investment partners
+  Only genuine interest leads you into a broader world · Personalized learning across 1,060+ bilingual courses &amp; 9 zero-API labs · Growing library of interactive learning games (Transformer Kingdom 2D + TokenCraft 3D &amp; more) · DeepTutor &amp; OpenMAIC · Behind-the-scenes academic AI/business mentors &amp; investment partners
 </p>
 
 <p align="center">
   <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/actions/workflows/ci.yml"><img src="https://github.com/jiangweiken22-cmd/arkhe-camp/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html"><img src="https://img.shields.io/badge/Course%20Atlas-1%2C060%2B%20Courses%20Live-0284c7.svg" alt="Interactive 1,060+ Course Atlas" /></a>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en"><img src="https://img.shields.io/badge/Play%20Online-Transformer%20Kingdom%20(5%20Worlds)-ea580c.svg" alt="Play Transformer Kingdom 5-World Knowledge Mini-Game Online" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en"><img src="https://img.shields.io/badge/Play%203D%20Online-Spark%20Hearth%203D-b45309.svg" alt="Play Spark Hearth 3D Moving Word-Castle Online" /></a>
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en"><img src="https://img.shields.io/badge/Play%203D%20Online-TokenCraft%203D-b45309.svg" alt="Play TokenCraft 3D Steam-Rail LLM Cruiser Online" /></a>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/"><img src="https://img.shields.io/badge/Video%20Player-Watch%20Online%20(EN%20%7C%20中文)-0f766e.svg" alt="Online Bilingual Video Player" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT%20%2B%20CC--BY--4.0-0f5c66.svg" alt="License: MIT + CC-BY-4.0" /></a>
   <img src="https://img.shields.io/badge/Browser%20AI%20Labs-9%20Zero--API%20Labs-3178c6.svg" alt="9 Zero-API Browser AI Labs" />
@@ -25,7 +25,7 @@
 <p align="center">
   <strong>Quick links:</strong>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en">Transformer Kingdom (5 Worlds)</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en">Spark Hearth 3D</a> (hand-painted 3D, 3-page story tour, mobile virtual joystick, 3 chapters + 8-lab Codex, zero-install offline HTML, bilingual <code>en</code> / <code>zh-CN</code>; <a href="https://jiangweiken22-cmd.github.io/spark-hearth/">Standalone Demo</a> · <a href="https://github.com/jiangweiken22-cmd/spark-hearth">Standalone Repo</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>) ·
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en">TokenCraft 3D</a> (3D steam-rail cruiser, 6 growable mechanical organs across 6 islands, 3 tiers for ages 9-11 / 12-15 / 16+, Night-Shift Triage &amp; 5-Slot Forge, zero-install offline HTML, bilingual <code>en</code> / <code>zh-CN</code>; <a href="https://jiangweiken22-cmd.github.io/tokencraft/">Standalone Demo</a> · <a href="https://github.com/jiangweiken22-cmd/tokencraft">Standalone Repo</a> · <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0">Release v1.1.0</a>) ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html">Interactive 1,060+ Course Atlas</a> ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=en">Walkthrough Video</a>
 </p>
@@ -83,7 +83,7 @@ People arrive with different ages, backgrounds, goals, and starting points. Arkh
 
 - **Multiple ways to start**: Begin with an interactive learning game, test concepts inside 9 zero-API browser AI labs, explore 1,060+ structured courses across 7 pillars and 12 departments, or move through a six-station business validation path.
 - **Adaptive pacing with DeepTutor and human mentors**: DeepTutor tracks concept mastery and prerequisite dependencies behind the scenes while guiding learners with Socratic questions (never writing assignments for them). Learners self-enroll in electives that catch their curiosity, while mentors can assign required, knowledge, or lab courses tailored to each person.
-- **Immersive game-based learning (continuously growing library)**: You can build real AI intuition through play before ever opening a paper or code editor. Two original zero-install games are already live (**Transformer Kingdom**, a 5-world 2D adventure, and **Spark Hearth: Moving Word-Castle**, a hand-painted 3D adventure), and more interactive learning games are continuously being built and added.
+- **Immersive game-based learning (continuously growing library)**: You can build real AI intuition through play before ever opening a paper or code editor. Two original zero-install games are already live (**Transformer Kingdom**, a 5-world 2D adventure, and **TokenCraft: Steam-Rail LLM Cruiser**, a 3D steam-rail airship adventure), and more interactive learning games are continuously being built and added.
 - **Academic mentors and investment partners behind the community**: Behind this open-source learning community, we are building a dedicated support team of academic and institutional mentors (both AI mentors and business mentors) working alongside investment institution and VC partners. Together they answer learner requests behind the scenes, coach hands-on project execution, and support promising real-world ventures as they grow. *(Licensing and service boundary: the software platform, learning games, browser labs, and open curriculum are free open source under `MIT` + `CC-BY-4.0`. Live 1-on-1 consultations, written advisory, coaching calls, and incubation services from the mentor and investment partner team are separate community/paid services.)*
 
 ### Where ArkheCamp fits in daily practice
@@ -206,65 +206,68 @@ Across 5 distinct gameplay modes, learners walk through the complete Transformer
   </tr>
 </table>
 
-### Game 2: *Spark Hearth: Moving Word-Castle* (Hand-Painted 3D Three.js · 3 Chapters + 8-Lab Codex, MIT)
+### Game 2: *TokenCraft: Steam-Rail LLM Cruiser* (3D Three.js · 6 Islands + Dual Finales + 3 Tiers, MIT)
 
-***Spark Hearth: Moving Word-Castle*** (`星火字堡：移动炉心城堡`) pairs hand-painted 3D scenery with a 3-chapter walking-and-flying furnace castle adventure, a 3-page interactive story tour for first-time players, mobile virtual joystick controls, and an 8-station interactive LLM Codex. Play directly on the [Standalone Demo Page](https://jiangweiken22-cmd.github.io/spark-hearth/) ([Standalone GitHub Repo](https://github.com/jiangweiken22-cmd/spark-hearth)), or launch ArkheCamp's built-in build ([Play Built-in (EN)](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [8-Station Codex](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en)).
+***TokenCraft: Steam-Rail LLM Cruiser*** (`词灵号：玩懂大模型`) places learners aboard a 3D steam-rail cruiser after a magnetic storm breaks sky communications. Travelling along aerial tracks, the ship collects half-finished broken letters to tokenize and complete them. Play directly on the [Standalone Demo Page](https://jiangweiken22-cmd.github.io/tokencraft/) ([Standalone GitHub Repo](https://github.com/jiangweiken22-cmd/tokencraft)), or launch ArkheCamp's built-in build ([Play Built-in (EN)](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [Night-Shift Triage](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=en) · [5-Slot Forge](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=en) · [Principle Codex](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=en), with `spark-hearth.html` retained for path compatibility).
 
-Across three progressive chapters, learners pilot the 3D castle from raw sentence tokenization to multi-token generation:
-- **3-Page Interactive Story Tour**: A one-minute visual introduction before Chapter 1 helps complete beginners, youth, and non-technical readers pick up the core castle metaphor immediately.
-- **Chapter 1 · The Hungry Castle (`?chapter=1`)**: Walks through one complete forward pass (`Castle is hungry now, it wants to eat [Sparks].` / `城堡 饿 了，它 想 吃 [星火]。`), linking numbered Word-Castles (`Positional Encoding`), golden scent beams (`Self-Attention`), the central Boiler House (`FFN`), exterior structural steel beams (`Residual Connection`), 3-story vertical stacking, and cloud-sea `Softmax` Star Rings.
-- **Chapter 2 · The Two-Apples Mystery (`?chapter=2`)**: Uses context disambiguation (`Bite red apple so sweet, then open Apple for photos -> [Phone]` / `咬一口 红苹果 很甜，再打开 苹果 去拍照 -> [手机]`), adds a live **Position Scramble** toggle to show bag-of-words collisions when order vanishes, and raises a **Causal Mask** future fog wall so earlier tokens cannot peek ahead.
-- **Chapter 3 · Runaway Furnace & Word Relay (`?chapter=3`)**: Starts with an overheated furnace (`T=1.8`) that flattens candidate probabilities into hallucinations on `Astronaut lands on the Moon, looks up and sees glowing -> [Earth]`. Turning the **live Furnace Temperature dial** back to `T=0.7` sharpens the cloud-sea Star Rings, and the Aurora Finale opens an **Autoregressive Word Relay** that feeds each chosen token back into the sentence to predict the next one.
-- **8-Station Interactive LLM Codex (`?codex=1`) & Story/Pro Toggle**: Includes eight hands-on mini-labs (Tokenization & IDs, Embedding Meaning Map, Positional Encoding, Self-Attention Weights, Causal Mask Fog Wall, Boiler FFN & Residual `+x`, Furnace Temp `T` & `Top-p` Sampling, and Autoregressive Relay) alongside an instant Kid/Story vs. Pro terminology switch.
+Core gameplay and learning architecture:
+- **Steam-Rail Cruiser Worldview + 6 Growable 3D Mechanical Organs**: Clearing each research island physically grows a matching mechanical organ onto the 3D hull: a **3-story refinement tower** (Transformer base), a **dual-needle preference compass** (SFT/DPO alignment), a **transparent KV memory tank & archive blimp** (KV Cache & RAG), a **slow-thinking spiral auxiliary furnace** (Chain-of-Thought & RLVR), **twin MCP mechanical arms & auth shield** (structured Tool Use & multi-agent separation), and an **8-petal MoE routing lighthouse & escort distillation apprentice skiff** (Mixture-of-Experts & knowledge distillation).
+- **Three Age/Depth Tiers on One Ship + 100% Offline Real Compute Core**: Switch aboard the same ship across `Ages 9-11`, `Ages 12-15` (adding compute-budget 3-star scoring and `#challenge=` URL puzzle battles), and `16+ & Adult Deep Dive` (unfolding live 8D attention matrices, residual streams, DPO/RLVR/KV cost ledgers, and side-by-side PyTorch & MCP code references). Hardcoded probabilities and artificial "burnt-pot" blocks are removed: picking weak or misleading clues still launches the ship into the sky and computes the resulting skewed probability distribution live.
+- **6 Research Islands + Dual Finale Challenges (Night-Shift Triage + 5-Slot Forge)**: Progresses from Transformer foundations through SFT/DPO alignment, KV Cache & RAG, Slow Thinking & RLVR, Tool Use/MCP multi-agent separation, and MoE & Distillation. The dual finales let learners run blind-box troubleshooting self-tests at the **Night-Shift Blind-Box Triage Clinic (`?mode=clinic`)**, then open the **5-Slot TokenCraft Forge (`?mode=forge`)** with a 30-step fine-tuning curve, editable private RAG troubleshooting rules, and auth-locked MCP interfaces to assemble a **Classical Poetry Composer** and a **Smart-Appliance Troubleshooting & Home-Dispatch Agent**.
 
-The full hand-painted 3-chapter game, 3-page story tour, and 8-station Codex ship inside a single `980.0 KiB` offline HTML file with vendored MIT `Three.js r187` and zero external network requests, supporting live `en` / `zh-CN` switching, desktop keyboard/mouse controls, and a responsive `390×844` mobile virtual joystick for walking and flying on phones.
+The complete 3D cruiser, 6 islands, dual finales, and Principle Codex ship inside a single offline HTML file with vendored MIT `Three.js r187` and zero external network requests, supporting live `en` / `zh-CN` switching, desktop keyboard/mouse controls, and responsive mobile touch controls.
 
-#### 3-Chapter & Codex Direct Links
+#### 6-Island, Dual-Finale & Codex Direct Links
 
-| Chapter / Mode | Core Mechanics & Concepts | Direct Built-in Play Link |
+| Island / Mode | 3D Mechanical Organ & Core LLM Concepts | Direct Built-in Play Link |
 | :--- | :--- | :--- |
-| **Ch 1 · Hungry Castle** | 3-page story tour, tokenization, door-number Positional Encoding, Self-Attention scent beams, FFN boiler, Residual steel beams, 3-story stacking | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=1&lang=zh-CN) |
-| **Ch 2 · Two-Apples Mystery** | Polysemy context disambiguation, live Position Scramble toggle, Causal Mask future fog wall | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=2&lang=zh-CN) |
-| **Ch 3 · Runaway Furnace** | Live Furnace Temperature dial (`T=1.8` hallucination vs `T=0.7` balanced rings), Autoregressive Word Relay | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?chapter=3&lang=zh-CN) |
-| **8-Station LLM Codex** | Eight interactive principle mini-labs with badge tracking and live Story/Pro mode switch | [Open EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?codex=1&lang=zh-CN) |
+| **Island 1 · Transformer Base** | 3-story refinement tower: broken-letter tokenization, position encoding, self-attention, causal mask, FFN, residual stream, Softmax flight | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=zh-CN) |
+| **Island 2 · SFT & DPO Alignment** | Dual-needle preference compass: instruction chat formatting, chosen/rejected response pairs, DPO preference alignment | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=zh-CN) |
+| **Island 3 · KV Cache & RAG** | Transparent KV memory tank & archive blimp: KV-Cache reuse ledger, external chunk retrieval, grounded citations | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=zh-CN) |
+| **Island 4 · Slow Thinking & RLVR** | Slow-thinking spiral auxiliary furnace: multi-step reasoning budget, deterministic verifiers, RLVR reward signals | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=zh-CN) |
+| **Island 5 · Tool Use & MCP** | Twin MCP mechanical arms & auth shield: structured tool calls, permission verification locks, multi-agent role separation | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=zh-CN) |
+| **Island 6 · MoE & Distillation** | 8-petal MoE routing lighthouse & escort distillation skiff: sparse Top-k expert routing, load balance, student distillation | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=zh-CN) |
+| **Finale A · Night-Shift Triage** | Randomized blind-box LLM fault diagnosis across hallucination, context loss, RAG miss, unverified reasoning, and MCP permissions | [Open EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) |
+| **Finale B · 5-Slot Agent Forge** | 30-step fine-tuning curve, editable private RAG fault rules, and auth-locked MCP interfaces for Classical Poetry & Smart-Appliance Dispatch Agents | [Open EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) |
+| **Interactive Principle Codex** | Full organ reference, 3-tier selector (`9-11` / `12-15` / `16+`), 8D attention matrices, DPO/RLVR/KV ledgers & PyTorch/MCP code | [Open EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN) |
 
 #### Comparison: Current Live Games (More in Development)
 
 | Mini-Game | Format & Stack | Session Length | Best Learning Focus | Live Play |
 | :--- | :--- | :--- | :--- | :--- |
-| **Transformer Kingdom** | 2D 16-bit pixel platformer, 5 standalone worlds (single offline HTML, `MIT`) | 15-30 min (stage by stage) | Mechanism-by-mechanism depth: BPE and embeddings, RoPE clocks, causal masking and polysemy attention, residuals/RMSNorm/KV-Cache GQA, and Temperature/`Top-p` speculative decoding | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) |
-| **Spark Hearth: Moving Word-Castle** | Hand-painted 3D walking and flying castle, 3-page story tour, mobile virtual joystick, 3 chapters + 8-station Codex (`Three.js r187`, `980.0 KiB` single offline HTML, `MIT`) | 3-10 min (1 chapter or full 3-act run) | Spatial 3D forward-pass intuition: positional door numbers & scrambling, Causal Mask fog wall, attention beams, FFN boiler, residual steel beams, live Furnace Temperature hallucination dial, Autoregressive Relay, and 8 interactive Codex labs | [Standalone Demo](https://jiangweiken22-cmd.github.io/spark-hearth/) · [Built-in EN](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/spark-hearth.html?lang=zh-CN) · [Repo](https://github.com/jiangweiken22-cmd/spark-hearth) |
-| **Upcoming Community Learning Games** | Zero-install interactive HTML games (`MIT`, bilingual `en` / `zh-CN`) | Modular short runs | Continuously expanding coverage of agent workflows, RAG retrieval, post-training, and business modeling through play | In active development inside ArkheCamp |
+| **Transformer Kingdom** | 2D 16-bit pixel platformer, 5 standalone worlds (single offline HTML, `MIT`) | 15-30 min (stage by stage) | Mechanism-by-mechanism Transformer depth: BPE and embeddings, RoPE clocks, causal masking and polysemy attention, residuals/RMSNorm/KV-Cache GQA, and Temperature/`Top-p` speculative decoding | [Play EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) |
+| **TokenCraft: Steam-Rail LLM Cruiser** | 3D steam-rail cruiser with 6 growable mechanical organs, 3 tiers (`9-11` / `12-15` / `16+`), 100% offline real compute core, Night-Shift Triage & 5-Slot Forge (`Three.js r187`, single offline HTML, `MIT`) | 5-25 min (per island or full 6-island + finale voyage) | End-to-end modern LLM & Agent stack: Transformer base, SFT/DPO alignment, KV Cache & RAG, Slow Thinking & RLVR, MCP multi-agent tools, MoE & Distillation, `#challenge=` battles, 8D matrices/PyTorch code, and hands-on Agent building | [Standalone Demo](https://jiangweiken22-cmd.github.io/tokencraft/) · [Built-in EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [Repo](https://github.com/jiangweiken22-cmd/tokencraft) |
+| **Upcoming Community Learning Games** | Zero-install interactive HTML games (`MIT`, bilingual `en` / `zh-CN`) | Modular short runs | Continuously expanding coverage of multimodal systems, evaluation harnesses, and venture simulations through play | In active development inside ArkheCamp |
 
 #### 3D Gameplay Screenshots
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-01-title.jpg" alt="Spark Hearth 3D title scene with 3-chapter picker and Codex entry" width="100%" />
-      <p><strong>1. Title &amp; 3-Chapter Picker</strong><br /><sub>Launch any of the 3 chapters, toggle Story/Pro terms, or open the 8-Station Codex directly beside the 3D furnace castle.</sub></p>
+      <img src="docs/media/game-sh-01-title.jpg" alt="TokenCraft 3D steam-rail cruiser deck with 6 research islands and 3-tier selector" width="100%" />
+      <p><strong>1. Steam-Rail Cruiser &amp; 3 Tiers</strong><br /><sub>Board TokenCraft across <code>9-11</code>, <code>12-15</code> (compute-budget 3-star scoring &amp; <code>#challenge=</code> battles), or <code>16+</code> deep dive.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-02-ground-attention.jpg" alt="Chapter 2 Two-Apples Mystery with Causal Mask fog wall and golden attention beams" width="100%" />
-      <p><strong>2. Ch 2: Causal Mask &amp; Attention</strong><br /><sub>The future fog wall blocks lookahead while golden attention scent beams separate orchard fruit from the phone brand.</sub></p>
+      <img src="docs/media/game-sh-02-ground-attention.jpg" alt="Islands 1-2 growing the 3-story Transformer refinement tower and dual-needle preference compass" width="100%" />
+      <p><strong>2. Islands 1-2: Tower &amp; Compass</strong><br /><sub>Collect broken letters along sky rails and grow the 3-story Transformer tower and SFT/DPO preference compass.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-05-ch3-hot-temp.jpg" alt="Chapter 3 Runaway Furnace at T=1.8 showing flattened probabilities and hallucination" width="100%" />
-      <p><strong>3. Ch 3: Runaway Furnace (<code>T=1.8</code>)</strong><br /><sub>High furnace temperature flattens candidate probabilities across the cloud sea, showing how hallucinations arise.</sub></p>
+      <img src="docs/media/game-sh-05-ch3-hot-temp.jpg" alt="100% offline real compute core calculating skewed probability rings in the sky" width="100%" />
+      <p><strong>3. 100% Offline Real Compute</strong><br /><sub>Picking weak clues still launches into the sky and computes the skewed probability distribution live.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-03-flight-rings.jpg" alt="Chapter 3 balanced furnace temperature T=0.7 cloud-sea Softmax star rings" width="100%" />
-      <p><strong>4. Ch 3: Balanced Dial (<code>T=0.7</code>)</strong><br /><sub>Lowering the live Temperature dial sharpens the distribution so the 3-story winged castle flies through the winning Star Ring.</sub></p>
+      <img src="docs/media/game-sh-03-flight-rings.jpg" alt="Islands 3-6 mechanical organs including KV tank, archive blimp, RLVR furnace, MCP arms, and 8-petal MoE lighthouse" width="100%" />
+      <p><strong>4. Islands 3-6: 6 Growable Organs</strong><br /><sub>Expand the hull with the KV tank &amp; archive blimp, slow-thinking RLVR furnace, twin MCP arms, and 8-petal MoE lighthouse.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-04-aurora-finale.jpg" alt="Aurora finale with autoregressive word relay sentence extension" width="100%" />
-      <p><strong>5. Aurora Finale &amp; Word Relay</strong><br /><sub>Feeds each predicted token back to the end of the prompt to continue generating, paired with a stage-by-stage concept recap.</sub></p>
+      <img src="docs/media/game-sh-04-aurora-finale.jpg" alt="Night-Shift Blind-Box Triage Clinic and 5-Slot TokenCraft Forge dual finales" width="100%" />
+      <p><strong>5. Night Clinic &amp; 5-Slot Forge</strong><br /><sub>Diagnose blind-box faults and assemble Classical Poetry &amp; Smart-Appliance Dispatch Agents with 30-step fine-tuning, RAG &amp; MCP.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="docs/media/game-sh-06-codex-labs.jpg" alt="8-Station Interactive LLM Codex modal with hands-on labs" width="100%" />
-      <p><strong>6. 8-Station Interactive Codex</strong><br /><sub>Eight hands-on LLM labs (tokenization, embeddings, position, attention, causal mask, FFN/+x, temperature, relay) with Story/Pro mode.</sub></p>
+      <img src="docs/media/game-sh-06-codex-labs.jpg" alt="Principle Codex with 16+ 8D attention matrices, DPO/RLVR/KV ledgers, and PyTorch/MCP code views" width="100%" />
+      <p><strong>6. Codex &amp; 16+ Code Reference</strong><br /><sub>Inspect 8D attention matrices, residual streams, DPO/RLVR/KV cost ledgers, and side-by-side PyTorch &amp; MCP code.</sub></p>
     </td>
   </tr>
 </table>
@@ -300,7 +303,7 @@ The workbench brings together the 1,060-course catalog, dual knowledge mini-game
     </td>
     <td width="50%" valign="top">
       <img src="./docs/media/shot-en-02.jpg" alt="AI Enlightenment Hub: Dual Knowledge Mini-Games and 9 Zero-API Browser AI Labs" width="100%" />
-      <p><strong>2. AI Enlightenment Hub: Dual Knowledge Mini-Games + 9 Zero-API Browser AI Labs</strong><br /><sub>Transformer Kingdom (5 Worlds) and Spark Hearth 3D launch cards sit side by side above the 4 foundations labs and 5 hardcore engineering labs.</sub></p>
+      <p><strong>2. AI Enlightenment Hub: Dual Knowledge Mini-Games + 9 Zero-API Browser AI Labs</strong><br /><sub>Transformer Kingdom (5 Worlds) and TokenCraft 3D launch cards sit side by side above the 4 foundations labs and 5 hardcore engineering labs.</sub></p>
     </td>
   </tr>
   <tr>
@@ -385,7 +388,7 @@ Non-technical learners, cross-industry founders, educators, and independent buil
 ### 3. Open-source boundary vs. behind-the-scenes mentors and investment partners
 
 > **Clear boundary between open source and human advisory/incubation**
-> - **Free open-source platform, games, labs, and curriculum ([MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT))**: The workbench codebase, 9 browser AI labs, interactive learning games (Transformer Kingdom, Spark Hearth 3D, and upcoming releases), DeepTutor dual-loop engine, OpenMAIC classroom, Upload Studio, Open Community Hub, and Mentor Desk are released under `MIT`. Original bilingual curriculum units (`1,060` official courses and `306` workbench assets) are released under `CC-BY-4.0`, with non-commercial references isolated strictly as `External-Link-Only` (see [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)).
+> - **Free open-source platform, games, labs, and curriculum ([MIT](./LICENSE) + [CC-BY-4.0](./LICENSE-CONTENT))**: The workbench codebase, 9 browser AI labs, interactive learning games (Transformer Kingdom, TokenCraft 3D, and upcoming releases), DeepTutor dual-loop engine, OpenMAIC classroom, Upload Studio, Open Community Hub, and Mentor Desk are released under `MIT`. Original bilingual curriculum units (`1,060` official courses and `306` workbench assets) are released under `CC-BY-4.0`, with non-commercial references isolated strictly as `External-Link-Only` (see [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)).
 > - **Behind-the-scenes mentors and investment partners (separate community/paid services)**: Behind the open-source learning community, we are building a dedicated support team of academic and institutional mentors (AI mentors and business mentors) alongside investment institution / VC partners. They collaborate behind the scenes to answer learner requests, guide hands-on project execution, and support promising real-world ventures. Live 1-on-1 consultations, written advisory, coaching calls, meetings, and venture incubation services from the mentor and investment team are separate community/paid services.
 
 ---
@@ -534,7 +537,7 @@ ArkheCamp enforces four rules in software and database permissions. First, the S
 
 ### What courses, AI labs, interactive learning games, and validation tools are included in the repository?
 
-The repository ships 1,060 official bilingual courses across 7 pillars (Core Required 120, Knowledge Frontier 220, Lab Practicum 180, Electives 180, Cross-Disciplinary 140, Case Seminar 120, Structured Debate 100) and 12 departments, alongside 40 core linear lessons and 306 structured workbench teaching assets. For game-based learning, two zero-install offline HTML games are live today (**Transformer Kingdom** 2D 5-world adventure and **Spark Hearth: Moving Word-Castle** hand-painted 3D adventure with a 3-page story tour, mobile virtual joystick, and 8-station Codex), with more interactive learning games continuously being built and added. Nine deterministic zero-API browser labs cover tokenization, self-attention, RAG refusal gates, reasoning and diffusion, Micrograd autograd, SFT/DPO/GRPO post-training and RLVR, KV-Cache Roofline, AI Unit Margin routing, and 20-Case Agent Eval & MCP. Learners also use DeepTutor adaptive mastery tracking, OpenMAIC 6-scene classrooms, Upload Studio (120 MB MP4/WebM), Datawhale-style Study Squads, 28 fault-debugging ranges, 4 ArkheSim simulations, a 5-line spec offline Build Bench with Code X-Ray, 72-hour QR customer receipts, a 12-persona pricing sandbox, Excalidraw and Yjs whiteboards, and 2-4 person WebRTC rooms.
+The repository ships 1,060 official bilingual courses across 7 pillars (Core Required 120, Knowledge Frontier 220, Lab Practicum 180, Electives 180, Cross-Disciplinary 140, Case Seminar 120, Structured Debate 100) and 12 departments, alongside 40 core linear lessons and 306 structured workbench teaching assets. For game-based learning, two zero-install offline HTML games are live today (**Transformer Kingdom** 2D 5-world adventure and **TokenCraft: Steam-Rail LLM Cruiser** 3D steam-rail airship adventure with 6 growable mechanical ship organs, 3 learner tiers, Night-Shift Blind-Box Triage, and a 5-Slot Agent Forge), with more interactive learning games continuously being built and added. Nine deterministic zero-API browser labs cover tokenization, self-attention, RAG refusal gates, reasoning and diffusion, Micrograd autograd, SFT/DPO/GRPO post-training and RLVR, KV-Cache Roofline, AI Unit Margin routing, and 20-Case Agent Eval & MCP. Learners also use DeepTutor adaptive mastery tracking, OpenMAIC 6-scene classrooms, Upload Studio (120 MB MP4/WebM), Datawhale-style Study Squads, 28 fault-debugging ranges, 4 ArkheSim simulations, a 5-line spec offline Build Bench with Code X-Ray, 72-hour QR customer receipts, a 12-persona pricing sandbox, Excalidraw and Yjs whiteboards, and 2-4 person WebRTC rooms.
 
 ### How do I install and run ArkheCamp locally without paying for LLM API keys?
 

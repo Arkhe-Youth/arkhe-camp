@@ -2157,12 +2157,12 @@ export const ImmersiveClassroomPage: React.FC<ImmersiveClassroomPageProps> = ({
                   color: '#9a3412',
                 }}
                 title={t(
-                  '打开《星火字堡：移动炉心城堡》3D Transformer 完整前向传播小游戏',
-                  'Open Spark Hearth 3D Moving Word-Castle forward-pass mini-game',
+                  '打开《词灵号：玩懂大模型》3D 蒸汽轨道飞船大模型实战游戏',
+                  'Open TokenCraft 3D Steam-Rail LLM Cruiser interactive game',
                 )}
               >
                 <IconSpark size={14} />
-                <span>{t('星火字堡 3D', 'Spark Hearth 3D')}</span>
+                <span>{t('词灵号 3D', 'TokenCraft 3D')}</span>
               </button>
             </>
           )}
@@ -2517,7 +2517,7 @@ export const ImmersiveClassroomPage: React.FC<ImmersiveClassroomPageProps> = ({
                       }}
                     >
                       <IconSpark size={14} />
-                      <span>{t('星火字堡 3D', 'Spark Hearth 3D')}</span>
+                      <span>{t('词灵号 3D', 'TokenCraft 3D')}</span>
                     </button>
                   </>
                 )}

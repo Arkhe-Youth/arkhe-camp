@@ -2928,12 +2928,12 @@ export const CatalogBrowserPanel: React.FC<CatalogBrowserPanelProps> = ({
                       color: '#9a3412',
                     }}
                     title={t(
-                      '3-5 分钟 3D Three.js 完整前向传播冒险：字堡位置编码、自注意力、FFN、残差、叠层与星环预测',
-                      '3-5 min 3D Three.js end-to-end forward pass: positional word-castles, self-attention, FFN boiler, residuals, layer stacking, and star-ring Softmax',
+                      '离线 3D 蒸汽轨道飞船冒险：6 座研究岛生长 3D 机械器官、同船三档分级（9-11 / 12-15 / 16+）、夜班盲盒急诊台与 5 槽词灵造物台',
+                      'Offline 3D steam-rail LLM cruiser: 6 research islands with growable 3D ship organs, 3 learner tiers, Night-Shift Triage, and 5-Slot Agent Forge',
                     )}
                   >
                     <IconSpark size={14} />
-                    {t('启动《星火字堡 3D》全链路', 'Play Spark Hearth 3D')}
+                    {t('启动《词灵号 3D》玩懂大模型', 'Play TokenCraft 3D')}
                   </button>
                 </div>
               </div>
