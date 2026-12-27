@@ -104,30 +104,30 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-01-title.jpg" alt="TokenCraft 3D steam-rail cruiser deck with 6 research islands and 3-tier selector" width="100%" />
-      <p><strong>1. Steam-Rail Cruiser &amp; 3 Tiers / 蒸汽飞船与三档分级</strong><br /><sub>Switch across 9-11, 12-15 (<code>#challenge=</code> battles), and 16+ deep dive on one ship.</sub></p>
+      <img src="media/game-sh-01-title.jpg" alt="TokenCraft v6.0.0 sunny alpine 36,000-blade grass sea, planar mirror lake, and 1,939-part airship" width="100%" />
+      <p><strong>1. 1,939-Part Ship &amp; Mirror Lake / 1,939 微零件飞船与镜像湖</strong><br /><sub>Linear HDR, 4-mood PMREM reflections, planar mirror lake, and 36,000 grass blades.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-02-ground-attention.jpg" alt="Islands 1-2 growing the 3-story Transformer tower and dual-needle preference compass" width="100%" />
-      <p><strong>2. Islands 1-2: Tower &amp; Compass / 提炼塔与偏好罗盘</strong><br /><sub>Complete broken letters and grow the 3-story tower and SFT/DPO preference compass.</sub></p>
+      <img src="media/game-sh-02-ground-attention.jpg" alt="84-second 11-shot real-time 3D opening film showing walnut navigator cabin and spirit cards" width="100%" />
+      <p><strong>2. 84s 11-Shot 3D Film / 84 秒 11 镜开场电影</strong><br /><sub>Four-act real-time opening cinema introducing furnace spirit Gudu and 6 ship organs.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="100% offline real compute kernel showing skewed sky probability rings" width="100%" />
-      <p><strong>3. 100% Offline Real Compute / 离线真计算核</strong><br /><sub>Weak clues still launch to the sky and compute skewed probability distributions live.</sub></p>
+      <img src="media/game-sh-03-flight-rings.jpg" alt="Island 1 alpine mirror lake cottages, context bar, and unblocked 8D causal continuation" width="100%" />
+      <p><strong>3. Island 1: Mirror Lake / 镜像湖木挂牌与真因果续写</strong><br /><sub>Cottage token plaques and live 8D probability shifts without artificial blocks.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-03-flight-rings.jpg" alt="Islands 3-6 mechanical organs including KV tank, RLVR furnace, MCP arms, and 8-petal MoE lighthouse" width="100%" />
-      <p><strong>4. Islands 3-6: 6 Ship Organs / 6 大可生长机械器官</strong><br /><sub>KV tank &amp; archive blimp, slow-thinking RLVR furnace, twin MCP arms, and 8-petal MoE.</sub></p>
+      <img src="media/game-sh-04-aurora-finale.jpg" alt="Floating cloud-sea miniature clocktower diorama with 23 zero-fake-damage 3D gilded spirit cards" width="100%" />
+      <p><strong>4. 7 Dioramas &amp; 23 Spirit Cards / 7 座浮空箱庭与 23 张灵枢卡</strong><br /><sub>Drag parameter-patch cards onto 3D dioramas and duel 5 Night-Shift behemoths.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-04-aurora-finale.jpg" alt="Night-Shift Blind-Box Triage and 5-Slot TokenCraft Forge dual finales" width="100%" />
-      <p><strong>5. Clinic &amp; 5-Slot Forge / 急诊台与 5 槽造物台</strong><br /><sub>Blind-box fault triage plus 30-step fine-tuning, private RAG &amp; MCP agent assembly.</sub></p>
+      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="3D flipped card back showing mental model, mechanism badge, math formula, and 16+ runnable PyTorch code" width="100%" />
+      <p><strong>5. 3D Card Flip &amp; PyTorch / 3D 翻牌公式与 16+ 代码</strong><br /><sub><code>9-11</code> / <code>12-15</code> / <code>16+</code> tiers with 3D-flipped math formulas &amp; runnable PyTorch/MCP code.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-06-codex-labs.jpg" alt="Principle Codex with 16+ 8D attention matrices, DPO/RLVR/KV ledgers, and PyTorch/MCP code" width="100%" />
-      <p><strong>6. Codex &amp; 16+ Code / 原理图鉴与代码对照</strong><br /><sub>Inspect 8D attention matrices, residual streams, DPO/RLVR/KV ledgers &amp; PyTorch/MCP code.</sub></p>
+      <img src="media/game-sh-06-codex-labs.jpg" alt="Dawn Sanctuary 5-Slot Agent Forge alongside exported 1200x1600 vertical Destined Tarot Collector Card" width="100%" />
+      <p><strong>6. Dawn Forge &amp; Tarot / 造物港与 <code>1200x1600</code> 塔罗卡</strong><br /><sub>30-step fine-tuning, editable RAG/MCP, <code>P</code>-key wallpapers &amp; <code>1200x1600</code> Tarot export.</sub></p>
     </td>
   </tr>
 </table>

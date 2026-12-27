@@ -269,30 +269,30 @@ ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-01-title.jpg" alt="词灵号 3D 蒸汽轨道飞船与同船三档分级选关界面" width="100%" />
-      <p><strong>1. 蒸汽轨道飞船与三档分级</strong><br /><sub>同船切换 9-11 岁、12-15 岁（算力预算 3 星与 #challenge= 对战）与 16+ 深度学习档。</sub></p>
+      <img src="media/game-sh-01-title.jpg" alt="词灵号 v6.0.0 晴昼 3.6 万株高山草海、平面镜像湖与 1,939 微零件飞船首屏" width="100%" />
+      <p><strong>1. 1,939 微零件飞船与镜像湖草海</strong><br /><sub>单通道线性 HDR、四时段 PMREM 环境反射、平面镜像湖与 3.6 万株风吹高山草海。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-02-ground-attention.jpg" alt="第 1-2 岛三层提炼塔与双指针偏好罗盘" width="100%" />
-      <p><strong>2. 第 1-2 岛：提炼塔与偏好罗盘</strong><br /><sub>收集半封残信切词续写，在船身依次长出三层提炼塔与 SFT/DPO 双指针偏好罗盘。</sub></p>
+      <img src="media/game-sh-02-ground-attention.jpg" alt="84 秒 11 镜实时 3D 开场电影与胡桃木领航藏书舱" width="100%" />
+      <p><strong>2. 84 秒 11 镜实时 3D 开场电影</strong><br /><sub>四幕实时运镜串联琥珀火晶眼小火灵咕嘟、胡桃木领航藏书舱与 6 大机械器官。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="100% 离线真计算核实时计算偏移概率星环" width="100%" />
-      <p><strong>3. 100% 离线真计算核</strong><br /><sub>取消写死概率与糊锅拦截，选错线索照样升空并实时算出偏移后的概率星环。</sub></p>
+      <img src="media/game-sh-03-flight-rings.jpg" alt="第 1 岛高山镜像湖木挂牌与 8D 真因果续写" width="100%" />
+      <p><strong>3. 第 1 岛：镜像湖木挂牌与真因果续写</strong><br /><sub>微缩屋檐词片木挂牌与一线情境条，选错线索照样升空并实时算出偏移概率。</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-03-flight-rings.jpg" alt="第 3-6 岛透明 KV 水箱、慢思考副炉、MCP 机械臂与 8 瓣 MoE 灯塔" width="100%" />
-      <p><strong>4. 第 3-6 岛：6 大生长器官</strong><br /><sub>陆续长出透明 KV 水箱与档案飞艇、慢思考螺旋副炉、双联 MCP 机械臂与 8 瓣 MoE 灯塔。</sub></p>
+      <img src="media/game-sh-04-aurora-finale.jpg" alt="7 座浮空云海微缩箱庭与 23 张 3D 烫金灵枢手牌" width="100%" />
+      <p><strong>4. 7 座浮空箱庭与 23 张灵枢卡</strong><br /><sub>拖拽零假伤害参数补丁卡牌投向箱庭空间落点，并迎战 5 大夜班巨兽盲测对决。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-04-aurora-finale.jpg" alt="夜班盲盒急诊台与 5 槽词灵造物台双终章" width="100%" />
-      <p><strong>5. 夜班急诊台与 5 槽造物台</strong><br /><sub>支持盲盒故障自测，并用 30 步微调曲线、私有 RAG 与验权 MCP 拼装两款实战 Agent。</sub></p>
+      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="3D 翻牌背面展示现实模型、术语徽章、数学公式与 16+ PyTorch 代码" width="100%" />
+      <p><strong>5. 3D 翻牌背面：公式与 16+ 代码</strong><br /><sub>对标 Code.org 与 MIT 课程框架的 9-11 / 12-15 / 16+ 三档，翻牌查看算式与 PyTorch 代码。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-06-codex-labs.jpg" alt="词灵号原理图鉴与 16+ 档 8D 矩阵及 PyTorch/MCP 代码对照" width="100%" />
-      <p><strong>6. 原理图鉴与 16+ 代码对照</strong><br /><sub>展开 8D 注意力矩阵、残差流、DPO/RLVR/KV 账单与 PyTorch / MCP 代码对照。</sub></p>
+      <img src="media/game-sh-06-codex-labs.jpg" alt="破晓 5 槽造物港与竖版 1200x1600 命定词灵塔罗收藏卡" width="100%" />
+      <p><strong>6. 破晓 5 槽造物港与 1200x1600 塔罗卡</strong><br /><sub>30 步微调曲线、私有 RAG 与验权 MCP 组装，支持 P 键壁纸与 1200x1600 塔罗收藏卡导出。</sub></p>
     </td>
   </tr>
 </table>
