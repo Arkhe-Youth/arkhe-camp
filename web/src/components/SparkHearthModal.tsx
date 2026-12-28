@@ -17,57 +17,57 @@ export interface SparkHearthChapterMeta {
 export const SPARK_HEARTH_CHAPTERS: readonly SparkHearthChapterMeta[] = [
   {
     id: 1,
-    shortZh: '第1岛 提炼塔',
-    shortEn: 'I1 Base Tower',
-    titleZh: '第 1 岛 · Transformer 底座与三层提炼塔',
-    titleEn: 'Island 1 · Transformer Base & 3-Story Tower',
-    conceptZh: '残信切词 · 位置编码 · 自注意力 · 因果遮罩 · FFN/残差 · Softmax 飞行',
-    conceptEn: 'Tokens, Position, Self-Attention, Causal Mask, FFN/Residual & Softmax Flight',
+    shortZh: '第1岛 草海信驿',
+    shortEn: 'I1 Windmill Relay',
+    titleZh: '第 1 岛 · 高山草海信驿（老邮差 · 蒸汽炉心）',
+    titleEn: 'Island 1 · Windmill Relay (Postman · Steam Core)',
+    conceptZh: '咕嘟分步导学 · 6 座编号词屋 · 自注意力与核采样概率偏航',
+    conceptEn: 'Gudu Guided Clues, 6 Word-Cottages, Self-Attention & Unblocked Top-p Sampling',
   },
   {
     id: 2,
-    shortZh: '第2岛 偏好罗盘',
-    shortEn: 'I2 SFT & DPO',
-    titleZh: '第 2 岛 · SFT/DPO 对齐与双指针偏好罗盘',
-    titleEn: 'Island 2 · SFT/DPO Alignment & Preference Compass',
-    conceptZh: '对话指令微调 · 正负回答偏好对比 · DPO 对齐边界',
-    conceptEn: 'SFT Instruction Format, Chosen/Rejected Pairs & DPO Alignment',
+    shortZh: '第2岛 真话灯塔',
+    shortEn: 'I2 Lighthouses',
+    titleZh: '第 2 岛 · 双生偏好灯塔（观星学者 · 诚实星罗盘）',
+    titleEn: 'Island 2 · Twin Lighthouses (Stargazer · DPO Compass)',
+    conceptZh: 'SFT 对话示范 · 正负偏好对比 · KL 系数校准 DPO 对齐',
+    conceptEn: 'SFT Demonstrations, Preference Pairs & KL-Regularized DPO Alignment',
   },
   {
     id: 3,
-    shortZh: '第3岛 KV与RAG',
-    shortEn: 'I3 KV & RAG',
-    titleZh: '第 3 岛 · 透明 KV 记忆水箱与档案飞艇',
-    titleEn: 'Island 3 · Transparent KV Tank & RAG Archive Blimp',
-    conceptZh: 'KV Cache 显存复用账单 · 开卷切片检索 · 证据防幻觉',
-    conceptEn: 'KV-Cache Reuse Ledger, Chunk Retrieval & Grounded Evidence',
+    shortZh: '第3岛 水上书院',
+    shortEn: 'I3 Water Library',
+    titleZh: '第 3 岛 · 威尼斯水上藏书院（馆长 · KV 舱与飞艇）',
+    titleEn: 'Island 3 · Water Library (Curator · KV Tank & RAG)',
+    conceptZh: '查书飞艇证据检索 · KV Cache 复用加速 · 跨岛能量返还',
+    conceptEn: 'RAG Airship Grounded Retrieval, KV-Cache Reuse & Cross-Island Energy Refund',
   },
   {
     id: 4,
-    shortZh: '第4岛 慢思考炉',
-    shortEn: 'I4 CoT & RLVR',
-    titleZh: '第 4 岛 · 慢思考螺旋副炉与 RLVR',
-    titleEn: 'Island 4 · Slow-Thinking Spiral Furnace & RLVR',
-    conceptZh: '多步推理链算力预算 · 可验证奖励信号 · 自检纠错',
-    conceptEn: 'Chain-of-Thought Budget, Verifiable Rewards & Self-Verification',
+    shortZh: '第4岛 哥特钟塔',
+    shortEn: 'I4 Clocktower',
+    titleZh: '第 4 岛 · 哥特八角大钟塔（钟表匠 · 推理副炉）',
+    titleEn: 'Island 4 · Gothic Clocktower (Clockmaker · Reasoning Coil)',
+    conceptZh: '三环浑天仪多步推理算力 · 山顶洪钟逐行验算（RLVR）',
+    conceptEn: '3-Ring Armillary Chain-of-Thought Compute & Summit Bell Step Verifier (RLVR)',
   },
   {
     id: 5,
-    shortZh: '第5岛 MCP机械臂',
-    shortEn: 'I5 MCP & Agents',
-    titleZh: '第 5 岛 · 双联 MCP 机械臂、验权盾与多智能体',
-    titleEn: 'Island 5 · Twin MCP Arms, Auth Shield & Multi-Agent',
-    conceptZh: '结构化工具调用 · 验权锁护栏 · 多智能体职责分离',
-    conceptEn: 'Structured Tool Use, Auth-Lock Guardrails & Multi-Agent Separation',
+    shortZh: '第5岛 把关船坞',
+    shortEn: 'I5 Dry Dock',
+    titleZh: '第 5 岛 · 百工干船坞（港务长 · 把关机械臂）',
+    titleEn: 'Island 5 · Dry Dock Gantry (Harbormaster · MCP Arms)',
+    conceptZh: '六角验权闸双人复核 · 缺证先问 · 100 分安全拒派拦截',
+    conceptEn: 'Hex Auth Gate Two-Person Review, Ask-First Guardrails & Safe Abstention',
   },
   {
     id: 6,
-    shortZh: '第6岛 MoE与蒸馏',
-    shortEn: 'I6 MoE & Distill',
-    titleZh: '第 6 岛 · 8 瓣 MoE 分流灯塔与伴飞蒸馏徒弟艇',
-    titleEn: 'Island 6 · 8-Petal MoE Lighthouse & Distillation Skiff',
-    conceptZh: '稀疏专家门控分流 · 负载均衡 · 知识蒸馏伴飞徒弟艇',
-    conceptEn: 'Sparse Top-k Expert Routing, Load Balance & Knowledge Distillation',
+    shortZh: '第6岛 水晶星港',
+    shortEn: 'I6 Crystal Port',
+    titleZh: '第 6 岛 · 八座水晶分工亭（炼金师 · 分流灯塔）',
+    titleEn: 'Island 6 · Crystal Pavilions (Alchemist · MoE Beacon)',
+    conceptZh: '稀疏 Top-k 混合专家均衡路由 · 徒弟小船软标签蒸馏',
+    conceptEn: 'Sparse Top-k Expert Routing Balance & Apprentice Skiff Soft-Target Distillation',
   },
 ] as const;
 
@@ -78,14 +78,14 @@ export interface SparkHearthConceptMeta {
 }
 
 export const SPARK_HEARTH_CONCEPTS: readonly SparkHearthConceptMeta[] = [
-  { step: '01', zh: '三层提炼塔(Transformer 底座)', en: '3-Story Refinement Tower (Transformer Base)' },
-  { step: '02', zh: '双指针偏好罗盘(SFT / DPO)', en: 'Dual-Needle Preference Compass (SFT / DPO)' },
-  { step: '03', zh: '透明 KV 水箱与档案飞艇(RAG)', en: 'Transparent KV Tank & Archive Blimp (RAG)' },
-  { step: '04', zh: '慢思考螺旋副炉(CoT / RLVR)', en: 'Slow-Thinking Spiral Furnace (CoT / RLVR)' },
-  { step: '05', zh: '双联 MCP 机械臂与验权盾(Agents)', en: 'Twin MCP Arms & Auth Shield (Multi-Agent)' },
-  { step: '06', zh: '8 瓣 MoE 灯塔与伴飞蒸馏徒弟艇', en: '8-Petal MoE Lighthouse & Distillation Skiff' },
-  { step: '07', zh: '夜班盲盒急诊台(?mode=clinic)', en: 'Night-Shift Blind-Box Triage (?mode=clinic)' },
-  { step: '08', zh: '5 槽词灵造物台(?mode=forge)', en: '5-Slot TokenCraft Forge (?mode=forge)' },
+  { step: '01', zh: '6 座词屋与蒸汽炉心（Transformer 底座）', en: '6 Word-Cottages & Steam Core (Transformer Base)' },
+  { step: '02', zh: '双生偏好灯塔与星罗盘（SFT / DPO）', en: 'Twin Lighthouses & Compass (SFT / DPO)' },
+  { step: '03', zh: '水上藏书院、KV 舱与查书飞艇（RAG）', en: 'Water Library, KV Tank & RAG Airship' },
+  { step: '04', zh: '哥特钟塔与三环浑天仪（CoT / RLVR）', en: 'Gothic Clocktower & Armillary (CoT / RLVR)' },
+  { step: '05', zh: '干船坞六角验权闸与把关臂（MCP）', en: 'Dry Dock Hex Auth Gate & MCP Arms' },
+  { step: '06', zh: '八座水晶亭与徒弟小船（MoE / 蒸馏）', en: '8 Crystal Pavilions & Skiff (MoE / Distillation)' },
+  { step: '07', zh: '夜海风暴古剧场 5 尊巨兽（?mode=clinic）', en: 'Night-Sea 5-Boss Amphitheater (?mode=clinic)' },
+  { step: '08', zh: '破晓大理石圣殿与命定塔罗（?mode=forge）', en: 'Dawn Marble Forge & Tarot (?mode=forge)' },
 ] as const;
 
 export interface SparkHearthModalProps {
@@ -177,7 +177,7 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
         : selectedMode === 'forge'
           ? '&mode=forge'
           : `&chapter=${selectedMode}&island=${selectedMode}`;
-  const src = `${base}games/spark-hearth.html?lang=${qLang}${modeParam}`;
+  const src = `${base}games/tokencraft.html?lang=${qLang}${modeParam}`;
 
   const activeChapter = isValidIsland(selectedMode)
     ? SPARK_HEARTH_CHAPTERS[selectedMode - 1]
@@ -185,35 +185,35 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
 
   const subtitleText = activeChapter
     ? isEn
-      ? `${activeChapter.titleEn} · ${activeChapter.conceptEn} · 3 Tiers (9-11 / 12-15 / 16+)`
-      : `${activeChapter.titleZh} · ${activeChapter.conceptZh} · 同船三档分级`
+      ? `${activeChapter.titleEn} · ${activeChapter.conceptEn} · 32,347 Blender Parts & Victory Chests`
+      : `${activeChapter.titleZh} · ${activeChapter.conceptZh} · 32,347 零件与通关星火宝箱`
     : selectedMode === 'clinic'
       ? isEn
-        ? 'Night-Shift Blind-Box Triage · Diagnose randomized LLM faults across hallucination, KV memory, RAG & MCP auth'
-        : '夜班盲盒急诊台 · 随机抽取大模型故障盲盒，实战排查幻觉、上下文失忆、RAG 脱靶与 MCP 权限故障'
+        ? 'Night-Sea Storm Amphitheater · 2-3 turn unseen-holdout duels against 5 articulated Night-Sea Bosses (3,273 parts)'
+        : '夜海风暴古剧场 · 迎战 5 尊多关节失控巨兽（3,273 零件）的 2-3 回合未见新工单盲测对决'
       : selectedMode === 'forge'
         ? isEn
-          ? '5-Slot TokenCraft Forge · 30-step fine-tuning curve, editable private RAG rules & auth-locked MCP for Poetry & Appliance Dispatch Agents'
-          : '5 槽词灵造物台 · 30 步微调曲线 + 可改写私有 RAG 故障规则 + 带验权锁 MCP 接口，亲手拼装古风作诗机与智能家电排障派单 Agent'
+          ? 'Dawn Marble Forge · Master Blacksmith, 5-slot agent builder, 30-step loss curve, private RAG/MCP & 1200x1600 Tarot PNG'
+          : '破晓大理石圣殿 · 锻造宗师、5 槽造物铁砧、30 步微调曲线、私有 RAG/MCP 与 1200x1600 命定塔罗收藏卡'
         : isEn
-          ? 'Interactive Principle Codex · 6 growable 3D ship organs, 100% offline compute kernel & PyTorch/MCP code views'
-          : '原理图鉴 · 6 大可生长 3D 机械器官、100% 离线真计算核与 16+ 档 PyTorch/MCP 代码对照';
+          ? '8-Station Core LLM Codex · 32,347 Blender parts, 10 3D characters, 8D causal kernel & PyTorch/MCP code views'
+          : '8 站基础原理图鉴 · 32,347 零件 Blender 箱庭、10 位 3D 角色、8 维离线因果计算核与 PyTorch/MCP 代码对照';
 
   const iframeTitle = activeChapter
     ? isEn
-      ? `TokenCraft 3D: ${activeChapter.titleEn}`
-      : `词灵号 3D：${activeChapter.titleZh}`
+      ? `TokenCraft 1.01: ${activeChapter.titleEn}`
+      : `词灵号 1.01：${activeChapter.titleZh}`
     : selectedMode === 'clinic'
       ? isEn
-        ? 'TokenCraft 3D: Night-Shift Blind-Box Triage Clinic'
-        : '词灵号 3D：夜班盲盒急诊台'
+        ? 'TokenCraft 1.01: Night-Sea Storm Amphitheater 5-Boss Duels'
+        : '词灵号 1.01：夜海风暴古剧场五兽对决'
       : selectedMode === 'forge'
         ? isEn
-          ? 'TokenCraft 3D: 5-Slot TokenCraft Forge'
-          : '词灵号 3D：5 槽词灵造物台'
+          ? 'TokenCraft 1.01: Dawn Marble Forge & Destined Tarot Studio'
+          : '词灵号 1.01：破晓大理石圣殿与命定塔罗'
         : isEn
-          ? 'TokenCraft 3D: Interactive LLM Principle Codex'
-          : '词灵号 3D：大模型原理图鉴';
+          ? 'TokenCraft 1.01: 8-Station Core LLM Codex'
+          : '词灵号 1.01：8 站基础原理图鉴';
 
   return (
     <div
@@ -221,8 +221,8 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
       aria-modal="true"
       aria-label={
         isEn
-          ? 'TokenCraft: Steam-Rail LLM Cruiser 3D Interactive Knowledge Mini-Game'
-          : '《词灵号：玩懂大模型》3D 互动知识小游戏'
+          ? 'TokenCraft 1.01: Voyage of the Word-Ship 3D Interactive Learning Game'
+          : '《词灵号：玩懂大模型》（TokenCraft 1.01）3D 互动知识小游戏'
       }
       data-testid="spark-hearth-modal"
       onClick={onClose}
@@ -284,8 +284,8 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
               <IconSpark size={13} />
               <span>
                 {isEn
-                  ? 'TokenCraft: Steam-Rail LLM Cruiser (3D)'
-                  : '词灵号：玩懂大模型 (TokenCraft 3D)'}
+                  ? 'TokenCraft 1.01: Voyage of the Word-Ship (3D)'
+                  : '词灵号：玩懂大模型 (TokenCraft 1.01)'}
               </span>
             </span>
             <span style={{ fontSize: '12px', color: 'var(--ink-2, #52525b)', fontWeight: 600, lineHeight: 1.45 }}>
@@ -340,8 +340,8 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
               onClick={() => setSelectedMode('clinic')}
               title={
                 isEn
-                  ? 'Night-Shift Blind-Box Triage (?mode=clinic)'
-                  : '夜班盲盒急诊台：盲盒故障排查自测 (?mode=clinic)'
+                  ? 'Night-Sea Storm Amphitheater: 5 Boss Holdout Duels (?mode=clinic)'
+                  : '夜海风暴古剧场：5 尊失控巨兽未见样本盲测对决 (?mode=clinic)'
               }
               style={{
                 padding: '4px 9px',
@@ -357,7 +357,7 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
                 cursor: 'pointer',
               }}
             >
-              {isEn ? 'Night Clinic' : '夜班急诊台'}
+              {isEn ? '5 Bosses' : '五兽剧场'}
             </button>
 
             <button
@@ -368,8 +368,8 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
               onClick={() => setSelectedMode('forge')}
               title={
                 isEn
-                  ? '5-Slot TokenCraft Forge: Assemble Poetry & Smart-Appliance Dispatch Agents (?mode=forge)'
-                  : '5 槽词灵造物台：拼装古风作诗机与智能家电排障联动上门派单 Agent (?mode=forge)'
+                  ? 'Dawn Marble Forge: Master Blacksmith, 5-Slot Agent & 1200x1600 Tarot (?mode=forge)'
+                  : '破晓大理石圣殿：锻造宗师、5 槽造物与 1200x1600 命定塔罗 (?mode=forge)'
               }
               style={{
                 padding: '4px 9px',
@@ -385,7 +385,7 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
                 cursor: 'pointer',
               }}
             >
-              {isEn ? '5-Slot Forge' : '词灵造物台'}
+              {isEn ? 'Dawn Forge' : '破晓圣殿'}
             </button>
 
             <button

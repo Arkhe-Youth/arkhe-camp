@@ -498,7 +498,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
               </div>
             </div>
 
-            {/* 小游戏 2：词灵号：玩懂大模型（TokenCraft 3D 蒸汽轨道飞船） */}
+            {/* 小游戏 2：词灵号：玩懂大模型（TokenCraft 1.01 · 3D WebGL2） */}
             <div
               className="section-card"
               data-testid="hub-spark-hearth-card"
@@ -524,19 +524,48 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                       }}
                     >
                       <IconSpark size={12} />
-                      {tr('3D Three.js 小游戏 · 100% 离线真计算核', '3D Three.js Mini-Game · 100% Offline Real Compute')}
+                      {tr('TokenCraft 1.01 · 32,347 Blender 零件 + BVH AO', 'TokenCraft 1.01 · 32,347 Blender Parts + BVH AO')}
                     </span>
-                    <span className="chip num">{tr('6 岛生长器官 · 三档分级 · 双终章', '6 Ship Organs · 3 Tiers · Dual Finales')}</span>
+                    <span className="chip num">{tr('10 位 3D 角色 · 5 尊夜海巨兽 · 咕嘟导学 · 星火宝箱', '10 3D Characters · 5 Bosses · Gudu Tutor · Victory Chests')}</span>
                   </div>
                   <h2 className="h3" style={{ marginTop: 2 }}>
-                    {tr('词灵号：玩懂大模型（TokenCraft 3D）', 'TokenCraft: Steam-Rail LLM Cruiser (3D)')}
+                    {tr('词灵号：玩懂大模型（TokenCraft 1.01）', 'TokenCraft 1.01: Voyage of the Word-Ship')}
                   </h2>
                   <p className="xs muted" style={{ maxWidth: '64ch' }}>
                     {tr(
-                      '磁暴断信后驾驶《词灵号》沿蒸汽轨道收集残信切词续写；通关 6 座研究岛让 3D 船身真实长出三层提炼塔、偏好罗盘、透明 KV 水箱与档案飞艇、慢思考螺旋副炉、双联 MCP 机械臂与 8 瓣 MoE 灯塔；支持 9-11 / 12-15 / 16+ 同船三档分级、实时真计算概率升空，以及夜班盲盒急诊台与 5 槽词灵造物台实战。',
-                      'Pilot the steam-rail cruiser TokenCraft after a magnetic storm to collect and complete broken letters. Clear 6 research islands to grow 3D mechanical ship organs across Transformer base, SFT/DPO, KV Cache & RAG, Slow Thinking & RLVR, MCP Multi-Agent tools, and MoE & Distillation, with 3 tiers (9-11 / 12-15 / 16+), live sky probability compute, Night-Shift Triage, and a 5-Slot Agent Forge.',
+                      '由炉火精灵咕嘟分步导学，在 32,347 个 Blender 4.5.9 微零件与 10 位 3D 角色构成的 8 大航线中，打出 23 张灵枢参数补丁卡牌直连离线 8 维因果计算核；支持 9-11 / 12-15 / 16+ 三档认知分层与 3D 翻牌 PyTorch/MCP 代码、夜海古剧场 5 尊巨兽盲测对决、通关星火奖励宝箱与破晓圣殿 1200x1600 命定塔罗收藏卡。',
+                      'Guided step by step by hearth sprite Gudu across 8 Blender 4.5.9 ports (32,347 beveled micro-parts with 24-ray BVH AO and 10 sculpted 3D characters), cast 23 parameter-patch spirit cards into an offline 8D causal kernel across 9-11 / 12-15 / 16+ tiers, duel 5 Night-Sea Bosses on unseen tickets, open Victory Treasure Chests for Spark Coins, and mint 1200x1600 Tarot cards.',
                     )}
                   </p>
+                  <div className="xs" style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginTop: 2 }}>
+                    <span className="muted">{tr('官方实机视频：', 'Official Videos:')}</span>
+                    <a
+                      href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: '#9a3412', fontWeight: 600 }}
+                    >
+                      16:9 (1920x1080)
+                    </a>
+                    <span className="muted">·</span>
+                    <a
+                      href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: '#9a3412', fontWeight: 600 }}
+                    >
+                      9:16 (1080x1920)
+                    </a>
+                    <span className="muted">·</span>
+                    <a
+                      href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: '#9a3412', fontWeight: 600 }}
+                    >
+                      3:4 (1080x1440)
+                    </a>
+                  </div>
                 </div>
                 <button
                   type="button"
@@ -550,7 +579,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   }}
                 >
                   <IconSpark size={14} />
-                  {tr('登船启动《词灵号 3D》', 'Launch TokenCraft 3D')}
+                  {tr('登船启动《词灵号 1.01》', 'Launch TokenCraft 1.01')}
                 </button>
               </div>
 
@@ -605,12 +634,12 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   }}
                 >
                   <strong className="xs" style={{ color: '#0f766e' }}>
-                    {tr('夜班盲盒急诊台', 'Night-Shift Triage')}
+                    {tr('夜海古剧场 5 尊巨兽', 'Night-Sea 5 Bosses')}
                   </strong>
                   <span className="xs muted">
                     {tr(
-                      '随机故障盲盒自测：排查幻觉、失忆、RAG 脱靶与越权工具调用',
-                      'Blind-box fault diagnosis across hallucination, KV memory, RAG & MCP',
+                      '2-3 回合未见新工单盲测对决：检验根因修复并拦截单题过拟合陷阱',
+                      '2-3 turn unseen-holdout duels against 5 articulated Night-Sea Bosses',
                     )}
                   </span>
                 </button>
@@ -633,12 +662,12 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   }}
                 >
                   <strong className="xs" style={{ color: '#9a3412' }}>
-                    {tr('5 槽词灵造物台', '5-Slot Agent Forge')}
+                    {tr('破晓大理石圣殿与塔罗', 'Dawn Marble Forge & Tarot')}
                   </strong>
                   <span className="xs muted">
                     {tr(
-                      '30 步微调 + 私有 RAG + 验权 MCP 拼装古风作诗机与家电派单 Agent',
-                      '30-step fine-tune, editable RAG & auth MCP for Poetry & Dispatch Agents',
+                      '5 槽铁砧 + 30 步微调 + 私有 RAG/MCP 实测并导出 1200x1600 命定塔罗卡',
+                      '5-slot Forge Anvil, 30-step curve, RAG/MCP & 1200x1600 Tarot export',
                     )}
                   </span>
                 </button>

@@ -2928,12 +2928,12 @@ export const CatalogBrowserPanel: React.FC<CatalogBrowserPanelProps> = ({
                       color: '#9a3412',
                     }}
                     title={t(
-                      '离线 3D 蒸汽轨道飞船冒险：6 座研究岛生长 3D 机械器官、同船三档分级（9-11 / 12-15 / 16+）、夜班盲盒急诊台与 5 槽词灵造物台',
-                      'Offline 3D steam-rail LLM cruiser: 6 research islands with growable 3D ship organs, 3 learner tiers, Night-Shift Triage, and 5-Slot Agent Forge',
+                      '离线 3D WebGL2 因果卡牌冒险（TokenCraft 1.01）：32,347 个 Blender 4.5.9 微零件 + 24 射线 BVH AO、10 位 3D 角色、5 尊夜海巨兽、咕嘟 NPC 分步导学与通关星火奖励宝箱',
+                      'Offline 3D WebGL2 causal deckbuilder (TokenCraft 1.01): 32,347 Blender 4.5.9 micro-parts + 24-ray BVH AO, 10 sculpted 3D characters, 5 Night-Sea Bosses, Gudu NPC tutor, and Victory Chest rewards',
                     )}
                   >
                     <IconSpark size={14} />
-                    {t('启动《词灵号 3D》玩懂大模型', 'Play TokenCraft 3D')}
+                    {t('启动《词灵号 1.01》玩懂大模型', 'Play TokenCraft 1.01 (3D)')}
                   </button>
                 </div>
               </div>

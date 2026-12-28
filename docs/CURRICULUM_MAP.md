@@ -2,7 +2,7 @@
 
 > **在线检索版课程图谱**：访问 [ArkheCamp 1,060+ 课程在线图谱](https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html)，无需部署后端即可按 7 大支柱、12 大学部、4 大轨道、难度等级、关联实验室与协议筛选全部课程。
 >
-> **在线试玩互动知识小游戏**：[Transformer 王国大冒险（5 大世界）](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN)（[English](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en)，支持 `?world=1..5` 直达关卡） · [词灵号：玩懂大模型（TokenCraft 3D）](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN)（[English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en)，同时保留 `spark-hearth.html` 路径兼容，支持 6 座研究岛、`?mode=clinic`、`?mode=forge` 与 `?codex=1`；[独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft)）。
+> **在线试玩互动知识小游戏**：[Transformer 王国大冒险（5 大世界）](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN)（[English](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en)，支持 `?world=1..5` 直达关卡） · [词灵号：玩懂大模型（TokenCraft 1.01）](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN)（[English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en)，保留 `spark-hearth.html` 路径兼容，含 `32,347` 个 Blender 4.5.9 微零件 + 24 射线 BVH AO、10 位 3D 角色、5 尊夜海巨兽、咕嘟 NPC 分步导学与通关星火奖励宝箱；[独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) · 官方实机视频 [16:9](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [9:16](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [3:4](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)）。
 
 ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在动手实践中构建并验证自己的真实商业项目想法。项目开源提供工作台软件、1,060 门双语课程目录、9 个零 API 浏览器实验室、DeepTutor 双循环智能导学、OpenMAIC 六幕多智能体课堂与开源共创社区，并可按需搭配付费的博士团队真人商业与 AI 导师服务，主力支持线上线下结合的 Arkhe Youth 孵化营（9-18 岁），同时向 18+ 成人开放，覆盖远程 AI 教学与实践、AI 教育出海、OPC 一人公司商业辅导与跨境商业咨询。
 
@@ -188,7 +188,7 @@ ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在
 | `seminar_studio` | 研讨工坊 | 高阶研讨室 (Seminar Studio) | High-Agency Seminar Studio | **99** |
 | `debate_arena` | 辩论工坊 | 五大赛制辩论擂台 (Debate Arena) | 5-Format Debate Arena | **112** |
 
-### 4.1 互动知识小游戏：Transformer 王国大冒险（5 大世界）与词灵号：玩懂大模型（TokenCraft 3D）
+### 4.1 互动知识小游戏：Transformer 王国大冒险（5 大世界）与词灵号：玩懂大模型（TokenCraft 1.01）
 
 除 9 大浏览器实验室外，ArkheCamp 内置两款原创离线 HTML 互动知识小游戏（均为 `MIT` 协议、零外部网络请求、中英双语），直接嵌入 AI 启蒙中心、1,060 门课程目录与沉浸课堂。
 
@@ -250,49 +250,61 @@ ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在
   </tr>
 </table>
 
-#### 游戏 2：词灵号：玩懂大模型（TokenCraft · 3D Three.js · 6 座研究岛 + 双终章实战 · MIT）
+#### 游戏 2：词灵号：玩懂大模型（TokenCraft 1.01 · 3D WebGL2 · 32,347 零件 Blender 4.5.9 建模 + 10 位 3D 角色 + 咕嘟 NPC 导学 · MIT）
 
-**《词灵号：玩懂大模型》**（*TokenCraft: Steam-Rail LLM Cruiser*）以单文件离线 HTML（内嵌 `MIT` 许可的 `Three.js r187`，零外部网络请求）构建自洽的蒸汽轨道飞船世界：磁暴断信后，《词灵号》沿空中轨道收集半封残信切词续写；每通关一座研究岛，3D 船身真实长出对应机械器官。同船提供 `9-11 岁`、`12-15 岁`（含算力预算 3 星评价与 `#challenge=` URL 谜题对战）与 `16+ 与成人深度学习`（展开 8D 注意力矩阵、残差流、DPO/RLVR/KV 账单与 PyTorch/MCP 代码对照）三档分级，并采用 100% 离线真计算核（取消写死概率与糊锅拦截，选错线索照样升空并实时算出偏移概率）。支持访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)，也可从 ArkheCamp 内置入口直接试玩（[中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en)，同时保留 `spark-hearth.html` 路径兼容），并在 AI 启蒙中心、课程目录与沉浸课堂中联动弹出。
+**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）以单文件离线 HTML（内嵌 `MIT` 许可的 `Three.js r187`，零外部网络请求）构建由 `32,347` 个 Blender 4.5.9 倒角微零件（烘焙 24 射线 BVH AO 顶点光影）与 10 位雕塑 3D 角色（炉火精灵咕嘟、少年领航员星梭、持牌领航员，以及老邮差、观星学者、水上藏书院馆长、钟表匠、船坞港务长、水晶炼金师、天工锻造宗师）组成的云海箱庭世界。首次打开可观看 84 秒 11 镜头四幕 3D 开场电影（`?cinema=1`），交互解锁后默认持续演奏 16 小节多声部田园 Web Audio 配乐；每到一站，炉火精灵咕嘟分两步讲清故障现场与目标机制，引导玩家拖拽 23 张零假伤害灵枢参数补丁卡牌写入离线 8 维确定性因果计算核，通关开启星火奖励宝箱赢取星火币、8 枚真本事徽章与 5 阶领航员头衔（`Lv.1 见习司炉` 至 `Lv.5 破晓造物主`）。同船提供 `9-11 探索`、`12-15 少年进阶`（算力预算 1-3 星评价与跨岛 KV 缓存返还）与 `16+ 深度学习代码`（3D 180 度翻牌展开数学算式与可运行 PyTorch/MCP 代码）三档分层。支持访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/)、[独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)、三画幅官方实机视频（[横版 `16:9` `1920x1080`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) · [竖版 `9:16` `1080x1920`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) · [平板竖版 `3:4` `1080x1440`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)），或从 ArkheCamp 内置入口直接试玩（[中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en)，保留 `spark-hearth.html` 路径兼容）。
 
-| 研究岛 / 终章模式 | 船身生长的 3D 机械器官与交互 | 对应现代大模型核心机制 | 关联课程锚点 | 直达试玩 |
+| 航线站点 / 终章模式 | Blender 4.5.9 地标、驻岛角色与船体部件 | 对应现代大模型核心机制 | 关联课程锚点 | 直达试玩 |
 | :--- | :--- | :--- | :--- | :--- |
-| **第 1 岛 · Transformer 底座** | 三层提炼塔、残信切词、位置编码、自注意力光束、因果遮罩与云海 Softmax 星环 | 分词、位置编码、自注意力、FFN、残差流与概率采样 | `REQ-01-001`, `REQ-02-001`, `REQ-02-002`, `LAB-01-001..006` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=en) |
-| **第 2 岛 · SFT 与 DPO 对齐** | 双指针偏好罗盘，对比正负候选回答并校准偏好方向 | 指令微调对话格式、人类偏好数据对比与 DPO 直接偏好优化 | `REQ-02-006`, `KNW-04-001`, `SEM-03-018` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=en) |
-| **第 3 岛 · KV Cache 与 RAG** | 透明 KV 记忆水箱与伴飞档案飞艇，实时观测显存复用与外部资料检索 | KV-Cache 显存账单、文档切片向量检索与开卷证据锚定 | `REQ-04-004`, `KNW-05-021`, `KNW-06-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=en) |
-| **第 4 岛 · 慢思考与 RLVR** | 慢思考螺旋副炉，按推理步数预算燃烧并核对确定性验证器信号 | 多步推理链（CoT）算力分配与可验证奖励强化学习（RLVR） | `KNW-04-021`, `LAB-05-031` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=en) |
-| **第 5 岛 · Tool Use 与 MCP** | 双联 MCP 机械臂与验权盾，区分规划角色与受控外部工具执行 | 结构化函数调用、MCP 权限锁护栏与多智能体职责分离 | `REQ-03-006`, `KNW-05-001`, `LAB-02-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=en) |
-| **第 6 岛 · MoE 与知识蒸馏** | 8 瓣 MoE 分流灯塔与伴飞蒸馏徒弟艇，按任务路由专家并压缩能力 | 稀疏混合专家（MoE）门控负载均衡与大模型向小模型知识蒸馏 | `REQ-04-006`, `KNW-04-021`, `ELV-05-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=en) |
-| **终章 A · 夜班盲盒急诊台** | 随机抽取线上故障盲盒并定位根因器官与修复方案 | 幻觉、上下文失忆、RAG 脱靶、未验证推理与 MCP 越权排障自测 | `LAB-02-001`, `LAB-02-015`, `SEM-02-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=en) |
-| **终章 B · 5 槽词灵造物台** | 30 步微调曲线 + 可改写私有 RAG 故障规则 + 带验权锁 MCP 接口 | 亲手拼装 **古风作诗机** 与 **智能家电排障联动上门派单 Agent** | `REQ-03-001`, `LAB-04-001`, `KNW-05-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=en) |
-| **原理图鉴（`?codex=1`）** | 6 大机械器官拆解、8D 注意力矩阵、DPO/RLVR/KV 账单与代码对照 | 全链路大模型架构、训练对齐与 PyTorch / MCP 工程实现对照 | `KNW-03-001`, `KNW-03-021`, `SEM-03-002` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=en) |
+| **第 1 岛 · 高山草海信驿** | 6 座编号词屋、老邮差、3.6 万株草海与镜像湖 · 蒸汽炉心 | 咕嘟导学挑线索、分词、自注意力与无硬拦采样（水果词触发 `果汁 76%` 偏航） | `REQ-01-001`, `REQ-02-001`, `REQ-02-002`, `LAB-01-001..006` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=1&island=1&lang=en) |
+| **第 2 岛 · 真话罗盘港** | 双生偏好灯塔、观星学者 · 诚实星罗盘 | 投出 `真话对比集` 与 `防跑偏安全绳`，调节 KL 系数 $\beta$ 对比 `裸底座 / SFT / DPO` | `REQ-02-006`, `KNW-04-001`, `SEM-03-018` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=2&island=2&lang=en) |
+| **第 3 岛 · 查书飞艇港** | 威尼斯水上藏书院、驻岛馆长 · KV 舱与查书飞艇 | 投向 `机型铭牌书台` 或 `问题焦点书碑` 检索消雾，KV 缓存复用并为下一岛返还 `+1` 能量 | `REQ-04-004`, `KNW-05-021`, `KNW-06-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=3&island=3&lang=en) |
+| **第 4 岛 · 打草稿副炉港** | 哥特八角大钟塔、三环浑天仪、钟表匠 · 推理副炉 | 叠加 `打草稿齿轮` 多步推理算力，在山顶洪钟用 `逐行验算器`（RLVR）拦截蒙分漏洞 | `KNW-04-021`, `LAB-05-031` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=4&island=4&lang=en) |
+| **第 5 岛 · 双人把关船坞** | 百工龙门吊、六角验权闸、港务长 · 把关机械臂 | 组合 `双人复核盾` 与 `缺证先问卡` 执行双人验权，缺证时触发 `100` 分满分安全拒派 | `REQ-03-006`, `KNW-05-001`, `LAB-02-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=5&island=5&lang=en) |
+| **第 6 岛 · 八路水晶星港** | 八座水晶分工亭、徒弟停飞坞、炼金师 · 分流灯塔 | `均衡分流阀` 修复稀疏 `Top-k` MoE 路由坍缩，`软标签蒸馏束` 向徒弟小船传递知识 | `REQ-04-006`, `KNW-04-021`, `ELV-05-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?chapter=6&island=6&lang=en) |
+| **终章 A · 夜蚀排障古剧场** | 夜海风暴古剧场 · 5 尊多关节失控巨兽（`3,273` 零件） | 旧版扳手蟹等 5 兽 2-3 回合未见样本盲测对决（`0` 费单题死记卡触发第 3 回合 Boss 复活） | `LAB-02-001`, `LAB-02-015`, `SEM-02-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=en) |
+| **终章 B · 破晓天工圣殿** | 大理石柱廊、锻造宗师 · 5 槽造物铁砧 | 30 步 `trainLoss/valLoss` 微调、编辑 `E99/E22/F11` 私有 RAG、离线导出 `1200x1600` 命定塔罗卡 | `REQ-03-001`, `LAB-04-001`, `KNW-05-001` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=en) |
+| **8 站原理图鉴（`?codex=1`）** | 8 站交互实验、8D 注意力矩阵、DPO/RLVR/KV 账单与代码对照 | 切词、余弦相似度、RoPE、自注意力、因果遮罩、残差、Top-p 与解码 PyTorch/MCP 实现对照 | `KNW-03-001`, `KNW-03-021`, `SEM-03-002` | [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=en) |
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-01-title.jpg" alt="第 1 岛三层火舌咕嘟 NPC 分步先讲后玩导学与 6 座 Blender 大字标词屋" width="100%" />
-      <p><strong>1. 第 1 岛：咕嘟导学与 6 座大字标词屋</strong><br /><sub>三层火舌小火灵咕嘟分步先讲后玩导学，环绕 3.6 万株草海、镜像湖与屋顶大字标词屋。</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-01-title.jpg" alt="第 1 岛炉火精灵咕嘟分步导学、6 座 Blender 词屋与驻岛老邮差" width="100%" />
+      <p><strong>1. 第 1 岛：咕嘟导学、6 座词屋与老邮差</strong><br /><sub>炉火精灵咕嘟分步导学，环绕 3.6 万株草海、镜像湖、驻岛老邮差与 6 座编号词屋。</sub></p>
     </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-02-ground-attention.jpg" alt="第 2 岛双生偏好灯塔与非对称暮霞绘本光影构图" width="100%" />
-      <p><strong>2. 第 2 岛：双生偏好灯塔</strong><br /><sub>悬索桥相连的礼貌示范灯塔与诚实纠偏灯塔，烘焙 24 射线 BVH AO 绘本光影。</sub></p>
-    </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-03-flight-rings.jpg" alt="第 4 岛哥特八角大钟塔与三环黄铜浑天仪" width="100%" />
-      <p><strong>3. 第 4 岛：哥特八角钟塔与浑天仪</strong><br /><sub>全 8 站累计超 10,650 个 Blender 4.5.9 零件，叠加慢思考齿轮与山顶验算洪钟。</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-02-onboarding.jpg" alt="84 秒 11 镜开场电影胡桃木领航藏书舱与持牌领航员" width="100%" />
+      <p><strong>2. 84 秒 11 镜 3D 开场电影：领航藏书舱</strong><br /><sub>收纳 140 册典籍与旋转星盘的领航藏书舱，护目镜持牌领航员演示灵枢卡牌调律。</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-04-aurora-finale.jpg" alt="夜班风暴古剧场与黄铜齿轮旧版扳手蟹 Boss 多回合盲测对决" width="100%" />
-      <p><strong>4. 风暴古剧场：扳手蟹 Boss 对决</strong><br /><sub>迎战 5 尊失控机械巨兽的 2-3 回合未见样本盲测对决，检验真根因修复能力。</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-03-island1-causal.jpg" alt="第 3 岛威尼斯水上藏书院泻湖拱廊、驻岛馆长与查书飞艇" width="100%" />
+      <p><strong>3. 第 3 岛：威尼斯水上藏书院与查书飞艇</strong><br /><sub>泻湖拱廊藏书院、驻岛馆长与停泊查书飞艇，验证开卷 RAG 检索与 KV 缓存加速。</sub></p>
     </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="闯关厚涂星火奖励宝箱结算星火币与 5 阶领航员头衔晋升" width="100%" />
-      <p><strong>5. 厚涂星火宝箱与 5 阶头衔晋升</strong><br /><sub>通关洒落星火币雨并开启奖励宝箱，点亮 8 枚真本事徽章与 5 阶领航员头衔。</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-04-six-organs-ship.jpg" alt="第 4 岛哥特八角大钟塔、三环浑天仪与驻岛钟表匠" width="100%" />
+      <p><strong>4. 第 4 岛：哥特八角钟塔、浑天仪与钟表匠</strong><br /><sub>全航线共 32,347 个 Blender 4.5.9 微零件，在三环浑天仪与山顶洪钟演练多步推理与逐行验算。</sub></p>
     </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-06-codex-labs.jpg" alt="破晓大理石柱廊造物圣殿、天工锻造铁砧与 1200x1600 命定词灵塔罗收藏卡" width="100%" />
-      <p><strong>6. 破晓大理石圣殿与 1200x1600 塔罗卡</strong><br /><sub>天工锻造铁砧 5 槽造物、30 步微调曲线、P 键壁纸与 1200x1600 命定塔罗收藏卡导出。</sub></p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/tc-05-island3-rag-dl.jpg" alt="灵枢卡 3D 180 度翻牌背面展示现实模型、DPO 公式与 PyTorch 代码" width="100%" />
+      <p><strong>5. 灵枢卡 3D 180 度翻牌：DPO 算式与 PyTorch 代码</strong><br /><sub>右键或点 <code>?</code> 翻转卡牌，查看现实心智模型、数学算式、张量形状与可运行 PyTorch 代码。</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/tc-06-night-clinic.jpg" alt="夜海风暴古剧场与多关节旧版扳手蟹 Boss 盲测对决" width="100%" />
+      <p><strong>6. 夜海风暴古剧场：旧版扳手蟹 Boss 对决</strong><br /><sub>迎战 5 尊多关节失控巨兽（3,273 零件）的 2-3 回合未见样本盲测对决，检验根因修复能力。</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/tc-07-forge-poetry.jpg" alt="通关星火奖励宝箱结算 240 星火币与 Lv.2 寻词学徒头衔晋升" width="100%" />
+      <p><strong>7. 通关星火奖励宝箱：240 星火币与头衔晋升</strong><br /><sub>通关洒落星火币雨并开启奖励宝箱，点亮 8 枚真本事徽章与 5 阶领航员头衔。</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/tc-08-forge-appliance.jpg" alt="破晓大理石柱廊造物圣殿、锻造宗师与 1200x1600 命定词灵塔罗收藏卡" width="100%" />
+      <p><strong>8. 破晓大理石圣殿：锻造宗师与 1200x1600 塔罗卡</strong><br /><sub>在驻岛锻造宗师身旁操作 5 槽造物铁砧，离线导出 1200x1600 命定词灵塔罗收藏卡。</sub></p>
     </td>
   </tr>
 </table>

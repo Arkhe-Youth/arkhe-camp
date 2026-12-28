@@ -1,6 +1,6 @@
 # ArkheCamp (源点少年) · GitHub repository and release notes kit
 
-> **Positioning summary**: ArkheCamp (源点少年) is an open-source, bilingual (English/Chinese) AI learning community and hands-on workbench for all AI learners, with special care for non-technical developers, cross-industry founders, and youth learners alongside adults of every age. Guided by the belief that only genuine interest leads you into a broader world, ArkheCamp adapts to each individual's curiosity and mastery (因材施教) across 1,060+ courses, 9 zero-API browser AI labs, DeepTutor adaptive tracking, OpenMAIC classrooms, and a continuously growing library of immersive learning games (starting with Transformer Kingdom 2D and TokenCraft 3D). Behind the open-source community, we are building a dedicated support team of academic AI/business mentors and investment institution partners to respond to learner needs, coach project execution, and support venture growth. The software, games, labs, and curriculum are free open source under MIT + CC-BY-4.0; live 1-on-1 consultations, advisory, calls, and incubation services from the mentor and investment team are separate community/paid services.
+> **Positioning summary**: ArkheCamp (源点少年) is an open-source, bilingual (English/Chinese) AI learning community and hands-on workbench for all AI learners, with special care for non-technical developers, cross-industry founders, and youth learners alongside adults of every age. Guided by the belief that only genuine interest leads you into a broader world, ArkheCamp adapts to each individual's curiosity and mastery (因材施教) across 1,060+ courses, 9 zero-API browser AI labs, DeepTutor adaptive tracking, OpenMAIC classrooms, and a continuously growing library of immersive learning games (starting with Transformer Kingdom 2D and TokenCraft 1.01 3D). Behind the open-source community, we are building a dedicated support team of academic AI/business mentors and investment institution partners to respond to learner needs, coach project execution, and support venture growth. The software, games, labs, and curriculum are free open source under MIT + CC-BY-4.0; live 1-on-1 consultations, advisory, calls, and incubation services from the mentor and investment team are separate community/paid services.
 
 ## Repositories and video links
 
@@ -8,11 +8,16 @@
 - **Playable Knowledge Mini-Game · Transformer Kingdom (5 Worlds, zero-install offline HTML, `en` / `zh-CN`)**: https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html
   - Direct World links (ZH): `?world=1&lang=zh-CN` .. `?world=5&lang=zh-CN`
   - Direct World links (EN): `?world=1&lang=en` .. `?world=5&lang=en`
-- **Playable 3D Knowledge Mini-Game · TokenCraft: Steam-Rail LLM Cruiser / 词灵号：玩懂大模型 (`Three.js r187` single offline HTML, 6 growable mechanical ship organs across 6 islands, 3 tiers for ages `9-11` / `12-15` / `16+`, 100% offline real compute core, Night-Shift Triage + 5-Slot Forge, `en` / `zh-CN`)**:
+- **Playable 3D Knowledge Mini-Game · TokenCraft 1.01: Voyage of the Word-Ship / 词灵号：玩懂大模型 (`Three.js r187` single offline HTML, `32,347` Blender 4.5.9 beveled micro-parts + 24-ray BVH AO, 10 sculpted 3D characters, 5 Night-Sea Bosses, Gudu NPC tutor, Victory Chest rewards, 23 causal spirit cards across `9-11` / `12-15` / `16+`, `en` / `zh-CN`)**:
   - Standalone Demo Page: https://jiangweiken22-cmd.github.io/tokencraft/
   - Standalone GitHub Repo: https://github.com/jiangweiken22-cmd/tokencraft
   - ArkheCamp Built-in Page: https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html (legacy compatible path retained at `spark-hearth.html`)
-  - Direct links: `?chapter=1..6&island=1..6&lang=zh-CN|en` · `?mode=clinic&lang=zh-CN|en` · `?mode=forge&lang=zh-CN|en` · `?codex=1&lang=zh-CN|en`
+  - Official Explainer Videos (`v1.01` Release):
+    - `16:9` Widescreen (`1920x1080`): https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4
+    - `9:16` Mobile Vertical (`1080x1920`): https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4
+    - `3:4` Tablet Portrait (`1080x1440`): https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4
+  - TokenCraft 1.01 Social Preview Image: `docs/media/tokencraft-social-preview.png`
+  - Direct links: `?cinema=1&lang=zh-CN|en` · `?chapter=1..6&island=1..6&lang=zh-CN|en` · `?mode=clinic&lang=zh-CN|en` · `?mode=forge&lang=zh-CN|en` · `?codex=1&lang=zh-CN|en`
 - **Online bilingual video player (GitHub Pages)**: https://jiangweiken22-cmd.github.io/arkhe-camp/
   - English walkthrough (`07:55`): https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=en
   - 中文功能演示 (`07:30`): https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh
@@ -94,40 +99,52 @@
 
 ---
 
-## 3D Knowledge Mini-Game · TokenCraft: Steam-Rail LLM Cruiser (Growing Game Library) / 3D 知识小游戏：词灵号：玩懂大模型（持续扩充的游戏库）
+## 3D Knowledge Mini-Game · TokenCraft 1.01: Voyage of the Word-Ship (Growing Game Library) / 3D 知识小游戏：词灵号：玩懂大模型（TokenCraft 1.01）
 
-- **English**: ***TokenCraft: Steam-Rail LLM Cruiser*** (`MIT` license, single offline HTML with vendored `Three.js r187` and zero external requests) places learners aboard a 3D steam-rail cruiser after a magnetic storm breaks communications, travelling along sky rails to collect and complete half-finished letters. Clearing 6 research islands physically grows 6 3D mechanical organs onto the hull: a 3-story refinement tower (Transformer base), dual-needle preference compass (SFT/DPO alignment), transparent KV memory tank & archive blimp (KV Cache & RAG), slow-thinking spiral auxiliary furnace (Chain-of-Thought & RLVR), twin MCP mechanical arms & auth shield (Tool Use & multi-agent separation), and an 8-petal MoE routing lighthouse & escort distillation skiff (MoE & knowledge distillation). Learners switch on the same ship across `Ages 9-11`, `Ages 12-15` (compute-budget 3-star scoring and `#challenge=` URL puzzle battles), and `16+ & Adult Deep Dive` (8D attention matrices, residual streams, DPO/RLVR/KV ledgers, and PyTorch/MCP code views) backed by a 100% offline real compute kernel where picking weak clues still launches into the sky and computes the skewed distribution. Dual finales provide **Night-Shift Blind-Box Triage (`?mode=clinic`)** and the **5-Slot TokenCraft Forge (`?mode=forge`)** with a 30-step fine-tuning curve, editable private RAG fault rules, and auth-locked MCP interfaces to assemble a **Classical Poetry Composer** and a **Smart-Appliance Troubleshooting & Home-Dispatch Agent**. Links: [Standalone Demo Page](https://jiangweiken22-cmd.github.io/tokencraft/) · [Standalone Repo](https://github.com/jiangweiken22-cmd/tokencraft) · [ArkheCamp Built-in (EN)](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) (retains `spark-hearth.html` compatibility).
-- **中文**：**《词灵号：玩懂大模型》**（*TokenCraft: Steam-Rail LLM Cruiser*，`MIT` 协议，内嵌 `Three.js r187` 零外部请求的离线单文件 HTML）构建了自洽的蒸汽轨道飞船世界：磁暴断信后，《词灵号》沿轨收集半封残信切词续写；每通关一座研究岛，3D 船身真实长出对应机械器官（三层提炼塔、双指针偏好罗盘、透明 KV 记忆水箱与档案飞艇、慢思考螺旋副炉、双联 MCP 机械臂与验权盾、8 瓣 MoE 分流灯塔与伴飞蒸馏徒弟艇）。支持同船三档分级（`9-11 岁`、`12-15 岁` 含算力预算 3 星评价与 `#challenge=` URL 谜题对战、`16+ 与成人深度学习` 展开 8D 注意力矩阵、残差流、DPO/RLVR/KV 账单与 PyTorch/MCP 代码对照）与 100% 离线真计算核（取消写死概率与糊锅拦截，选错线索照样升空算出偏移概率）。双终章提供**夜班盲盒急诊台（`?mode=clinic`）**故障排障自测，以及用 30 步微调曲线、可改写私有 RAG 故障规则与带验权锁 MCP 接口亲手拼装**古风作诗机**与**智能家电排障联动上门派单 Agent** 的 **5 槽词灵造物台（`?mode=forge`）**。入口：[独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) · [ArkheCamp 内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en)（同时保留 `spark-hearth.html` 路径兼容）。
+- **English**: ***TokenCraft 1.01: Voyage of the Word-Ship*** (`MIT` license, single offline HTML with vendored `Three.js r187` and zero external requests) models all 8 playable ports, 10 sculpted 3D characters (Hearth Sprite Gudu, Bridge Young Navigator XingSuo, Scriptorium Card-Wielding Navigator, Veteran Postman, Stargazer, Water-Library Curator, Clockmaker, Harbormaster, Alchemist, and Master Blacksmith), 5 articulated Night-Sea Bosses (`3,273` parts), the Scriptorium cabin, and the six-legged walking steam airship in Blender 4.5.9 into `32,347` beveled micro-parts baked with 24-ray BVH ambient occlusion vertex lighting. After an 84-second, 11-shot real-time 3D opening film (`?cinema=1`) and accompanied by a default-on 16-bar polyphonic Web Audio pastoral score, hearth sprite Gudu briefs learners step by step at each port before they cast 23 zero-fake-damage parameter-patch spirit cards into an offline 8D deterministic causal kernel across 3 adaptive tiers (`?tier=t1|t2|t3` for `9-11`, `12-15`, and `16+` with 3D 180-degree flipped math and runnable PyTorch/MCP code). Clearing stages opens Victory Treasure Chests awarding Spark Coins, 8 Mastery Badges, and 5 Navigator Ranks (`Lv.1..5`). Dual finales feature **5 Night-Sea Storm Amphitheater Boss Duels (`?mode=clinic`)** on unseen holdout tickets and the **Dawn Marble Forge (`?mode=forge`)** with a 30-step `trainLoss / valLoss` curve, editable private RAG rules, MCP guardrails, `P`-key wallpapers, and `1200x1600` (`3:4`) Destined Spirit Tarot Collector Card PNG export. Links: [Standalone Demo Page](https://jiangweiken22-cmd.github.io/tokencraft/) · [Standalone Repo](https://github.com/jiangweiken22-cmd/tokencraft) · [ArkheCamp Built-in (EN)](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · Official Videos: [`16:9`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [`9:16`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [`3:4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4).
+- **中文**：**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*，`MIT` 协议，内嵌 `Three.js r187` 零外部请求的离线单文件 HTML）由 Blender 4.5.9 构建全航线 8 座站点、10 位精细雕塑 3D 角色（炉火精灵咕嘟、少年领航员星梭、持牌领航员，以及老邮差、观星学者、水上藏书院馆长、钟表匠、船坞港务长、水晶炼金师、天工锻造宗师）、5 尊多关节夜海失控巨兽（`3,273` 零件）与六足步行飞船，累计包含 `32,347` 个倒角微零件并烘焙 24 射线 BVH AO 顶点光影。内置 84 秒 11 镜头四幕 3D 开场电影（`?cinema=1`）与默认开启的 16 小节多声部田园配乐；每站由炉火精灵咕嘟分两步讲清故障原因与目标机制，引导玩家打出 23 张零假伤害灵枢卡牌写入离线 8 维确定性因果计算核，支持 `9-11` / `12-15` / `16+` 三档分层与 3D 180 度翻牌查看算式及 PyTorch/MCP 代码，通关开启星火奖励宝箱结算星火币、8 枚真本事徽章与 5 阶领航员头衔。双终章包含**夜海风暴古剧场 5 尊巨兽未见样本盲测对决（`?mode=clinic`）**与**破晓大理石圣殿 5 槽造物铁砧（`?mode=forge`）**，支持 `P` 键壁纸与离线导出 `1200x1600` 命定词灵塔罗收藏卡。入口：[独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) · [ArkheCamp 内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · 官方实机视频：[`16:9` 横版](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [`9:16` 竖版](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [`3:4` 平板竖版](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)。
 
-### 3D Gameplay Screenshots / 3D 实机画面图集
+### TokenCraft 1.01 3D Gameplay Screenshots / 3D 实机画面图集
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-01-title.jpg" alt="Island 1 Gudu NPC guided teaching dock, 6 numbered Blender word-cottages, and 3-layer flame Gudu in front furnace" width="100%" />
-      <p><strong>1. Island 1: Gudu NPC &amp; 6 Cottages / 咕嘟导学与 6 座词屋</strong><br /><sub>3-layer flame Gudu explain-first briefing beside 6 rooftop-plaque Blender cottages.</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-01-title.jpg" alt="Island 1 Gudu guided teaching dock, 6 numbered Blender word-cottages, Veteran Postman, and living 3-layer flame Gudu" width="100%" />
+      <p><strong>1. Island 1: Gudu Tutor, 6 Cottages &amp; Postman / 咕嘟导学、6 座词屋与老邮差</strong><br /><sub>Gudu step-by-step briefing beside 6 numbered Blender cottages, Veteran Postman, 36,000 grass blades, and Mirror Lake.</sub></p>
     </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-02-ground-attention.jpg" alt="Island 2 Twin Preference Lighthouses in asymmetric dusk storybook lighting with 3D spirit card hand" width="100%" />
-      <p><strong>2. Island 2: Twin Lighthouses / 双生偏好灯塔</strong><br /><sub>Suspension-linked SFT and DPO lighthouses with 24-ray BVH AO storybook lighting.</sub></p>
-    </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-03-flight-rings.jpg" alt="Island 4 Gothic Octagonal Clocktower and 3-Ring Brass Armillary Sphere above twilight clouds" width="100%" />
-      <p><strong>3. Island 4: Clocktower &amp; Armillary / 哥特八角钟塔与浑天仪</strong><br /><sub>Slow-thinking gears and RLVR Summit Bell across 10,650+ Blender 4.5.9 parts.</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-02-onboarding.jpg" alt="84-second 11-shot opening film Scriptorium Cabin with Card-Wielding Navigator, astrolabe, and 140 volumes" width="100%" />
+      <p><strong>2. 84s 11-Shot 3D Film: Scriptorium Cabin / 领航藏书舱与持牌领航员</strong><br /><sub>140-volume Scriptorium Cabin, spinning astrolabe, and Card-Wielding Navigator casting spirit cards.</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-04-aurora-finale.jpg" alt="Night-Shift Storm Amphitheater multi-turn card duel against Brass Gear Stale Wrench Crab Boss" width="100%" />
-      <p><strong>4. Storm Amphitheater / 扳手蟹 Boss 盲测对决</strong><br /><sub>Multi-turn unseen-holdout duels against 5 articulated mechanical Bosses.</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-03-island1-causal.jpg" alt="Island 3 Venetian Water Library arched colonnade around lagoon with Resident Curator and moored RAG archive airship" width="100%" />
+      <p><strong>3. Island 3: Water Library, Curator &amp; RAG Airship / 水上藏书院与查书飞艇</strong><br /><sub>Venetian lagoon colonnade, Resident Curator, moored RAG airship, and cross-island KV energy refund.</sub></p>
     </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="Painted Victory Spark Treasure Chest awarding Spark Coins, Navigator Rank promotion, and Mastery Badge" width="100%" />
-      <p><strong>5. Spark Chest &amp; 5 Ranks / 厚涂星火宝箱与头衔晋升</strong><br /><sub>Earn Spark Coins, 8 Mastery Badges, and <code>Lv.1..5</code> Navigator promotions.</sub></p>
+    <td width="50%" valign="top">
+      <img src="media/tc-04-six-organs-ship.jpg" alt="Island 4 Gothic Octagonal Clocktower, 3-Ring Armillary Sphere, and Resident Clockmaker above clouds" width="100%" />
+      <p><strong>4. Island 4: Clocktower, Armillary &amp; Clockmaker / 哥特八角钟塔与钟表匠</strong><br /><sub>Multi-step reasoning gears and RLVR Summit Bell across <code>32,347</code> Blender 4.5.9 beveled micro-parts.</sub></p>
     </td>
-    <td width="33.3%" valign="top">
-      <img src="media/game-sh-06-codex-labs.jpg" alt="Dawn Marble Colonnade Forge Sanctuary and Anvil alongside exported 1200x1600 Destined Tarot Collector Card" width="100%" />
-      <p><strong>6. Dawn Marble Forge &amp; Tarot / 大理石圣殿与塔罗卡</strong><br /><sub>Forge Anvil 5-slot agent builder, <code>P</code>-key wallpapers &amp; <code>1200x1600</code> Tarot export.</sub></p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/tc-05-island3-rag-dl.jpg" alt="3D spirit card 180-degree flip inspector showing real-world mental model, DPO math formula, tensor shapes, and runnable PyTorch code" width="100%" />
+      <p><strong>5. 3D Card 180-Degree Flip: DPO &amp; PyTorch / 3D 翻牌公式与代码</strong><br /><sub><code>9-11</code> / <code>12-15</code> / <code>16+</code> tiers revealing mental models, DPO equations, tensor shapes, and runnable PyTorch code.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/tc-06-night-clinic.jpg" alt="Night-Sea Storm Amphitheater multi-turn card duel against articulated Stale Wrench Crab Boss" width="100%" />
+      <p><strong>6. Storm Amphitheater: Wrench Crab Boss / 夜海古剧场巨兽盲测对决</strong><br /><sub>2-3 turn unseen-holdout duels against 5 articulated Night-Sea Bosses (<code>3,273</code> parts).</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/tc-07-forge-poetry.jpg" alt="Stage-clear Victory Treasure Chest awarding 240 Spark Coins, Lv.2 Word Seeker promotion, and Mastery Badge" width="100%" />
+      <p><strong>7. Victory Treasure Chest: Spark Coins &amp; Ranks / 通关宝箱与头衔晋升</strong><br /><sub>Awarding 240 Spark Coins, 8 Mastery Badges, and <code>Lv.1..5</code> Navigator Rank promotions.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/tc-08-forge-appliance.jpg" alt="Dawn Marble Forge Sanctuary with Master Blacksmith beside the Forge Anvil and exported 1200x1600 Destined Spirit Tarot Collector Card" width="100%" />
+      <p><strong>8. Dawn Marble Forge &amp; Tarot / 大理石圣殿、锻造宗师与塔罗卡</strong><br /><sub>Master Blacksmith, 5-slot Forge Anvil, 30-step loss curve, and <code>1200x1600</code> Destined Tarot PNG export.</sub></p>
     </td>
   </tr>
 </table>
@@ -186,7 +203,7 @@ ai-education, edtech, socratic-tutor, project-based-learning, bilingual, ai-lite
 >
 > How personalized learning (因材施教) and game-based exploration fit together:
 > - **1,060+ official bilingual courses (`EN` / `中文`)** across 7 pillars, 12 departments, and 4 tracks (`Track A` ages 9-11, `Track B` ages 12-15, `Track C` ages 16-18, and `Adult Builder Studio 18+` with birth years `1920-2025`), paired with 306 structured workbench teaching assets, self-selected electives, and mentor-assigned paths.
-> - **Growing library of zero-install interactive learning games**: Start through play before touching code or papers. Two original offline HTML games (`MIT`) are live today: **Transformer Kingdom** (2D 5-world adventure) and **TokenCraft: Steam-Rail LLM Cruiser** (3D Three.js steam-rail cruiser with 6 growable mechanical organs across 6 islands, 3 tiers for ages 9-11 / 12-15 / 16+, a 100% offline real compute core, Night-Shift Blind-Box Triage, and a 5-Slot Agent Forge, live at https://jiangweiken22-cmd.github.io/tokencraft/), with more games continuously being built and added.
+> - **Growing library of zero-install interactive learning games**: Start through play before touching code or papers. Two original offline HTML games (`MIT`) are live today: **Transformer Kingdom** (2D 5-world adventure) and **TokenCraft 1.01: Voyage of the Word-Ship** (3D WebGL2 causal deckbuilder with `32,347` Blender 4.5.9 beveled micro-parts + 24-ray BVH AO, 10 sculpted 3D characters, 5 Night-Sea Bosses, Gudu NPC step-by-step tutor, Spark Coins & Victory Chest rewards, 23 spirit cards across ages 9-11 / 12-15 / 16+ with 3D-flipped PyTorch backs, and a Dawn Marble Forge exporting `1200x1600` Tarot cards, live at https://jiangweiken22-cmd.github.io/tokencraft/), with more games continuously being built and added.
 > - **9 deterministic zero-API browser AI labs**: Tokenizer & Temperature, Self-Attention Spotlight, Embedding & RAG refusal gate, Reasoning & Diffusion, Micrograd autograd DAG, SFT/DPO/GRPO & RLVR, KV-Cache Roofline, AI Unit Margin routing, and 20-Case Agent Eval & MCP, alongside 4 ArkheSim simulations, a 5-line spec offline Build Bench with Code X-Ray, and 26 open (28 on disk) fault-debugging ranges.
 > - **DeepTutor, OpenMAIC & real-world validation**: DeepTutor runs adaptive BKT mastery tracking, a 26-concept prerequisite DAG, and anti-ghostwriting Socratic loops over 150 citations. OpenMAIC runs a 6-scene multi-agent classroom. Six-station project validation enforces database checks separating simulated customer drills from 72-hour login-free mobile QR receipts (`/receipt/:token`), 1-on-1 grounded user twins, locked forecasts (`HTTP 409`), a 12-persona pricing sandbox, Excalidraw+Yjs whiteboards, and 2-4 person WebRTC voice/screen-share rooms (`capabilities.tts: false`).
 >
@@ -202,7 +219,7 @@ ai-education, edtech, socratic-tutor, project-based-learning, bilingual, ai-lite
 >
 > **What is inside the repo today**:
 > 1. **Personalized paths across 1,060+ bilingual courses**: 7 pillars x 12 departments, DeepTutor BKT mastery and prerequisite tracking, self-selected electives, mentor-assigned paths, and OpenMAIC 6-scene classrooms.
-> 2. **Immersive game-based learning (continuously growing library)**: Two zero-install offline HTML games live today: **Transformer Kingdom** (2D 5-world adventure) and **TokenCraft: Steam-Rail LLM Cruiser** (3D Three.js steam-rail cruiser with 6 growable mechanical organs across 6 islands, 3 tiers, a 100% offline real compute core, Night-Shift Triage, and a 5-Slot Agent Forge, also at https://jiangweiken22-cmd.github.io/tokencraft/), with more games continuously being added.
+> 2. **Immersive game-based learning (continuously growing library)**: Two zero-install offline HTML games live today: **Transformer Kingdom** (2D 5-world adventure) and **TokenCraft 1.01: Voyage of the Word-Ship** (3D WebGL2 causal deckbuilder with `32,347` Blender 4.5.9 parts, 10 sculpted 3D characters, 5 Night-Sea Bosses, Gudu NPC tutor, Victory Chest rewards, 23 spirit cards, and a Dawn Marble Forge, also at https://jiangweiken22-cmd.github.io/tokencraft/), with more games continuously being added.
 > 3. **9 zero-API browser AI labs & 28 fault ranges**: From tokenization and self-attention to Micrograd, RLVR, KV-Cache Roofline, AI Unit Margin, and 20-case Agent Eval, plus an offline Build Bench with Code X-Ray and 4 ArkheSim simulations.
 > 4. **Real customer validation & collaboration**: 72-hour login-free mobile QR customer receipts, grounded user twins, locked forecasts, 12-persona pricing sandbox, Excalidraw+Yjs whiteboards, and WebRTC voice/screen-share rooms (`capabilities.tts: false`).
 >
@@ -211,7 +228,7 @@ ai-education, edtech, socratic-tutor, project-based-learning, bilingual, ai-lite
 ### 4.3 Product Hunt
 - **Tagline (`60 chars`)**: `Open-source AI community with personalized paths & 3D games.`
 - **Maker comment**:
-  > ArkheCamp (源点少年) is an open-source, bilingual AI learning community built around a simple belief: only genuine interest leads you into a broader world. We created it for non-technical learners, cross-industry founders, youth (`9-18`), and adult builders (`18+`) so technical barriers never stop anyone from understanding AI and building real projects. The platform adapts to each learner's curiosity and mastery with 1,060+ bilingual courses, 9 zero-API browser AI labs, DeepTutor mastery tracking, OpenMAIC 6-scene classrooms, real-world QR customer validation, and a growing library of zero-install interactive learning games (**Transformer Kingdom** 2D + **TokenCraft** 3D steam-rail LLM cruiser, with more on the way). All code, games, labs, and open courses are free under MIT + CC-BY-4.0; behind the community, our expanding team of academic AI/business mentors and investment institution partners offers live consultations, coaching, and venture support as separate community/paid services.
+  > ArkheCamp (源点少年) is an open-source, bilingual AI learning community built around a simple belief: only genuine interest leads you into a broader world. We created it for non-technical learners, cross-industry founders, youth (`9-18`), and adult builders (`18+`) so technical barriers never stop anyone from understanding AI and building real projects. The platform adapts to each learner's curiosity and mastery with 1,060+ bilingual courses, 9 zero-API browser AI labs, DeepTutor mastery tracking, OpenMAIC 6-scene classrooms, real-world QR customer validation, and a growing library of zero-install interactive learning games (**Transformer Kingdom** 2D + **TokenCraft 1.01** 3D WebGL2 causal deckbuilder with `32,347` Blender 4.5.9 parts, with more on the way). All code, games, labs, and open courses are free under MIT + CC-BY-4.0; behind the community, our expanding team of academic AI/business mentors and investment institution partners offers live consultations, coaching, and venture support as separate community/paid services.
 
 ### 4.4 中文开发者社区介绍帖
 **标题：** `开源「源点少年 · ArkheCamp」（MIT）：面向非专业开发者、跨行业创业者与青少年的 AI 学习社区，因材施教 + 持续更新的 2D/3D 学习游戏`
@@ -219,7 +236,7 @@ ai-education, edtech, socratic-tutor, project-based-learning, bilingual, ai-lite
 **正文要点：**
 - **核心理念与面向人群**：只有真正的兴趣，才能带你走向更广阔的世界。ArkheCamp 是面向所有 AI 学习者的开源双语学习社区，重点服务非专业开发者、跨行业创业者与青少年群体（同时向各年龄段成年人开放），不让专业术语与编程门槛挡住探索与创造的脚步。
 - **因材施教与个性路径**：围绕每个人的年龄、背景、好奇心与掌握进度灵活匹配：内置 7 大支柱 × 12 大学部共 1,060+ 门结构化双语课程、DeepTutor 动态记忆与前置依赖追踪、学生自由选修自选课与导师定向指派必修/实验课。
-- **沉浸式游戏化学习（持续扩充中）**：支持从游戏起步建立真实的 AI 底层直觉，目前已有两款零安装离线 HTML 原创游戏上线：《Transformer 王国大冒险》（2D 五大世界像素闯关）与《词灵号：玩懂大模型》（TokenCraft 3D 蒸汽轨道飞船、6 大可生长机械器官、同船三档分级、100% 离线真计算核、夜班急诊台与 5 槽词灵造物台，独立 Demo：https://jiangweiken22-cmd.github.io/tokencraft/），更多互动学习游戏正在持续开发并陆续加入。
+- **沉浸式游戏化学习（持续扩充中）**：支持从游戏起步建立真实的 AI 底层直觉，目前已有两款零安装离线 HTML 原创游戏上线：《Transformer 王国大冒险》（2D 五大世界像素闯关）与《词灵号：玩懂大模型》（`TokenCraft 1.01`，`32,347` 个 Blender 4.5.9 微零件 + 24 射线 BVH AO、10 位 3D 角色、5 尊夜海巨兽、咕嘟 NPC 分步导学、通关星火奖励宝箱与破晓圣殿 `1200x1600` 塔罗卡，独立 Demo：https://jiangweiken22-cmd.github.io/tokencraft/），更多互动学习游戏正在持续开发并陆续加入。
 - **零 API 浏览器实验室与真实商业验证**：
   1. **9 个确定性浏览器 AI 实验室**：分词与温度、自注意力、词向量与 RAG 拒答、慢思考与扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由与 20 例 Agent 评测；配套 28 个排错靶场、4 个 ArkheSim 仿真沙盒与 5 行规格断网沙盒造物台。
   2. **OpenMAIC 六幕多智能体课堂与开源共创社区**：博士导师与实证/质疑同学六幕互动、课程上传工坊（120 MB MP4/WebM）及 Datawhale 式组队学习营。
@@ -234,7 +251,7 @@ ai-education, edtech, socratic-tutor, project-based-learning, bilingual, ai-lite
 - **段落结构**：
   1. 初心与人群：AI 每周都在变化，专业门槛不该拦住非专业开发者、跨行业创业者与青少年；只有真正的兴趣，才能带你走向更广阔的世界。
   2. 因材施教的学习体验：1,060+ 双语课程、9 个零 API 浏览器实验室、DeepTutor 动态追踪与自主选课/导师指派如何适配不同起点。
-  3. 沉浸式游戏化学习（持续更新）：介绍《Transformer 王国大冒险》与《词灵号 3D》如何把大模型与 Agent 底层原理变成可玩的 2D/3D 冒险，并预告后续不断加入的新游戏。
+  3. 沉浸式游戏化学习（持续更新）：介绍《Transformer 王国大冒险》与《词灵号：玩懂大模型》（`TokenCraft 1.01`）如何把大模型与 Agent 底层原理变成可玩的 2D/3D 冒险，并预告后续不断加入的新游戏。
   4. 真实商业验证与日常场景：覆盖 Arkhe Youth 混合青少年孵化营、18+ 成人远程学 AI、AI 教育出海、OPC 辅导与跨境咨询，搭配 72h 扫码回执与多人协作白板。
   5. 幕后支持与清晰边界：软件、游戏与课程按 `MIT + CC-BY-4.0` 免费开源；社区幕后的高校 AI/商业导师与投资机构伙伴提供一对一咨询、辅导与孵化作为独立社区/付费服务；衔接 Arkhe 系列项目（[ArkheOS](https://github.com/jiangweiken22-cmd/arkhe-os) -> [ArkheCamp](https://github.com/jiangweiken22-cmd/arkhe-camp) -> [ArkheCoplay](https://github.com/jiangweiken22-cmd/arkhe-coplay)）。
 

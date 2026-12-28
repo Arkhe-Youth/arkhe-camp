@@ -2157,12 +2157,12 @@ export const ImmersiveClassroomPage: React.FC<ImmersiveClassroomPageProps> = ({
                   color: '#9a3412',
                 }}
                 title={t(
-                  '打开《词灵号：玩懂大模型》3D 蒸汽轨道飞船大模型实战游戏',
-                  'Open TokenCraft 3D Steam-Rail LLM Cruiser interactive game',
+                  '打开《词灵号：玩懂大模型》（TokenCraft 1.01 · 32,347 零件 Blender 箱庭与咕嘟导学）',
+                  'Open TokenCraft 1.01: Voyage of the Word-Ship (32,347 Blender parts & Gudu tutor)',
                 )}
               >
                 <IconSpark size={14} />
-                <span>{t('词灵号 3D', 'TokenCraft 3D')}</span>
+                <span>{t('词灵号 1.01', 'TokenCraft 1.01')}</span>
               </button>
             </>
           )}
@@ -2517,7 +2517,7 @@ export const ImmersiveClassroomPage: React.FC<ImmersiveClassroomPageProps> = ({
                       }}
                     >
                       <IconSpark size={14} />
-                      <span>{t('词灵号 3D', 'TokenCraft 3D')}</span>
+                      <span>{t('词灵号 1.01', 'TokenCraft 1.01')}</span>
                     </button>
                   </>
                 )}
