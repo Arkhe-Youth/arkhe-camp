@@ -2928,8 +2928,8 @@ export const CatalogBrowserPanel: React.FC<CatalogBrowserPanelProps> = ({
                       color: '#9a3412',
                     }}
                     title={t(
-                      '离线 3D WebGL2 因果卡牌冒险（TokenCraft 1.01）：32,347 个 Blender 4.5.9 微零件 + 24 射线 BVH AO、10 位 3D 角色、5 尊夜海巨兽、咕嘟 NPC 分步导学与通关星火奖励宝箱',
-                      'Offline 3D WebGL2 causal deckbuilder (TokenCraft 1.01): 32,347 Blender 4.5.9 micro-parts + 24-ray BVH AO, 10 sculpted 3D characters, 5 Night-Sea Bosses, Gudu NPC tutor, and Victory Chest rewards',
+                      '离线 3D WebGL2 因果卡牌冒险（TokenCraft 1.01）：34,275 个 Blender 4.5.9 微零件 + 24 射线 BVH AO、10 位平滑着色 3D 角色、5 尊夜海巨兽、三层体积火焰咕嘟导学与通关星火宝箱',
+                      'Offline 3D WebGL2 causal deckbuilder (TokenCraft 1.01): 34,275 Blender 4.5.9 micro-parts + 24-ray BVH AO, 10 smooth-shaded 3D characters, 5 Night-Sea Bosses, volumetric hearth sprite Gudu tutor, and Victory Chests',
                     )}
                   >
                     <IconSpark size={14} />

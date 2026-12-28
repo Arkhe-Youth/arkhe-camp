@@ -524,7 +524,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                       }}
                     >
                       <IconSpark size={12} />
-                      {tr('TokenCraft 1.01 · 32,347 Blender 零件 + BVH AO', 'TokenCraft 1.01 · 32,347 Blender Parts + BVH AO')}
+                      {tr('TokenCraft 1.01 · 34,275 Blender 零件 + BVH AO', 'TokenCraft 1.01 · 34,275 Blender Parts + BVH AO')}
                     </span>
                     <span className="chip num">{tr('10 位 3D 角色 · 5 尊夜海巨兽 · 咕嘟导学 · 星火宝箱', '10 3D Characters · 5 Bosses · Gudu Tutor · Victory Chests')}</span>
                   </div>
@@ -533,12 +533,12 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   </h2>
                   <p className="xs muted" style={{ maxWidth: '64ch' }}>
                     {tr(
-                      '由炉火精灵咕嘟分步导学，在 32,347 个 Blender 4.5.9 微零件与 10 位 3D 角色构成的 8 大航线中，打出 23 张灵枢参数补丁卡牌直连离线 8 维因果计算核；支持 9-11 / 12-15 / 16+ 三档认知分层与 3D 翻牌 PyTorch/MCP 代码、夜海古剧场 5 尊巨兽盲测对决、通关星火奖励宝箱与破晓圣殿 1200x1600 命定塔罗收藏卡。',
-                      'Guided step by step by hearth sprite Gudu across 8 Blender 4.5.9 ports (32,347 beveled micro-parts with 24-ray BVH AO and 10 sculpted 3D characters), cast 23 parameter-patch spirit cards into an offline 8D causal kernel across 9-11 / 12-15 / 16+ tiers, duel 5 Night-Sea Bosses on unseen tickets, open Victory Treasure Chests for Spark Coins, and mint 1200x1600 Tarot cards.',
+                      '跟着三层体积火焰咕嘟走过 8 座站点（34,275 个 Blender 4.5.9 微零件与 10 位细分平滑着色 3D 角色），用 23 张参数补丁灵枢卡修改离线 8 维因果计算核。衔接 Code.org《How AI Works》与 MIT《Day of AI》，支持 9-11 / 12-15 / 16+ 三档切换与 180 度翻牌查看 PyTorch/MCP 代码，可挑战夜海 5 尊巨兽盲测、开启星火宝箱并导出 1200x1600 塔罗卡。',
+                      'Sail with three-layer volumetric hearth sprite Gudu across 8 Blender 4.5.9 ports (34,275 beveled micro-parts with 24-ray BVH AO and 10 smooth-shaded 3D characters). Play 23 parameter-patch spirit cards into an offline 8D causal kernel across 9-11 / 12-15 / 16+ levels aligned with Code.org How AI Works and MIT Day of AI, test repairs against 5 Night-Sea Bosses, open Victory Chests for Spark Coins, and export 1200x1600 Tarot cards.',
                     )}
                   </p>
                   <div className="xs" style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginTop: 2 }}>
-                    <span className="muted">{tr('官方实机视频：', 'Official Videos:')}</span>
+                    <span className="muted">{tr('官方实机短片 (01:48 · 60fps)：', 'Gameplay Films (01:48 · 60fps):')}</span>
                     <a
                       href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4"
                       target="_blank"

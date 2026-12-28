@@ -185,8 +185,8 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
 
   const subtitleText = activeChapter
     ? isEn
-      ? `${activeChapter.titleEn} · ${activeChapter.conceptEn} · 32,347 Blender Parts & Victory Chests`
-      : `${activeChapter.titleZh} · ${activeChapter.conceptZh} · 32,347 零件与通关星火宝箱`
+      ? `${activeChapter.titleEn} · ${activeChapter.conceptEn} · 34,275 Blender Parts & Victory Chests`
+      : `${activeChapter.titleZh} · ${activeChapter.conceptZh} · 34,275 零件与通关星火宝箱`
     : selectedMode === 'clinic'
       ? isEn
         ? 'Night-Sea Storm Amphitheater · 2-3 turn unseen-holdout duels against 5 articulated Night-Sea Bosses (3,273 parts)'
@@ -196,8 +196,8 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
           ? 'Dawn Marble Forge · Master Blacksmith, 5-slot agent builder, 30-step loss curve, private RAG/MCP & 1200x1600 Tarot PNG'
           : '破晓大理石圣殿 · 锻造宗师、5 槽造物铁砧、30 步微调曲线、私有 RAG/MCP 与 1200x1600 命定塔罗收藏卡'
         : isEn
-          ? '8-Station Core LLM Codex · 32,347 Blender parts, 10 3D characters, 8D causal kernel & PyTorch/MCP code views'
-          : '8 站基础原理图鉴 · 32,347 零件 Blender 箱庭、10 位 3D 角色、8 维离线因果计算核与 PyTorch/MCP 代码对照';
+          ? '8-Station Core LLM Codex · 34,275 Blender parts, 10 3D characters, 8D causal kernel & PyTorch/MCP code views'
+          : '8 站基础原理图鉴 · 34,275 零件 Blender 箱庭、10 位 3D 角色、8 维离线因果计算核与 PyTorch/MCP 代码对照';
 
   const iframeTitle = activeChapter
     ? isEn

@@ -25,7 +25,7 @@
 <p align="center">
   <strong>快速入口：</strong>
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN">Transformer 王国大冒险（5 大世界）</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN">词灵号：玩懂大模型（TokenCraft 1.01）</a>（<code>32,347</code> 个 Blender 4.5.9 倒角微零件 + 24 射线 BVH AO 建模、10 位雕塑 3D 角色与 5 尊夜海巨兽、炉火精灵咕嘟 NPC 分步导学、星火币与 5 阶领航员头衔通关奖励宝箱、默认 16 小节多声部田园配乐、23 张灵枢卡 9-11/12-15/16+ 三档 3D 翻牌 PyTorch 代码与 <code>1200x1600</code> 塔罗收藏卡，免安装离线 HTML，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/tokencraft/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/tokencraft">独立仓库</a> · 官方视频 <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4">16:9</a> / <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4">9:16</a> / <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4">3:4</a>） ·
+  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN">词灵号：玩懂大模型（TokenCraft 1.01）</a>（<code>34,275</code> 个 Blender 4.5.9 倒角微零件 + 24 射线 BVH AO 建模、10 位细分平滑着色 3D 角色与 5 尊夜海巨兽、三层体积火焰咕嘟分步导学、星火币与 5 阶领航员头衔通关宝箱、16 小节多声部田园配乐、23 张灵枢卡 9-11/12-15/16+ 三档翻牌 PyTorch 代码与 <code>1200x1600</code> 塔罗卡，免安装离线 HTML，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/tokencraft/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/tokencraft">独立仓库</a> · <code>01:48</code> <code>60fps</code> 实机视频 <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4">16:9</a> / <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4">9:16</a> / <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4">3:4</a>） ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html">1,060+ 在线课程图谱</a> ·
   <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh">产品演示视频</a>
 </p>
@@ -206,21 +206,21 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
   </tr>
 </table>
 
-### 游戏 2：《词灵号：玩懂大模型》（TokenCraft 1.01 · 3D WebGL2 · `32,347` 零件 Blender 4.5.9 建模 + 10 位 3D 角色 + 咕嘟 NPC 导学 · MIT）
+### 游戏 2：《词灵号：玩懂大模型》（TokenCraft 1.01 · 3D WebGL2 · `34,275` 零件 Blender 4.5.9 建模 + 10 位 3D 角色 + 咕嘟 NPC 导学 · MIT）
 
-**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）是一款由炉火精灵咕嘟分步导学、在 `32,347` 个 Blender 4.5.9 倒角微零件构成的云海箱庭中用真因果灵枢卡牌拆解现代大模型与智能体机制的 WebGL2 离线单文件游戏（`MIT` 协议，内嵌 `Three.js r187`，运行全程零外部网络请求）。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [84 秒 11 镜 3D 开场电影](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=zh-CN) · [夜海古剧场 5 尊巨兽对决](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [破晓大理石圣殿与塔罗卡](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [8 站原理图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN)，同时保留 `spark-hearth.html` 路径兼容）。
+**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）是一款离线运行的单文件 3D WebGL2 游戏（`MIT` 协议，内嵌 `Three.js r187`，运行时零外部网络请求）。跟着炉火精灵咕嘟走过八站云海箱庭，学习者可以用 23 张参数补丁灵枢卡改动模型输入或规则，观察大模型与智能体的响应如何变化。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [84 秒 11 镜 3D 开场电影](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=zh-CN) · [夜海古剧场 5 尊巨兽对决](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [破晓大理石圣殿与塔罗卡](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [8 站原理图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN)，同时保留 `spark-hearth.html` 路径兼容）。
 
-**`TokenCraft 1.01` 官方实机与原理介绍视频（`v1.01` Release）**：
-- **桌面大屏横版（`16:9` · `1920x1080`）**：[观看 / 下载 `tokencraft-1.01-16x9.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4)
-- **手机全屏竖版（`9:16` · `1080x1920`）**：[观看 / 下载 `tokencraft-1.01-9x16.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4)
-- **平板与图文竖版（`3:4` · `1080x1440`）**：[观看 / 下载 `tokencraft-1.01-3x4.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)
+**`TokenCraft 1.01` 官方实机与原理介绍视频（`01:48` · `60fps` · `v1.01` Release）**：
+- **桌面大屏横版（`16:9` · `1920x1080` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-16x9.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4)
+- **手机全屏竖版（`9:16` · `1080x1920` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-9x16.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4)
+- **平板与图文竖版（`3:4` · `1080x1440` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-3x4.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)
 
 `TokenCraft 1.01` 核心 3D 架构与教学机制：
-- **`32,347` 零件 Blender 4.5.9 + 24 射线 BVH AO 建模与 10 位 3D 角色**：全航线 8 座站点、**10 位精细雕塑 3D 角色**（3 位飞船与电影角色：炉火精灵**咕嘟**、舰桥少年领航员**星梭**、藏书舱**持牌领航员**；7 位驻岛学者与工匠：**老邮差**、**观星学者**、**水上藏书院馆长**、**钟表匠**、**船坞港务长**、**水晶炼金师**、**天工锻造宗师**）、**5 尊多关节夜海失控巨兽（合计 `3,273` 零件）**、140 册领航藏书舱与六足蒸汽步行飞船均由 Blender 4.5.9 程序化建模生成，累计包含 `32,347` 个倒角微零件并全部烘焙 24 射线 BVH 环境光遮蔽（AO）顶点光影。
-- **炉火精灵咕嘟 NPC 分步导学与默认 16 小节持续田园配乐**：正面敞开炉膛内置活体三层火舌精灵咕嘟。每到一站，咕嘟先在左下角导学舱分两步讲清眼前为什么会出错、接下来要调哪个机制，再高亮 3D 场景目标引导实操（途中随时可点 `问咕嘟` 获取递进提示，出牌后即时反馈计算结果）；交互解锁后默认持续演奏 16 小节多声部田园 Web Audio 原创配乐（顶栏 `音乐:开/关` 可一键切换）。
-- **星火币、5 阶领航员头衔与通关星火奖励宝箱**：每座岛屿或夜海巨兽盲测通关后洒落星火币雨并开启**通关星火奖励宝箱**，结算**星火币（Spark Coins）**、经验值、飞船新长出的 3D 机械部件、新解锁灵枢卡牌、**8 枚真本事徽章**与一句话机制收获卡，累计经验可从 `Lv.1 见习司炉` -> `Lv.2 寻词学徒` -> `Lv.3 信风领航员` -> `Lv.4 灵枢工程师` -> `Lv.5 破晓造物主` 逐级晋升，并在工坊兑换收藏卡框。
-- **84 秒 11 镜开场电影（`?cinema=1`）、23 张零假伤害灵枢卡与 5 尊夜海巨兽对决**：23 张参数补丁灵枢卡牌不含虚拟攻击力或血条字段，每次出牌直接写入离线 8 维确定性因果计算核。在夜海风暴古剧场（`?mode=clinic`）迎战*旧版扳手蟹、急派铃铛魔、错账齿轮鳗、附和罗盘妖、沉页迷雾鲸* 5 尊多关节巨兽的 2-3 回合盲测对决：第 2 回合切换未见新工单检验泛化能力，打出 `0` 费死记单题过拟合陷阱卡（`patch_temp`）会在盲测失效并触发 Boss 复活进入第 3 回合（封顶 `50` 分），根因修复获 `100` 分满分。
-- **三档认知分层（`9-11` / `12-15` / `16+`）、3D 180 度翻牌代码、`P` 键摄影棚与 `1200x1600` 塔罗卡**：参考 Code.org《How AI Works》、MIT《Day of AI》与 DeepMind《Experience AI》的课程分层结构，同船支持 `9-11 探索` / `12-15 少年进阶` / `16+ 深度学习代码`（`?tier=t1|t2|t3`），右键或点 `?` 即可 3D 180 度翻牌查看现实模型、标准术语徽章、核心数学算式与可运行 PyTorch / vLLM / RLVR / MCP 代码；按 `P` 键开启 4 画幅 4 滤镜纯净壁纸摄影棚，或在破晓圣殿锻造宗师身旁操作 5 槽铁砧（`?mode=forge`）离线导出竖版 `1200x1600`（`3:4`）命定词灵塔罗收藏卡。
+- **`34,275` 零件 Blender 4.5.9 + 24 射线 BVH AO 建模与 10 位平滑着色 3D 角色**：六足蒸汽步行飞船、140 册领航藏书舱和全航线 8 座站点均由 Blender 4.5.9 脚本生成，共 `34,275` 个倒角微零件，并把 24 射线 BVH 环境光遮蔽（AO）烘焙到顶点。航线上有 10 位经 Catmull-Clark `SUBSURF` 细分平滑着色的 3D 角色（船上与开场片 3 位：炉火精灵咕嘟、舰桥少年领航员星梭、藏书舱持牌领航员；各站学者与工匠 7 位：老邮差、观星学者、水上藏书院馆长、钟表匠、船坞港务长、水晶炼金师、天工锻造宗师），另有 5 尊多关节夜海巨兽（合计 `3,273` 个零件）。
+- **三层体积火焰咕嘟分步导学与 16 小节田园配乐**：船头敞开炉膛里的咕嘟采用三层动态体积火焰网格。每到一站，咕嘟先在左下角分两步说明现场故障和观察重点，并在 3D 场景中标出可操作目标；需要提示可点 `问咕嘟` 逐条查看，出牌后咕嘟会按计算结果即时回应。首次交互后默认循环播放 16 小节多声部田园 Web Audio 配乐（顶栏 `音乐:开/关` 可切换）。
+- **星火币、5 阶领航员头衔与通关宝箱**：通过岛屿实验或夜海盲测后落下星火币，开启通关宝箱结算星火币（Spark Coins）、经验值、飞船新增 3D 部件、新卡牌、8 枚核心机制徽章与一句话结果说明。经验值支持从 `Lv.1 见习司炉`、`Lv.2 寻词学徒`、`Lv.3 信风领航员`、`Lv.4 灵枢工程师` 晋升至 `Lv.5 破晓造物主`，星火币可在工坊兑换收藏卡框。
+- **84 秒 11 镜开场电影（`?cinema=1`）、23 张参数补丁灵枢卡与 5 尊夜海巨兽盲测**：23 张灵枢卡不含虚拟攻击力或血条字段，出牌直接修改离线 8 维因果计算核的输入或参数。在夜海风暴古剧场（`?mode=clinic`），旧版扳手蟹、急派铃铛魔、错账齿轮鳗、附和罗盘妖、沉页迷雾鲸 5 尊巨兽会在第 2 回合换上未见新工单检验泛化表现：`0` 费单题硬编码补丁（`patch_temp`）只能应付旧题，得 `50` 分并触发巨兽复活进入第 3 回合；修正机制并通过两张工单可得 `100` 分。
+- **三档课程分层（`9-11` / `12-15` / `16+`）、180 度翻牌代码、`P` 键摄影棚与 `1200x1600` 塔罗卡**：衔接 Code.org《How AI Works》、MIT《Day of AI》与《Experience AI》的课堂主线，同船支持 `9-11 因果探索`、`12-15 工程进阶` 与 `16+ 算法与代码`（`?tier=t1|t2|t3`）。右键或点 `?` 可将卡牌翻转 180 度，查看现实类比、核心数学算式、张量形状与可运行 PyTorch / MCP 代码；按 `P` 键打开 4 画幅 4 滤镜摄影棚，或在破晓圣殿锻造宗师身旁操作 5 槽铁砧（`?mode=forge`），离线导出 `1200x1600`（`3:4`）命定词灵塔罗卡 PNG。
 
 #### 开场电影、全 8 站 Blender 航线与图鉴直达入口
 
@@ -242,7 +242,7 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
 | 知识小游戏 | 形态与技术栈 | 单局时长 | 最适合的学习重点 | 在线试玩 |
 | :--- | :--- | :--- | :--- | :--- |
 | **Transformer 王国大冒险** | 2D 16-bit 像素闯关，5 大独立世界（单文件离线 HTML，`MIT`） | 15-30 分钟（分关卡） | 逐项拆解 Transformer 推理底层机制：BPE 分词与词向量、RoPE 旋转位置编码、多头注意力与因果遮罩、残差/RMSNorm/KV-Cache GQA、温度与 `Top-p` 投机解码 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) |
-| **词灵号：玩懂大模型（TokenCraft 1.01）** | 3D WebGL2 因果卡牌冒险：`32,347` 零件 Blender 4.5.9 + BVH AO 建模、10 位 3D 角色、5 尊夜海巨兽、咕嘟 NPC 分步导学、星火币通关奖励宝箱、默认 16 小节田园配乐、23 张灵枢卡、`P` 键壁纸与 `1200x1600` 塔罗卡（`Three.js r187`，单文件离线 HTML，`MIT`） | 5-30 分钟（单岛或 8 大航线全通） | 覆盖 `9-11` / `12-15` / `16+` 三档的现代大模型与 Agent 工程：咕嘟分步导学、底座推理、SFT/DPO、KV Cache 与 RAG、慢思考与 RLVR、MCP 验权分立、MoE 与蒸馏、3D 翻牌算式/PyTorch 代码、未见样本盲测与亲手炼制 Agent | [独立 Demo](https://jiangweiken22-cmd.github.io/tokencraft/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) · [16:9](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [9:16](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [3:4](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4) |
+| **词灵号：玩懂大模型（TokenCraft 1.01）** | 3D WebGL2 因果卡牌冒险：`34,275` 零件 Blender 4.5.9 + BVH AO 建模、10 位细分平滑着色 3D 角色、5 尊夜海巨兽、三层体积火焰咕嘟导学、星火币通关宝箱、16 小节田园配乐、23 张灵枢卡、`P` 键壁纸与 `1200x1600` 塔罗卡（`Three.js r187`，单文件离线 HTML，`MIT`） | 5-30 分钟（单岛或 8 大航线全通） | 衔接 Code.org《How AI Works》与 MIT《Day of AI》的 `9-11` / `12-15` / `16+` 三档大模型与智能体实验：咕嘟分步导学、上下文与核采样、SFT/DPO、KV Cache 与 RAG、多步推理与 RLVR、MCP 验权分立、MoE 与蒸馏、180 度翻牌算式/PyTorch 代码、新工单盲测与五槽训练造物 | [独立 Demo](https://jiangweiken22-cmd.github.io/tokencraft/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) · `01:48` `60fps` 视频：[16:9](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [9:16](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [3:4](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4) |
 | **更多社区互动学习游戏** | 零安装单文件离线 HTML（`MIT`，中英双语） | 模块化短局 | 持续扩展多模态系统、评测基准与商业推演仿真等游戏化主题 | 正在持续研发并陆续上线 |
 
 #### TokenCraft 1.01 3D 实机画面图集
@@ -265,7 +265,7 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
     </td>
     <td width="50%" valign="top">
       <img src="docs/media/tc-04-six-organs-ship.jpg" alt="第 4 岛哥特八角大钟塔、三环浑天仪与驻岛钟表匠" width="100%" />
-      <p><strong>4. 第 4 岛：哥特八角大钟塔、三环浑天仪与钟表匠</strong><br /><sub>全航线共 <code>32,347</code> 个 Blender 4.5.9 微零件，在三环浑天仪叠加推理齿轮并在山顶洪钟逐行验算。</sub></p>
+      <p><strong>4. 第 4 岛：哥特八角大钟塔、三环浑天仪与钟表匠</strong><br /><sub>全航线共 <code>34,275</code> 个 Blender 4.5.9 微零件，在三环浑天仪叠加推理齿轮并在山顶洪钟逐行验算。</sub></p>
     </td>
   </tr>
   <tr>
@@ -555,7 +555,7 @@ python3 contracts/tools/scan_secrets.py
 
 ### 仓库里内置了哪些课程、AI 原理实验室、互动学习游戏和商业验证功能？
 
-仓库包含 7 大支柱 × 12 大学部共 1,060 门官方双语课程（必修 120、知识 220、实验 180、自选 180、拓展 140、讨论 120、辩论 100），配套 40 节核心线性课与 306 份结构化工作台教学材料。游戏化学习方面，已上线两款免安装离线 HTML 游戏（2D 五大世界《Transformer 王国大冒险》与 3D WebGL2 因果卡牌冒险《词灵号：玩懂大模型》`TokenCraft 1.01`，含 `32,347` 个 Blender 4.5.9 倒角微零件 + 24 射线 BVH AO 建模、10 位 3D 角色、5 尊夜海巨兽、炉火精灵咕嘟 NPC 分步导学、星火币与 5 阶领航员头衔通关奖励宝箱、默认 16 小节多声部田园配乐、23 张灵枢卡与 3D 翻牌 PyTorch 代码、`1200x1600` 塔罗收藏卡，以及 `16:9` / `9:16` / `3:4` 三画幅官方演示视频），更多互动学习游戏仍在持续开发和扩充。AI 实践部分内置 9 个零 API 确定性浏览器实验室（分词、自注意力、词向量 RAG 拒答、推理扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由、20 例 Agent 评测与 MCP）、DeepTutor 动态掌握度导学、OpenMAIC 六幕多智能体课堂、课程上传工坊（120 MB MP4/WebM）、Datawhale 式组队学习营、28 个排错靶场、4 个 ArkheSim 仿真沙盒、5 行规格断网沙盒造物台与代码结构透视。商业验证部分提供六站项目流程、72 小时免登录手机扫码回执、预测值锁定、12 人定价沙盘、商业画布、Excalidraw 协作白板和 2-4 人 WebRTC 小队房间。
+仓库包含 7 大支柱 × 12 大学部共 1,060 门官方双语课程（必修 120、知识 220、实验 180、自选 180、拓展 140、讨论 120、辩论 100），配套 40 节核心线性课与 306 份结构化工作台教学材料。游戏化学习方面，已上线两款免安装离线 HTML 游戏（2D 五大世界《Transformer 王国大冒险》与 3D WebGL2 因果卡牌冒险《词灵号：玩懂大模型》`TokenCraft 1.01`，含 `34,275` 个 Blender 4.5.9 倒角微零件 + 24 射线 BVH AO 建模、10 位 Catmull-Clark 细分平滑着色 3D 角色、5 尊夜海巨兽、三层体积火焰咕嘟分步导学、星火币与 5 阶领航员头衔通关宝箱、16 小节多声部田园配乐、23 张灵枢卡与 180 度翻牌 PyTorch 代码、`1200x1600` 塔罗卡，以及 `01:48` `60fps` 的 `16:9` / `9:16` / `3:4` 三画幅官方实机视频），更多互动学习游戏仍在持续开发。AI 实践部分内置 9 个零 API 确定性浏览器实验室（分词、自注意力、词向量 RAG 拒答、推理扩散、Micrograd 自动微分、SFT/DPO/GRPO 后训练与 RLVR、KV-Cache Roofline、AI 单位经济路由、20 例 Agent 评测与 MCP）、DeepTutor 动态掌握度导学、OpenMAIC 六幕多智能体课堂、课程上传工坊（120 MB MP4/WebM）、Datawhale 式组队学习营、28 个排错靶场、4 个 ArkheSim 仿真沙盒、5 行规格断网沙盒造物台与代码结构透视。商业验证部分提供六站项目流程、72 小时免登录手机扫码回执、预测值锁定、12 人定价沙盘、商业画布、Excalidraw 协作白板和 2-4 人 WebRTC 小队房间。
 
 ### 没有配置大模型 API 密钥能在本地跑起 ArkheCamp 吗？需要哪些环境？
 
