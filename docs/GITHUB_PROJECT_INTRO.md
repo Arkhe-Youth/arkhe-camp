@@ -104,30 +104,30 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-01-title.jpg" alt="TokenCraft v6.0.0 sunny alpine 36,000-blade grass sea, planar mirror lake, and 1,939-part airship" width="100%" />
-      <p><strong>1. 1,939-Part Ship &amp; Mirror Lake / 1,939 微零件飞船与镜像湖</strong><br /><sub>Linear HDR, 4-mood PMREM reflections, planar mirror lake, and 36,000 grass blades.</sub></p>
+      <img src="media/game-sh-01-title.jpg" alt="Island 1 Gudu NPC guided teaching dock, 6 numbered Blender word-cottages, and 3-layer flame Gudu in front furnace" width="100%" />
+      <p><strong>1. Island 1: Gudu NPC &amp; 6 Cottages / 咕嘟导学与 6 座词屋</strong><br /><sub>3-layer flame Gudu explain-first briefing beside 6 rooftop-plaque Blender cottages.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-02-ground-attention.jpg" alt="84-second 11-shot real-time 3D opening film showing walnut navigator cabin and spirit cards" width="100%" />
-      <p><strong>2. 84s 11-Shot 3D Film / 84 秒 11 镜开场电影</strong><br /><sub>Four-act real-time opening cinema introducing furnace spirit Gudu and 6 ship organs.</sub></p>
+      <img src="media/game-sh-02-ground-attention.jpg" alt="Island 2 Twin Preference Lighthouses in asymmetric dusk storybook lighting with 3D spirit card hand" width="100%" />
+      <p><strong>2. Island 2: Twin Lighthouses / 双生偏好灯塔</strong><br /><sub>Suspension-linked SFT and DPO lighthouses with 24-ray BVH AO storybook lighting.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-03-flight-rings.jpg" alt="Island 1 alpine mirror lake cottages, context bar, and unblocked 8D causal continuation" width="100%" />
-      <p><strong>3. Island 1: Mirror Lake / 镜像湖木挂牌与真因果续写</strong><br /><sub>Cottage token plaques and live 8D probability shifts without artificial blocks.</sub></p>
+      <img src="media/game-sh-03-flight-rings.jpg" alt="Island 4 Gothic Octagonal Clocktower and 3-Ring Brass Armillary Sphere above twilight clouds" width="100%" />
+      <p><strong>3. Island 4: Clocktower &amp; Armillary / 哥特八角钟塔与浑天仪</strong><br /><sub>Slow-thinking gears and RLVR Summit Bell across 10,650+ Blender 4.5.9 parts.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-04-aurora-finale.jpg" alt="Floating cloud-sea miniature clocktower diorama with 23 zero-fake-damage 3D gilded spirit cards" width="100%" />
-      <p><strong>4. 7 Dioramas &amp; 23 Spirit Cards / 7 座浮空箱庭与 23 张灵枢卡</strong><br /><sub>Drag parameter-patch cards onto 3D dioramas and duel 5 Night-Shift behemoths.</sub></p>
+      <img src="media/game-sh-04-aurora-finale.jpg" alt="Night-Shift Storm Amphitheater multi-turn card duel against Brass Gear Stale Wrench Crab Boss" width="100%" />
+      <p><strong>4. Storm Amphitheater / 扳手蟹 Boss 盲测对决</strong><br /><sub>Multi-turn unseen-holdout duels against 5 articulated mechanical Bosses.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="3D flipped card back showing mental model, mechanism badge, math formula, and 16+ runnable PyTorch code" width="100%" />
-      <p><strong>5. 3D Card Flip &amp; PyTorch / 3D 翻牌公式与 16+ 代码</strong><br /><sub><code>9-11</code> / <code>12-15</code> / <code>16+</code> tiers with 3D-flipped math formulas &amp; runnable PyTorch/MCP code.</sub></p>
+      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="Painted Victory Spark Treasure Chest awarding Spark Coins, Navigator Rank promotion, and Mastery Badge" width="100%" />
+      <p><strong>5. Spark Chest &amp; 5 Ranks / 厚涂星火宝箱与头衔晋升</strong><br /><sub>Earn Spark Coins, 8 Mastery Badges, and <code>Lv.1..5</code> Navigator promotions.</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-06-codex-labs.jpg" alt="Dawn Sanctuary 5-Slot Agent Forge alongside exported 1200x1600 vertical Destined Tarot Collector Card" width="100%" />
-      <p><strong>6. Dawn Forge &amp; Tarot / 造物港与 <code>1200x1600</code> 塔罗卡</strong><br /><sub>30-step fine-tuning, editable RAG/MCP, <code>P</code>-key wallpapers &amp; <code>1200x1600</code> Tarot export.</sub></p>
+      <img src="media/game-sh-06-codex-labs.jpg" alt="Dawn Marble Colonnade Forge Sanctuary and Anvil alongside exported 1200x1600 Destined Tarot Collector Card" width="100%" />
+      <p><strong>6. Dawn Marble Forge &amp; Tarot / 大理石圣殿与塔罗卡</strong><br /><sub>Forge Anvil 5-slot agent builder, <code>P</code>-key wallpapers &amp; <code>1200x1600</code> Tarot export.</sub></p>
     </td>
   </tr>
 </table>

@@ -269,30 +269,30 @@ ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-01-title.jpg" alt="词灵号 v6.0.0 晴昼 3.6 万株高山草海、平面镜像湖与 1,939 微零件飞船首屏" width="100%" />
-      <p><strong>1. 1,939 微零件飞船与镜像湖草海</strong><br /><sub>单通道线性 HDR、四时段 PMREM 环境反射、平面镜像湖与 3.6 万株风吹高山草海。</sub></p>
+      <img src="media/game-sh-01-title.jpg" alt="第 1 岛三层火舌咕嘟 NPC 分步先讲后玩导学与 6 座 Blender 大字标词屋" width="100%" />
+      <p><strong>1. 第 1 岛：咕嘟导学与 6 座大字标词屋</strong><br /><sub>三层火舌小火灵咕嘟分步先讲后玩导学，环绕 3.6 万株草海、镜像湖与屋顶大字标词屋。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-02-ground-attention.jpg" alt="84 秒 11 镜实时 3D 开场电影与胡桃木领航藏书舱" width="100%" />
-      <p><strong>2. 84 秒 11 镜实时 3D 开场电影</strong><br /><sub>四幕实时运镜串联琥珀火晶眼小火灵咕嘟、胡桃木领航藏书舱与 6 大机械器官。</sub></p>
+      <img src="media/game-sh-02-ground-attention.jpg" alt="第 2 岛双生偏好灯塔与非对称暮霞绘本光影构图" width="100%" />
+      <p><strong>2. 第 2 岛：双生偏好灯塔</strong><br /><sub>悬索桥相连的礼貌示范灯塔与诚实纠偏灯塔，烘焙 24 射线 BVH AO 绘本光影。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-03-flight-rings.jpg" alt="第 1 岛高山镜像湖木挂牌与 8D 真因果续写" width="100%" />
-      <p><strong>3. 第 1 岛：镜像湖木挂牌与真因果续写</strong><br /><sub>微缩屋檐词片木挂牌与一线情境条，选错线索照样升空并实时算出偏移概率。</sub></p>
+      <img src="media/game-sh-03-flight-rings.jpg" alt="第 4 岛哥特八角大钟塔与三环黄铜浑天仪" width="100%" />
+      <p><strong>3. 第 4 岛：哥特八角钟塔与浑天仪</strong><br /><sub>全 8 站累计超 10,650 个 Blender 4.5.9 零件，叠加慢思考齿轮与山顶验算洪钟。</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-04-aurora-finale.jpg" alt="7 座浮空云海微缩箱庭与 23 张 3D 烫金灵枢手牌" width="100%" />
-      <p><strong>4. 7 座浮空箱庭与 23 张灵枢卡</strong><br /><sub>拖拽零假伤害参数补丁卡牌投向箱庭空间落点，并迎战 5 大夜班巨兽盲测对决。</sub></p>
+      <img src="media/game-sh-04-aurora-finale.jpg" alt="夜班风暴古剧场与黄铜齿轮旧版扳手蟹 Boss 多回合盲测对决" width="100%" />
+      <p><strong>4. 风暴古剧场：扳手蟹 Boss 对决</strong><br /><sub>迎战 5 尊失控机械巨兽的 2-3 回合未见样本盲测对决，检验真根因修复能力。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="3D 翻牌背面展示现实模型、术语徽章、数学公式与 16+ PyTorch 代码" width="100%" />
-      <p><strong>5. 3D 翻牌背面：公式与 16+ 代码</strong><br /><sub>对标 Code.org 与 MIT 课程框架的 9-11 / 12-15 / 16+ 三档，翻牌查看算式与 PyTorch 代码。</sub></p>
+      <img src="media/game-sh-05-ch3-hot-temp.jpg" alt="闯关厚涂星火奖励宝箱结算星火币与 5 阶领航员头衔晋升" width="100%" />
+      <p><strong>5. 厚涂星火宝箱与 5 阶头衔晋升</strong><br /><sub>通关洒落星火币雨并开启奖励宝箱，点亮 8 枚真本事徽章与 5 阶领航员头衔。</sub></p>
     </td>
     <td width="33.3%" valign="top">
-      <img src="media/game-sh-06-codex-labs.jpg" alt="破晓 5 槽造物港与竖版 1200x1600 命定词灵塔罗收藏卡" width="100%" />
-      <p><strong>6. 破晓 5 槽造物港与 1200x1600 塔罗卡</strong><br /><sub>30 步微调曲线、私有 RAG 与验权 MCP 组装，支持 P 键壁纸与 1200x1600 塔罗收藏卡导出。</sub></p>
+      <img src="media/game-sh-06-codex-labs.jpg" alt="破晓大理石柱廊造物圣殿、天工锻造铁砧与 1200x1600 命定词灵塔罗收藏卡" width="100%" />
+      <p><strong>6. 破晓大理石圣殿与 1200x1600 塔罗卡</strong><br /><sub>天工锻造铁砧 5 槽造物、30 步微调曲线、P 键壁纸与 1200x1600 命定塔罗收藏卡导出。</sub></p>
     </td>
   </tr>
 </table>
