@@ -2157,8 +2157,8 @@ export const ImmersiveClassroomPage: React.FC<ImmersiveClassroomPageProps> = ({
                   color: '#9a3412',
                 }}
                 title={t(
-                  '打开《词灵号：玩懂大模型》（TokenCraft 1.01 · 34,275 零件 Blender 箱庭与咕嘟导学）',
-                  'Open TokenCraft 1.01: Voyage of the Word-Ship (34,275 Blender parts & Gudu tutor)',
+                  '打开《词灵号：玩懂大模型》（TokenCraft 1.01 · 12 章有声角色闯关、142 套开源 3D 模型与迷你大模型工坊）',
+                  'Open TokenCraft 1.01: Voyage of the Word-Ship (12-chapter voiced campaign, 142 open 3D models & Mini-Model Studio)',
                 )}
               >
                 <IconSpark size={14} />

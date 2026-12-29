@@ -250,9 +250,9 @@ ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在
   </tr>
 </table>
 
-#### 游戏 2：词灵号：玩懂大模型（TokenCraft 1.01 · 3D WebGL2 · 34,275 零件 Blender 4.5.9 建模 + 10 位 3D 角色 + 咕嘟 NPC 导学 · MIT）
+#### 游戏 2：词灵号：玩懂大模型（TokenCraft 1.01 · 3D WebGL2 · 12 章 48 关有声闯关 + 30 位角色群像 + 142 套开源 3D 模型 + 毕业迷你大模型工坊 · MIT）
 
-**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）打包为单个离线 HTML 文件（内嵌 `MIT` 协议的 `Three.js r187`，运行时零外部网络请求）。全航线八站、六足蒸汽飞船与藏书舱由 Blender 4.5.9 生成，包含 `34,275` 个烘焙了 24 射线 BVH AO 顶点光影的倒角微零件、10 位经 Catmull-Clark `SUBSURF` 细分平滑着色的 3D 角色（船头三层体积火焰精灵咕嘟、少年领航员星梭、持牌领航员，以及老邮差、观星学者、水上藏书院馆长、钟表匠、船坞港务长、水晶炼金师、天工锻造宗师）和 5 尊夜海机械巨兽。首次进入可看 84 秒 11 镜头四幕 3D 开场电影（`?cinema=1`），交互后循环播放 16 小节多声部田园 Web Audio 配乐。每到一站，咕嘟分两步说明故障现场与观察目标，引导学习者打出 23 张参数补丁灵枢卡修改离线 8 维因果计算核，通关后开启星火宝箱获取星火币、8 枚核心机制徽章与 5 阶领航员头衔（`Lv.1 见习司炉` 至 `Lv.5 破晓造物主`）。课程衔接 Code.org《How AI Works》与 MIT《Day of AI》，同船提供 `9-11 因果探索`、`12-15 工程进阶`（算力 1-3 星评价与跨岛 KV 缓存返还）与 `16+ 算法与代码`（180 度翻牌查看数学算式、张量形状与可运行 PyTorch/MCP 代码）三档。支持访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/)、[独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)、`01:48`（`60fps`）三画幅官方实机视频（[横版 `16:9` `1920x1080`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) · [竖版 `9:16` `1080x1920`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) · [平板竖版 `3:4` `1080x1440`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)），或从 ArkheCamp 内置入口直接试玩（[中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en)，保留 `spark-hearth.html` 路径兼容）。
+**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）在 WebGL2 浏览器内免 API 密钥运行（内嵌 `MIT` 协议的 `Three.js r187` 与 `MeshoptDecoder`；HTTP 下加载 5 组 `.glb` 模型包与角色语音包，`file://` 单文件打开自动无错降级离线游玩）。主线包含 12 章五拍有声角色闯关航线（共 48 场交互关卡，覆盖分词与 BPE、词向量、RoPE 与因果掩码、多头自注意力、残差/RMSNorm/FFN、预训练梯度下降与清洗、核采样、KV 缓存与 RAG、SFT/DPO、CoT/RLVR、MCP 最小权限与抗注入、MoE/蒸馏/INT4 量化及毕业专属迷你大模型玩具工坊 `?studio=1`），配齐 30 位多族裔奇幻角色、142 套宽松开源 3D 模型与 `34,275+` 个 Blender 4.5.9 烘焙部件、168 条带 12Hz 口型同步的中文角色语音及 16 小节田园配乐；同时保留八站 23 张灵枢卡自由实验台（`?campaign=0`）与 `9-11` / `12-15` / `16+` 三档 180 度翻牌算式及 PyTorch/MCP 代码对照。支持访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/)、[独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)、`01:48`（`60fps`）三画幅官方实机视频（[横版 `16:9` `1920x1080`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) · [竖版 `9:16` `1080x1920`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) · [平板竖版 `3:4` `1080x1440`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)），或从 ArkheCamp 内置入口直接试玩（[中文版](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [12 章有声航线](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=zh-CN) · [毕业模型工坊](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?studio=1&lang=zh-CN)，保留 `spark-hearth.html` 路径兼容）。
 
 | 航线站点 / 终章模式 | Blender 4.5.9 地标、驻岛角色与船体部件 | 对应现代大模型核心机制 | 关联课程锚点 | 直达试玩 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -269,42 +269,42 @@ ArkheCamp 帮助学习者系统学习 AI 底层原理与基础商业知识，在
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="media/tc-01-title.jpg" alt="第 1 岛炉火精灵咕嘟分步导学、6 座 Blender 词屋与驻岛老邮差" width="100%" />
-      <p><strong>1. 第 1 岛：咕嘟导学、6 座词屋与老邮差</strong><br /><sub>炉火精灵咕嘟分步导学，环绕 3.6 万株草海、镜像湖、驻岛老邮差与 6 座编号词屋。</sub></p>
+      <img src="media/tc-01-title.jpg" alt="少年星梭、炉膛咕嘟、六足蒸汽飞船与高山草海矮人精灵狐狸白羊迎宾村落" width="100%" />
+      <p><strong>1. 少年星梭、炉膛咕嘟与高山草海奇幻村落</strong><br /><sub>23 骨骼舰桥少年星梭、炉膛火灵咕嘟与第 1 岛矮人、精灵、小狐狸、白羊迎宾村落。</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="media/tc-02-onboarding.jpg" alt="84 秒 11 镜开场电影胡桃木领航藏书舱与持牌领航员" width="100%" />
-      <p><strong>2. 84 秒 11 镜 3D 开场电影：领航藏书舱</strong><br /><sub>收纳 140 册典籍与旋转星盘的领航藏书舱，护目镜持牌领航员演示灵枢卡牌调律。</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="media/tc-03-island1-causal.jpg" alt="第 3 岛威尼斯水上藏书院泻湖拱廊、驻岛馆长与查书飞艇" width="100%" />
-      <p><strong>3. 第 3 岛：威尼斯水上藏书院与查书飞艇</strong><br /><sub>泻湖拱廊藏书院、驻岛馆长与停泊查书飞艇，验证开卷 RAG 检索与 KV 缓存加速。</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="media/tc-04-six-organs-ship.jpg" alt="第 4 岛哥特八角大钟塔、三环浑天仪与驻岛钟表匠" width="100%" />
-      <p><strong>4. 第 4 岛：哥特八角钟塔、浑天仪与钟表匠</strong><br /><sub>全航线共 34,275 个 Blender 4.5.9 微零件，在三环浑天仪与山顶洪钟演练多步推理与逐行验算。</sub></p>
+      <img src="media/tc-02-onboarding.jpg" alt="第 1 章第 1 拍矮人导师铜砧师傅有声剧场与 3D 草莓分词切块教具" width="100%" />
+      <p><strong>2. 第 1 章第 1 拍：矮人导师与 3D 草莓分词教具</strong><br /><sub>铜砧师傅有声剧场配合可点按的 3D 草莓印章教具，滚出三颗 <code>r</code> 子词珠子。</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="media/tc-05-island3-rag-dl.jpg" alt="灵枢卡 3D 180 度翻牌背面展示现实模型、DPO 公式与 PyTorch 代码" width="100%" />
-      <p><strong>5. 灵枢卡 3D 180 度翻牌：DPO 算式与 PyTorch 代码</strong><br /><sub>右键或点 <code>?</code> 翻转卡牌，查看现实心智模型、数学算式、张量形状与可运行 PyTorch 代码。</sub></p>
+      <img src="media/tc-03-island1-causal.jpg" alt="第 2 章精灵双导师与三维星盘词向量弹弓及三磁环机关" width="100%" />
+      <p><strong>3. 第 2 章：精灵双导师与 3D 词向量弹弓</strong><br /><sub>操作三维词向量弹弓与三枚语义磁环，体验余弦相似度与语义方向加减。</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="media/tc-06-night-clinic.jpg" alt="夜海风暴古剧场与多关节旧版扳手蟹 Boss 盲测对决" width="100%" />
-      <p><strong>6. 夜海风暴古剧场：旧版扳手蟹 Boss 对决</strong><br /><sub>迎战 5 尊多关节失控巨兽（3,273 零件）的 2-3 回合未见样本盲测对决，检验根因修复能力。</sub></p>
+      <img src="media/tc-04-six-organs-ship.jpg" alt="第 3 章 3.8 头身奥托国王与瑟琳王后及三节皇家旋转位置词车" width="100%" />
+      <p><strong>4. 第 3 章：奥托国王、瑟琳王后与皇家旋转词车</strong><br /><sub>3.8 头身国王与王后配合三节皇家旋转位置词车与防偷看因果铁闸。</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="media/tc-07-forge-poetry.jpg" alt="通关星火奖励宝箱结算 240 星火币与 Lv.2 寻词学徒头衔晋升" width="100%" />
-      <p><strong>7. 通关星火奖励宝箱：240 星火币与头衔晋升</strong><br /><sub>通关洒落星火币雨并开启奖励宝箱，点亮 8 枚真本事徽章与 5 阶领航员头衔。</sub></p>
+      <img src="media/tc-05-island3-rag-dl.jpg" alt="第 6 章矿工矮人与猎犬嗅嗅及损失山谷四轮铁轨矿车" width="100%" />
+      <p><strong>5. 第 6 章：矿工矮人、猎犬与损失山谷铁轨矿车</strong><br /><sub>拍除脏数据毒矿并调节学习率，让四轮铁轨矿车平稳滑入预训练损失谷底。</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="media/tc-08-forge-appliance.jpg" alt="破晓大理石柱廊造物圣殿、锻造宗师与 1200x1600 命定词灵塔罗收藏卡" width="100%" />
-      <p><strong>8. 破晓大理石圣殿：锻造宗师与 1200x1600 塔罗卡</strong><br /><sub>在驻岛锻造宗师身旁操作 5 槽造物铁砧，离线导出 1200x1600 命定词灵塔罗收藏卡。</sub></p>
+      <img src="media/tc-06-night-clinic.jpg" alt="第 11 章木马紫光 X 光海关安检门与 MCP 权限锁闸" width="100%" />
+      <p><strong>6. 第 11 章：木马 X 光海关安检门与 MCP 权限锁闸</strong><br /><sub>紫光安检镜扫描货箱拦截提示词注入木马，核验参数类型与最小权限。</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/tc-07-forge-poetry.jpg" alt="第 12 章终章 3D 死记硬背过拟合飞龙 Boss 实战考核擂台" width="100%" />
+      <p><strong>7. 第 12 章：3D 死记硬背过拟合飞龙 Boss 考核</strong><br /><sub>终章 3D 飞龙发起三波实战问答，检验稀疏 Top-2 MoE 门控与负载均衡。</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/tc-08-forge-appliance.jpg" alt="毕业专属迷你大模型玩具工坊展示 30 步双线损失曲线与现场试聊透视" width="100%" />
+      <p><strong>8. 毕业工坊：专属迷你大模型双线损失曲线与试聊透视</strong><br /><sub>语料自由混搭跑通 30 步双线损失曲线，现场试聊透视分词、注意力与专家路由。</sub></p>
     </td>
   </tr>
 </table>

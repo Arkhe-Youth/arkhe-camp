@@ -149,7 +149,15 @@ All other Datawhale flagship textbooks (`hello-agents`, `happy-llm`, `pumpkin-bo
 | `OpenRLHF/OpenRLHF` | https://github.com/OpenRLHF/OpenRLHF | `Apache-2.0` | Open RLHF/GRPO post-training architecture |
 | `mit-han-lab/tinyml` | https://github.com/mit-han-lab/tinyml | `MIT` | Efficient ML and edge quantization labs |
 | `mit-han-lab/omniserve` | https://github.com/mit-han-lab/omniserve | `Apache-2.0` | Long-context and quantized serving techniques |
-| `mrdoob/three.js` | https://github.com/mrdoob/three.js | `MIT` | Copyright Three.js authors; Three.js r187 vendored inside standalone offline 3D mini-game TokenCraft 1.01 (`tokencraft.html` / `spark-hearth.html`) |
+| `mrdoob/three.js` | https://github.com/mrdoob/three.js | `MIT` | Copyright Three.js authors; Three.js r187 and official addons (`GLTFLoader`, `SkeletonUtils`, `BufferGeometryUtils`) vendored inside TokenCraft 1.01 (`tokencraft.html` / `spark-hearth.html`) |
+| `zeux/meshoptimizer` | https://github.com/zeux/meshoptimizer | `MIT` | Copyright Arseny Kapoulkine; `MeshoptDecoder` vendored inside TokenCraft 1.01 for decoding compressed `.glb` model packs |
+| `KayKit 3D Character & Prop Series` (Kay Lousberg) | https://kaylousberg.com | `CC0-1.0` | KayKit Adventurers, Skeletons, Character Animations, and Props repacked in TokenCraft 1.01 (`tier1-heroes.glb`, `pack-mentors-royals.glb`, `pack-bosses-12.glb`) |
+| `Kenney 3D Kits` (Kenney) | https://kenney.nl | `CC0-1.0` | Kenney 3D Castle Kit and low-poly diorama props repacked in TokenCraft 1.01 (`pack-world-props.glb`) |
+| `Quaternius 3D Animals & Medieval Packs` (Tomas Laulhe) | https://quaternius.com | `CC0-1.0` | Medieval Village, Animals, Ships, RPG Items, Nature, and `RobotExpressive` models repacked in TokenCraft 1.01 (`pack-companions-wildlife.glb`, `pack-world-props.glb`, `pack-bosses-12.glb`) |
+| `Vuena/free-low-poly-animals-cc0` | https://github.com/Vuena/free-low-poly-animals-cc0 | `CC0-1.0` | Rigged low-poly owl, fox, and cat models repacked in TokenCraft 1.01 (`pack-companions-wildlife.glb`) |
+| `mintdotgg/free-low-poly-models` | https://github.com/mintdotgg/free-low-poly-models | `CC0-1.0` | Mint CC0 low-poly fantasy models and props repacked in TokenCraft 1.01 (`pack-companions-wildlife.glb`, `pack-bosses-12.glb`, `pack-world-props.glb`) |
+| `KhronosGroup/glTF-Sample-Assets` (`Fox`) | https://github.com/KhronosGroup/glTF-Sample-Assets | `CC0-1.0` | Sample rigged `Fox` model by PixelMannen repacked in TokenCraft 1.01 (`pack-companions-wildlife.glb`) |
+| `Mirada / ro.me Three.js Morph Birds` | https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf | `CC-BY-3.0` | Morph-animated `Parrot`, `Flamingo`, and `Stork` models by Mirada / ro.me ("3 Dreams of Black"), attributed under CC BY 3.0 and repacked with runtime toon shading in TokenCraft 1.01 (`pack-companions-wildlife.glb`) |
 
 ---
 

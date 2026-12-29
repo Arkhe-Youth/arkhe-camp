@@ -2,7 +2,13 @@ import React, { useEffect, useState } from 'react';
 import { IconClose, IconExternal, IconSpark } from '@/components/Icons';
 
 export type SparkHearthChapter = 1 | 2 | 3 | 4 | 5 | 6;
-export type SparkHearthMode = SparkHearthChapter | 'clinic' | 'forge' | 'codex';
+export type SparkHearthMode =
+  | SparkHearthChapter
+  | 'campaign'
+  | 'studio'
+  | 'clinic'
+  | 'forge'
+  | 'codex';
 
 export interface SparkHearthChapterMeta {
   id: SparkHearthChapter;
@@ -114,6 +120,8 @@ function resolveInitialMode(
   initialMode?: SparkHearthMode,
 ): SparkHearthMode {
   if (
+    initialMode === 'campaign' ||
+    initialMode === 'studio' ||
     initialMode === 'clinic' ||
     initialMode === 'forge' ||
     initialMode === 'codex' ||
@@ -170,13 +178,17 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
   const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
   const qLang = isEn ? 'en' : 'zh-CN';
   const modeParam =
-    selectedMode === 'codex'
-      ? '&codex=1'
-      : selectedMode === 'clinic'
-        ? '&mode=clinic'
-        : selectedMode === 'forge'
-          ? '&mode=forge'
-          : `&chapter=${selectedMode}&island=${selectedMode}`;
+    selectedMode === 'campaign'
+      ? '&campaign=1'
+      : selectedMode === 'studio'
+        ? '&studio=1'
+        : selectedMode === 'codex'
+          ? '&codex=1'
+          : selectedMode === 'clinic'
+            ? '&mode=clinic'
+            : selectedMode === 'forge'
+              ? '&mode=forge'
+              : `&campaign=0&island=${selectedMode}`;
   const src = `${base}games/tokencraft.html?lang=${qLang}${modeParam}`;
 
   const activeChapter = isValidIsland(selectedMode)
@@ -185,35 +197,51 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
 
   const subtitleText = activeChapter
     ? isEn
-      ? `${activeChapter.titleEn} · ${activeChapter.conceptEn} · 34,275 Blender Parts & Victory Chests`
-      : `${activeChapter.titleZh} · ${activeChapter.conceptZh} · 34,275 零件与通关星火宝箱`
-    : selectedMode === 'clinic'
+      ? `${activeChapter.titleEn} · ${activeChapter.conceptEn} · 142 Open 3D Models & 34,275+ Parts`
+      : `${activeChapter.titleZh} · ${activeChapter.conceptZh} · 142 套开源 3D 模型与 34,275+ 部件`
+    : selectedMode === 'campaign'
       ? isEn
-        ? 'Night-Sea Storm Amphitheater · 2-3 turn unseen-holdout duels against 5 articulated Night-Sea Bosses (3,273 parts)'
-        : '夜海风暴古剧场 · 迎战 5 尊多关节失控巨兽（3,273 零件）的 2-3 回合未见新工单盲测对决'
-      : selectedMode === 'forge'
+        ? '12-Chapter Voiced Campaign · 48 Encounters, 30 Fantasy Characters, 168 Voice Lines, 6 Families of 3D Contraptions & 12 Boss Exams'
+        : '12 章有声角色闯关航线 · 48 场交互关卡、30 位奇幻群像、168 条情感配音、6 类 3D 交互机关与 12 尊守关 Boss'
+      : selectedMode === 'studio'
         ? isEn
-          ? 'Dawn Marble Forge · Master Blacksmith, 5-slot agent builder, 30-step loss curve, private RAG/MCP & 1200x1600 Tarot PNG'
-          : '破晓大理石圣殿 · 锻造宗师、5 槽造物铁砧、30 步微调曲线、私有 RAG/MCP 与 1200x1600 命定塔罗收藏卡'
-        : isEn
-          ? '8-Station Core LLM Codex · 34,275 Blender parts, 10 3D characters, 8D causal kernel & PyTorch/MCP code views'
-          : '8 站基础原理图鉴 · 34,275 零件 Blender 箱庭、10 位 3D 角色、8 维离线因果计算核与 PyTorch/MCP 代码对照';
+          ? 'Graduation Personal Mini-Model Toy Studio · Mix Corpora, 30-Step Dual Loss Curves, Live Chat & MoE Router X-Ray'
+          : '毕业专属迷你大模型玩具工坊 · 自由混搭语料、30 步双线损失曲线、现场试聊与分词注意力专家路由透视'
+      : selectedMode === 'clinic'
+        ? isEn
+          ? 'Night-Sea Storm Amphitheater · 2-3 turn unseen-holdout duels against 5 articulated Night-Sea Bosses (3,273 parts)'
+          : '夜海风暴古剧场 · 迎战 5 尊多关节失控巨兽（3,273 零件）的 2-3 回合未见新工单盲测对决'
+        : selectedMode === 'forge'
+          ? isEn
+            ? 'Dawn Marble Forge · Master Blacksmith, 5-slot agent builder, 30-step loss curve, private RAG/MCP & 1200x1600 Tarot PNG'
+            : '破晓大理石圣殿 · 锻造宗师、5 槽造物铁砧、30 步微调曲线、私有 RAG/MCP 与 1200x1600 命定塔罗收藏卡'
+          : isEn
+            ? '8-Station Core LLM Codex · 142 open 3D models, 30 characters, 8D causal kernel & PyTorch/MCP code views'
+            : '8 站基础原理图鉴 · 142 套开源 3D 模型、30 位角色群像、8 维离线因果计算核与 PyTorch/MCP 代码对照';
 
   const iframeTitle = activeChapter
     ? isEn
       ? `TokenCraft 1.01: ${activeChapter.titleEn}`
       : `词灵号 1.01：${activeChapter.titleZh}`
-    : selectedMode === 'clinic'
+    : selectedMode === 'campaign'
       ? isEn
-        ? 'TokenCraft 1.01: Night-Sea Storm Amphitheater 5-Boss Duels'
-        : '词灵号 1.01：夜海风暴古剧场五兽对决'
-      : selectedMode === 'forge'
+        ? 'TokenCraft 1.01: 12-Chapter Voiced LLM Campaign'
+        : '词灵号 1.01：12 章有声角色闯关航线'
+      : selectedMode === 'studio'
         ? isEn
-          ? 'TokenCraft 1.01: Dawn Marble Forge & Destined Tarot Studio'
-          : '词灵号 1.01：破晓大理石圣殿与命定塔罗'
-        : isEn
-          ? 'TokenCraft 1.01: 8-Station Core LLM Codex'
-          : '词灵号 1.01：8 站基础原理图鉴';
+          ? 'TokenCraft 1.01: Personal Mini-Model Toy Studio'
+          : '词灵号 1.01：毕业专属迷你大模型玩具工坊'
+      : selectedMode === 'clinic'
+        ? isEn
+          ? 'TokenCraft 1.01: Night-Sea Storm Amphitheater 5-Boss Duels'
+          : '词灵号 1.01：夜海风暴古剧场五兽对决'
+        : selectedMode === 'forge'
+          ? isEn
+            ? 'TokenCraft 1.01: Dawn Marble Forge & Destined Tarot Studio'
+            : '词灵号 1.01：破晓大理石圣殿与命定塔罗'
+          : isEn
+            ? 'TokenCraft 1.01: 8-Station Core LLM Codex'
+            : '词灵号 1.01：8 站基础原理图鉴';
 
   return (
     <div
@@ -293,16 +321,72 @@ export const SparkHearthModal: React.FC<SparkHearthModalProps> = ({
             </span>
           </div>
 
-          {/* 6 Islands + Night Clinic + 5-Slot Forge + Codex Switcher Pills */}
+          {/* 12-Chapter Campaign + Mini-Model Studio + 6 Islands + Night Clinic + Forge + Codex Switcher Pills */}
           <div
             role="tablist"
             aria-label={
               isEn
-                ? 'Switch TokenCraft 3D Research Island, Clinic, Forge, or Codex'
-                : '切换词灵号 3D 研究岛、急诊台、造物台或原理图鉴'
+                ? 'Switch TokenCraft 3D 12-Chapter Campaign, Mini-Model Studio, Research Island, Clinic, Forge, or Codex'
+                : '切换词灵号 3D 12章有声航线、模型工坊、研究岛、急诊台、造物台或原理图鉴'
             }
             style={{ display: 'flex', alignItems: 'center', gap: '5px', flexWrap: 'wrap' }}
           >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={selectedMode === 'campaign'}
+              data-testid="sh-modal-campaign"
+              onClick={() => setSelectedMode('campaign')}
+              title={
+                isEn
+                  ? '12-Chapter Voiced Campaign: 48 Encounters, 30 Characters & 6 Families of 3D Contraptions (?campaign=1)'
+                  : '12 章有声角色闯关航线：48 场交互关卡、30 位奇幻群像与 6 类 3D 交互机关 (?campaign=1)'
+              }
+              style={{
+                padding: '4px 9px',
+                borderRadius: '999px',
+                border:
+                  selectedMode === 'campaign'
+                    ? '1px solid #c2410c'
+                    : '1px solid #fdba74',
+                background: selectedMode === 'campaign' ? '#c2410c' : '#fff7ed',
+                color: selectedMode === 'campaign' ? '#ffffff' : '#9a3412',
+                fontSize: '11.5px',
+                fontWeight: 800,
+                cursor: 'pointer',
+              }}
+            >
+              {isEn ? '12 Chapters' : '12章航线'}
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              aria-selected={selectedMode === 'studio'}
+              data-testid="sh-modal-studio"
+              onClick={() => setSelectedMode('studio')}
+              title={
+                isEn
+                  ? 'Personal Mini-Model Toy Studio: 30-Step Dual Loss Curves & Live Chat X-Ray (?studio=1)'
+                  : '毕业专属迷你大模型玩具工坊：30 步双线损失曲线与现场试聊透视 (?studio=1)'
+              }
+              style={{
+                padding: '4px 9px',
+                borderRadius: '999px',
+                border:
+                  selectedMode === 'studio'
+                    ? '1px solid #6d28d9'
+                    : '1px solid #ddd6fe',
+                background: selectedMode === 'studio' ? '#6d28d9' : '#f5f3ff',
+                color: selectedMode === 'studio' ? '#ffffff' : '#5b21b6',
+                fontSize: '11.5px',
+                fontWeight: 700,
+                cursor: 'pointer',
+              }}
+            >
+              {isEn ? 'Model Toy' : '模型工坊'}
+            </button>
+
             {SPARK_HEARTH_CHAPTERS.map((chapter) => {
               const isActive = selectedMode === chapter.id;
               return (

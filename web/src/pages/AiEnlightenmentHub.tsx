@@ -524,17 +524,17 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                       }}
                     >
                       <IconSpark size={12} />
-                      {tr('TokenCraft 1.01 · 34,275 Blender 零件 + BVH AO', 'TokenCraft 1.01 · 34,275 Blender Parts + BVH AO')}
+                      {tr('TokenCraft 1.01 · 12 章 48 关有声航线 + 142 套开源 3D 模型', 'TokenCraft 1.01 · 12-Ch Voiced Campaign + 142 Open 3D Models')}
                     </span>
-                    <span className="chip num">{tr('10 位 3D 角色 · 5 尊夜海巨兽 · 咕嘟导学 · 星火宝箱', '10 3D Characters · 5 Bosses · Gudu Tutor · Victory Chests')}</span>
+                    <span className="chip num">{tr('30 位奇幻群像 · 168 条语音 · 6 类 3D 机关 · 迷你大模型工坊', '30 Characters · 168 Voice Lines · 6 3D Contraptions · Model Studio')}</span>
                   </div>
                   <h2 className="h3" style={{ marginTop: 2 }}>
                     {tr('词灵号：玩懂大模型（TokenCraft 1.01）', 'TokenCraft 1.01: Voyage of the Word-Ship')}
                   </h2>
                   <p className="xs muted" style={{ maxWidth: '64ch' }}>
                     {tr(
-                      '跟着三层体积火焰咕嘟走过 8 座站点（34,275 个 Blender 4.5.9 微零件与 10 位细分平滑着色 3D 角色），用 23 张参数补丁灵枢卡修改离线 8 维因果计算核。衔接 Code.org《How AI Works》与 MIT《Day of AI》，支持 9-11 / 12-15 / 16+ 三档切换与 180 度翻牌查看 PyTorch/MCP 代码，可挑战夜海 5 尊巨兽盲测、开启星火宝箱并导出 1200x1600 塔罗卡。',
-                      'Sail with three-layer volumetric hearth sprite Gudu across 8 Blender 4.5.9 ports (34,275 beveled micro-parts with 24-ray BVH AO and 10 smooth-shaded 3D characters). Play 23 parameter-patch spirit cards into an offline 8D causal kernel across 9-11 / 12-15 / 16+ levels aligned with Code.org How AI Works and MIT Day of AI, test repairs against 5 Night-Sea Bosses, open Victory Chests for Spark Coins, and export 1200x1600 Tarot cards.',
+                      '跟随少年星梭与火灵咕嘟走完 12 章有声角色闯关航线（共 48 场交互关卡，配齐 30 位多族裔角色、142 套宽松开源 3D 模型、34,275+ 个 Blender 部件与 168 条中文角色语音），操作 6 大类 3D 交互机关闯过 12 尊守关 Boss 并在毕业工坊训练专属迷你大模型；同时保留八站 23 张灵枢卡自由实验台、9-11 / 12-15 / 16+ 三档翻牌 PyTorch 代码与 1200x1600 塔罗导出。',
+                      'Sail with young navigator Xingsuo and flame spirit Gudu through a 12-chapter voiced campaign (48 encounters with 30 fantasy characters, 142 permissive open-source 3D models, 34,275+ Blender parts, and 168 emotive voice cues), operate 6 families of 3D contraptions, clear 12 chapter Boss exams, and train your own miniature model in the graduation studio; or switch to the 8-port 23-card sandbox with 180-degree PyTorch card backs and 1200x1600 Tarot export.',
                     )}
                   </p>
                   <div className="xs" style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginTop: 2 }}>
@@ -571,7 +571,7 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   type="button"
                   className="btn btn-sm"
                   data-testid="launch-spark-hearth-btn"
-                  onClick={() => openSparkHearth({ chapter: 1 })}
+                  onClick={() => openSparkHearth({ mode: 'campaign' })}
                   style={{
                     background: '#b45309',
                     borderColor: '#92400e',
@@ -590,6 +590,62 @@ export const AiEnlightenmentHub: React.FC<AiEnlightenmentHubProps> = ({
                   gap: 8,
                 }}
               >
+                <button
+                  type="button"
+                  data-testid="hub-sh-campaign"
+                  onClick={() => openSparkHearth({ mode: 'campaign' })}
+                  style={{
+                    textAlign: 'left',
+                    padding: '8px 10px',
+                    borderRadius: 'var(--r-btn)',
+                    border: '1px solid #f97316',
+                    background: '#fff7ed',
+                    color: 'var(--ink)',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 3,
+                  }}
+                >
+                  <strong className="xs" style={{ color: '#c2410c' }}>
+                    {tr('12 章有声闯关航线', '12-Ch Voiced Campaign')}
+                  </strong>
+                  <span className="xs muted">
+                    {tr(
+                      '五拍角色剧场 · 48 场关卡 · 6 类 3D 机关与 12 尊守关 Boss',
+                      'Five-beat character theater, 48 encounters & 6 3D contraptions',
+                    )}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  data-testid="hub-sh-studio"
+                  onClick={() => openSparkHearth({ mode: 'studio' })}
+                  style={{
+                    textAlign: 'left',
+                    padding: '8px 10px',
+                    borderRadius: 'var(--r-btn)',
+                    border: '1px solid #c4b5fd',
+                    background: '#f5f3ff',
+                    color: 'var(--ink)',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 3,
+                  }}
+                >
+                  <strong className="xs" style={{ color: '#6d28d9' }}>
+                    {tr('迷你大模型玩具工坊', 'Mini-Model Toy Studio')}
+                  </strong>
+                  <span className="xs muted">
+                    {tr(
+                      '混搭语料跑 30 步双线损失曲线，现场试聊透视分词注意力与专家路由',
+                      'Mix corpora, run 30-step dual loss curves & inspect live MoE routing',
+                    )}
+                  </span>
+                </button>
+
                 {SPARK_HEARTH_CHAPTERS.map((chapter) => (
                   <button
                     key={chapter.id}
