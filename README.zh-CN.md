@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/actions/workflows/ci.yml"><img src="https://github.com/jiangweiken22-cmd/arkhe-camp/actions/workflows/ci.yml/badge.svg" alt="CI 状态" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html"><img src="https://img.shields.io/badge/在线课程图谱-1%2C060%2B%20门双语课程-0284c7.svg" alt="1,060+ 在线课程图谱" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN"><img src="https://img.shields.io/badge/在线试玩-Transformer%20王国%20(5%20大世界)-ea580c.svg" alt="在线试玩 Transformer 王国 5 大世界知识小游戏" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN"><img src="https://img.shields.io/badge/3D%20在线试玩-词灵号%20(TokenCraft%201.01)-b45309.svg" alt="在线试玩词灵号：玩懂大模型 TokenCraft 1.01" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/"><img src="https://img.shields.io/badge/产品视频-在线播放%20(中文%20%7C%20EN)-0f766e.svg" alt="双语产品演示视频" /></a>
+  <a href="https://github.com/Arkhe-Youth/arkhe-camp/actions/workflows/ci.yml"><img src="https://github.com/Arkhe-Youth/arkhe-camp/actions/workflows/ci.yml/badge.svg" alt="CI 状态" /></a>
+  <a href="https://arkhe-youth.github.io/arkhe-camp/curriculum-map.html"><img src="https://img.shields.io/badge/在线课程图谱-1%2C060%2B%20门双语课程-0284c7.svg" alt="1,060+ 在线课程图谱" /></a>
+  <a href="https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN"><img src="https://img.shields.io/badge/在线试玩-Transformer%20王国%20(5%20大世界)-ea580c.svg" alt="在线试玩 Transformer 王国 5 大世界知识小游戏" /></a>
+  <a href="https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?lang=zh-CN"><img src="https://img.shields.io/badge/3D%20在线试玩-词灵号%20(TokenCraft%201.01)-b45309.svg" alt="在线试玩词灵号：玩懂大模型 TokenCraft 1.01" /></a>
+  <a href="https://arkhe-youth.github.io/arkhe-camp/"><img src="https://img.shields.io/badge/产品视频-在线播放%20(中文%20%7C%20EN)-0f766e.svg" alt="双语产品演示视频" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/开源协议-MIT%20%2B%20CC--BY--4.0-0f5c66.svg" alt="License: MIT + CC-BY-4.0" /></a>
   <img src="https://img.shields.io/badge/浏览器实验室-9%20个零%20API%20实验台-3178c6.svg" alt="9 个零 API 浏览器实验室" />
   <img src="https://img.shields.io/badge/后端-PocketBase%200.40.6%20%2B%20Node%2022%2B-1b7f56.svg" alt="PocketBase 0.40.6 + Node 22+" />
@@ -24,10 +24,10 @@
 
 <p align="center">
   <strong>快速入口：</strong>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN">Transformer 王国大冒险（5 大世界）</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN">词灵号：玩懂大模型（TokenCraft 1.01）</a>（12 章 48 关五拍有声角色闯关、30 位多族裔角色群像、142 套宽松开源 3D 模型与 <code>34,275+</code> 个 Blender 4.5.9 烘焙部件、168 条带 12Hz 口型同步的中文角色语音、6 类 3D 交互机关、毕业专属迷你大模型玩具工坊 <code>?studio=1</code>，以及八站 23 张灵枢卡自由实验台 <code>?campaign=0</code>、三档翻牌 PyTorch 代码与 <code>1200x1600</code> 塔罗卡，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://jiangweiken22-cmd.github.io/tokencraft/">独立 Demo 主页</a> · <a href="https://github.com/jiangweiken22-cmd/tokencraft">独立仓库</a> · <code>01:48</code> <code>60fps</code> 实机视频 <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4">16:9</a> / <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4">9:16</a> / <a href="https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4">3:4</a>） ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html">1,060+ 在线课程图谱</a> ·
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh">产品演示视频</a>
+  <a href="https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN">Transformer 王国大冒险（5 大世界）</a> ·
+  <a href="https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?lang=zh-CN">词灵号：玩懂大模型（TokenCraft 1.01）</a>（12 章 48 关五拍有声角色闯关、30 位多族裔角色群像、142 套宽松开源 3D 模型与 <code>34,275+</code> 个 Blender 4.5.9 烘焙部件、168 条带 12Hz 口型同步的中文角色语音、6 类 3D 交互机关、毕业专属迷你大模型玩具工坊 <code>?studio=1</code>，以及八站 23 张灵枢卡自由实验台 <code>?campaign=0</code>、三档翻牌 PyTorch 代码与 <code>1200x1600</code> 塔罗卡，中英双语 <code>zh-CN</code> / <code>en</code>；<a href="https://arkhe-youth.github.io/tokencraft/">独立 Demo 主页</a> · <a href="https://github.com/Arkhe-Youth/tokencraft">独立仓库</a> · <code>01:48</code> <code>60fps</code> 实机视频 <a href="https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4">16:9</a> / <a href="https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4">9:16</a> / <a href="https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4">3:4</a>） ·
+  <a href="https://arkhe-youth.github.io/arkhe-camp/curriculum-map.html">1,060+ 在线课程图谱</a> ·
+  <a href="https://arkhe-youth.github.io/arkhe-camp/?lang=zh">产品演示视频</a>
 </p>
 
 ---
@@ -41,26 +41,26 @@
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh">
+      <a href="https://arkhe-youth.github.io/arkhe-camp/?lang=zh">
         <img src="./docs/media/video-cover-zh.jpg" alt="在线观看源点少年 ArkheCamp 中文功能演示" width="100%" />
       </a>
       <p>
-        <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh"><strong>在线流式观看（支持章节跳转）</strong></a> ·
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-ZH.mp4"><strong>下载 1080p MP4 (69 MB)</strong></a> ·
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.0.0">Release v1.0.0</a>
+        <a href="https://arkhe-youth.github.io/arkhe-camp/?lang=zh"><strong>在线流式观看（支持章节跳转）</strong></a> ·
+        <a href="https://github.com/Arkhe-Youth/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-ZH.mp4"><strong>下载 1080p MP4 (69 MB)</strong></a> ·
+        <a href="https://github.com/Arkhe-Youth/arkhe-camp/releases/tag/v1.0.0">Release v1.0.0</a>
       </p>
       <p>
         <sub><strong>章节：</strong> <code>00:00</code> 项目定位与博士导师团队 · <code>00:48</code> 双栏工作台与 40 节三轨课表 · <code>01:31</code> 4 个浏览器 AI 原理实验室 · <code>02:28</code> 5 行规格造物台、代码透视与 26 个排错靶场 · <code>03:12</code> 引导式提问与 72h 扫码回执 · <code>04:16</code> 12 人定价沙盘与商业画布 · <code>04:48</code> 协作白板、WebRTC 房间与导师后台 · <code>06:03</code> 远程成人场景与付费导师说明</sub>
       </p>
     </td>
     <td valign="top">
-      <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=en">
+      <a href="https://arkhe-youth.github.io/arkhe-camp/?lang=en">
         <img src="./docs/media/video-cover-en.jpg" alt="Watch ArkheCamp English product walkthrough online" width="100%" />
       </a>
       <p>
-        <a href="https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=en"><strong>Watch online (streaming + chapters)</strong></a> ·
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-EN.mp4"><strong>Download 1080p MP4 (88 MB)</strong></a> ·
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.0.0">Release v1.0.0</a>
+        <a href="https://arkhe-youth.github.io/arkhe-camp/?lang=en"><strong>Watch online (streaming + chapters)</strong></a> ·
+        <a href="https://github.com/Arkhe-Youth/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-EN.mp4"><strong>Download 1080p MP4 (88 MB)</strong></a> ·
+        <a href="https://github.com/Arkhe-Youth/arkhe-camp/releases/tag/v1.0.0">Release v1.0.0</a>
       </p>
       <p>
         <sub><strong>Chapters:</strong> <code>00:00</code> Overview and PhD mentor team · <code>01:08</code> Two-panel workbench and 40 lessons · <code>02:03</code> 4 browser AI labs · <code>02:52</code> 5-line spec build bench, Code X-Ray, and 26 fault ranges · <code>03:37</code> Audio rules, Socratic tutor, and 72h QR receipts · <code>04:50</code> 12-persona pricing sandbox and business canvas · <code>05:26</code> Shared whiteboard, WebRTC rooms, and Mentor Desk · <code>06:36</code> Remote 18+ adult use cases and paid mentor services</sub>
@@ -107,7 +107,7 @@
 
 ## 1,060 门双语开源课程图谱（7 大支柱 × 12 大学部）
 
-ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程支柱**、**12 大学部**与 **4 大受众轨道**（`track_a` 9-11 岁、`track_b` 12-15 岁、`track_c` 16-18 岁、`adult` 18+ 成人与 OPC）。无需部署后端，可直接访问 [ArkheCamp 1,060+ 在线课程图谱](https://jiangweiken22-cmd.github.io/arkhe-camp/curriculum-map.html) 按学部、支柱、实验室与协议实时检索，或查阅 [docs/CURRICULUM_MAP.md](./docs/CURRICULUM_MAP.md) 获取完整模块编码区间与版权台账。
+ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程支柱**、**12 大学部**与 **4 大受众轨道**（`track_a` 9-11 岁、`track_b` 12-15 岁、`track_c` 16-18 岁、`adult` 18+ 成人与 OPC）。无需部署后端，可直接访问 [ArkheCamp 1,060+ 在线课程图谱](https://arkhe-youth.github.io/arkhe-camp/curriculum-map.html) 按学部、支柱、实验室与协议实时检索，或查阅 [docs/CURRICULUM_MAP.md](./docs/CURRICULUM_MAP.md) 获取完整模块编码区间与版权台账。
 
 ![ArkheCamp 十二大学部 × 七大支柱 1,060 门课程热力矩阵](./docs/media/curriculum-matrix.svg)
 
@@ -136,11 +136,11 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
 
 ## 沉浸式游戏化学习（持续扩充的游戏库）
 
-学习 AI 底层原理不必从枯燥的代码和论文起步。ArkheCamp 提供沉浸式游戏化学习路径，让你在闯关和动手互动中掌握真实的大模型机制。目前社区已推出两款原创离线 HTML 互动学习游戏（均为 `MIT` 协议、零安装、零外部网络请求、中英双语 `zh-CN` / `en`），**更多互动学习游戏正在持续研发并不断加入**。两款已上线游戏均直接嵌入 AI 原理启蒙馆、1,060 门课程目录与沉浸课堂，可通过 GitHub Pages 在线即玩，或在 [Release v1.1.0](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.1.0) 下载离线单文件包。
+学习 AI 底层原理不必从枯燥的代码和论文起步。ArkheCamp 提供沉浸式游戏化学习路径，让你在闯关和动手互动中掌握真实的大模型机制。目前社区已推出两款原创离线 HTML 互动学习游戏（均为 `MIT` 协议、零安装、零外部网络请求、中英双语 `zh-CN` / `en`），**更多互动学习游戏正在持续研发并不断加入**。两款已上线游戏均直接嵌入 AI 原理启蒙馆、1,060 门课程目录与沉浸课堂，可通过 GitHub Pages 在线即玩，或在 [Release v1.1.0](https://github.com/Arkhe-Youth/arkhe-camp/releases/tag/v1.1.0) 下载离线单文件包。
 
 ### 游戏 1：Transformer 王国大冒险（2D 16-bit · 5 大世界）
 
-**Transformer 王国大冒险** 是一款原创 16-bit 像素闯关知识小游戏（`MIT` 协议），面向 9-12 岁小学段，也适合青少年与成年学习者上手。游戏以单页离线 HTML 发布在 GitHub Pages，零安装、零外部网络请求即可直接运行（[进入 5 大世界地图（中文）](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en)），同时直接嵌入 ArkheCamp 的 AI 启蒙中心、1,060 门课程目录与沉浸课堂，关联课程可直接通过 `?world=1..5` 跳转到对应关卡。
+**Transformer 王国大冒险** 是一款原创 16-bit 像素闯关知识小游戏（`MIT` 协议），面向 9-12 岁小学段，也适合青少年与成年学习者上手。游戏以单页离线 HTML 发布在 GitHub Pages，零安装、零外部网络请求即可直接运行（[进入 5 大世界地图（中文）](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [English](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?lang=en)），同时直接嵌入 ArkheCamp 的 AI 启蒙中心、1,060 门课程目录与沉浸课堂，关联课程可直接通过 `?world=1..5` 跳转到对应关卡。
 
 5 个世界采用 5 种独立的闯关机制，串联起大模型从原始输入文本到输出下一个词的完整推理流程。课程弹窗内附带 5 个可操作的原理小玩具（包括面向 9-12 岁的温度与 `Top-p 90%` 滑杆玩具、可点击手电筒注意力玩具），关卡内配备实时下一步 `? 提示`、关联 5 阶段原理图鉴的错因诊断、带 AI 博士冷知识的三星评定、手机竖屏（`390×844`）触控布局，以及从分词到解码的全链路动画回放。
 
@@ -148,11 +148,11 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
 
 | 世界 | 闯关玩法 | 对应 Transformer 原理与类比 | 关联 ArkheCamp 课程编码 | 直达试玩 |
 | :--- | :--- | :--- | :--- | :--- |
-| **World 1** | 顶砖块合并 BPE 子词 + 二维语义星空导航（`King - Man + Woman = Queen`、`东京 - 日本 + 法国 = 巴黎`） | 子词分词（BPE 高频合并）与词向量空间中的语义加减 | `REQ-01-001`, `LAB-01-001..004`, `KNW-03-003` | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=1&lang=en) |
-| **World 2** | 钟楼 RoPE 旋转齿轮解谜 + 冲突雷达 + 相对距离平移 + 32K 上下文外推 | 旋转位置编码、星盘表盘与语序区分（`Dog bites man` 与 `Man bites dog`），以及长上下文外推 | `SEM-03-008`, `REQ-02-002` | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=2&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=2&lang=en) |
-| **World 3** | 双头聚光灯舞台 + Softmax 100% 电量守恒 + 因果遮罩玻璃盾 + 第三幕多义词“苹果”首领战 | 多头自注意力权重、阻止偷看后文的因果遮罩，以及上下文消歧（`咬一口红苹果很甜，再打开苹果 -> 手机`，水果与手机区分） | `REQ-02-001`, `SEM-03-004`, `KNW-01-018` | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=3&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=3&lang=en) |
-| **World 4** | 地下 `+x` 残差直通管道 + RMSNorm 稳压灯 + 实时三层信号示波器 + FFN 知识书架（`[Paris]`）+ 第二幕 KV-Cache GQA 4:1 液压压缩对比滑动窗口失忆 | 残差通路防止深层信号衰减、归一化稳压、FFN 事实记忆检索，以及分组查询注意力的显存与记忆权衡 | `REQ-02-002`, `REQ-04-004`, `LAB-01-006`, `SEM-03-002`, `SEM-02-010` | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=4&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=4&lang=en) |
-| **World 5** | 横版投机解码接力（`1B` 草拟 + `70B` 并行校验扫描）、`Beam=3` 并行管道、实时四柱 Softmax 概率图与 `Top-p 90%` 截断闸门、`5-1` 与 `5-2` 双赛道 | 逐词采样、温度与核采样（`Top-p`）过滤、束搜索与投机解码加速机制 | `REQ-01-002`, `LAB-01-005` | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=5&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?world=5&lang=en) |
+| **World 1** | 顶砖块合并 BPE 子词 + 二维语义星空导航（`King - Man + Woman = Queen`、`东京 - 日本 + 法国 = 巴黎`） | 子词分词（BPE 高频合并）与词向量空间中的语义加减 | `REQ-01-001`, `LAB-01-001..004`, `KNW-03-003` | [中文试玩](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=1&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=1&lang=en) |
+| **World 2** | 钟楼 RoPE 旋转齿轮解谜 + 冲突雷达 + 相对距离平移 + 32K 上下文外推 | 旋转位置编码、星盘表盘与语序区分（`Dog bites man` 与 `Man bites dog`），以及长上下文外推 | `SEM-03-008`, `REQ-02-002` | [中文试玩](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=2&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=2&lang=en) |
+| **World 3** | 双头聚光灯舞台 + Softmax 100% 电量守恒 + 因果遮罩玻璃盾 + 第三幕多义词“苹果”首领战 | 多头自注意力权重、阻止偷看后文的因果遮罩，以及上下文消歧（`咬一口红苹果很甜，再打开苹果 -> 手机`，水果与手机区分） | `REQ-02-001`, `SEM-03-004`, `KNW-01-018` | [中文试玩](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=3&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=3&lang=en) |
+| **World 4** | 地下 `+x` 残差直通管道 + RMSNorm 稳压灯 + 实时三层信号示波器 + FFN 知识书架（`[Paris]`）+ 第二幕 KV-Cache GQA 4:1 液压压缩对比滑动窗口失忆 | 残差通路防止深层信号衰减、归一化稳压、FFN 事实记忆检索，以及分组查询注意力的显存与记忆权衡 | `REQ-02-002`, `REQ-04-004`, `LAB-01-006`, `SEM-03-002`, `SEM-02-010` | [中文试玩](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=4&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=4&lang=en) |
+| **World 5** | 横版投机解码接力（`1B` 草拟 + `70B` 并行校验扫描）、`Beam=3` 并行管道、实时四柱 Softmax 概率图与 `Top-p 90%` 截断闸门、`5-1` 与 `5-2` 双赛道 | 逐词采样、温度与核采样（`Top-p`）过滤、束搜索与投机解码加速机制 | `REQ-01-002`, `LAB-01-005` | [中文试玩](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=5&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?world=5&lang=en) |
 
 #### 实机画面图集
 
@@ -208,12 +208,12 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
 
 ### 游戏 2：《词灵号：玩懂大模型》（TokenCraft 1.01 · 3D WebGL2 · 12 章 48 关有声闯关 + 30 位角色群像 + 142 套开源 3D 模型 + 毕业迷你大模型工坊 · MIT）
 
-**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）是一款在浏览器运行的 3D WebGL2 大模型与智能体互动学习游戏（`MIT` 协议，内嵌 `Three.js r187` 与 `MeshoptDecoder`，无需 API 密钥；在线或本地 HTTP 下按需加载外部 `.glb` 模型包与角色语音包，双击单文件在 `file://` 下亦可无错降级离线游玩）。跟随少年领航员星梭和炉膛火灵咕嘟走完 12 章有声闯关航线（共 48 场交互关卡，约 1 至 2 小时），学习者可以亲手操作 6 大类 3D 交互机关闯过 12 尊守关 Boss，并在毕业工坊训练专属迷你大模型；也可以切换到八站自由实验台用 23 张灵枢卡做单变量对照实验。可直接访问 [独立 Demo 主页](https://jiangweiken22-cmd.github.io/tokencraft/) 与 [独立开源仓库](https://github.com/jiangweiken22-cmd/tokencraft)，或打开 ArkheCamp 内置入口（[中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [12 章有声航线](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=zh-CN) · [毕业迷你大模型工坊](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?studio=1&lang=zh-CN) · [84 秒 11 镜 3D 开场电影](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=zh-CN) · [八站灵枢卡自由实验台](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&lang=zh-CN) · [夜海五兽盲测剧场](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [天工造物港与塔罗卡](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN)，同时保留 `spark-hearth.html` 路径兼容）。
+**《词灵号：玩懂大模型》**（*TokenCraft 1.01: Voyage of the Word-Ship*）是一款在浏览器运行的 3D WebGL2 大模型与智能体互动学习游戏（`MIT` 协议，内嵌 `Three.js r187` 与 `MeshoptDecoder`，无需 API 密钥；在线或本地 HTTP 下按需加载外部 `.glb` 模型包与角色语音包，双击单文件在 `file://` 下亦可无错降级离线游玩）。跟随少年领航员星梭和炉膛火灵咕嘟走完 12 章有声闯关航线（共 48 场交互关卡，约 1 至 2 小时），学习者可以亲手操作 6 大类 3D 交互机关闯过 12 尊守关 Boss，并在毕业工坊训练专属迷你大模型；也可以切换到八站自由实验台用 23 张灵枢卡做单变量对照实验。可直接访问 [独立 Demo 主页](https://arkhe-youth.github.io/tokencraft/) 与 [独立开源仓库](https://github.com/Arkhe-Youth/tokencraft)，或打开 ArkheCamp 内置入口（[中文试玩](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [English](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?lang=en) · [12 章有声航线](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=zh-CN) · [毕业迷你大模型工坊](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?studio=1&lang=zh-CN) · [84 秒 11 镜 3D 开场电影](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=zh-CN) · [八站灵枢卡自由实验台](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&lang=zh-CN) · [夜海五兽盲测剧场](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [天工造物港与塔罗卡](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN)，同时保留 `spark-hearth.html` 路径兼容）。
 
 **`TokenCraft 1.01` 官方实机与原理介绍视频（`01:48` · `60fps` · `v1.01` Release）**：
-- **桌面大屏横版（`16:9` · `1920x1080` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-16x9.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4)
-- **手机全屏竖版（`9:16` · `1080x1920` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-9x16.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4)
-- **平板与图文竖版（`3:4` · `1080x1440` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-3x4.mp4`](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)
+- **桌面大屏横版（`16:9` · `1920x1080` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-16x9.mp4`](https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4)
+- **手机全屏竖版（`9:16` · `1080x1920` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-9x16.mp4`](https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4)
+- **平板与图文竖版（`3:4` · `1080x1440` · `60fps`）**：[观看 / 下载 `tokencraft-1.01-3x4.mp4`](https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4)
 
 `TokenCraft 1.01` 核心 3D 架构与教学机制：
 - **12 章五拍有声角色闯关航线（`?campaign=1..12`，48 场交互关卡）**：完整覆盖大模型全部核心基础模块（第 1 章分词与 BPE 词表、第 2 章词向量与语义方向加减、第 3 章 RoPE 旋转位置编码与因果掩码、第 4 章 Q/K/V 多头自注意力、第 5 章残差直通高速路与层归一化及前馈网络、第 6 章预训练损失梯度下降与脏数据清洗及规模定律、第 7 章 Logits/Softmax/温度与 Top-P 核采样自回归生成、第 8 章上下文窗口/KV 缓存与混合检索增强 RAG、第 9 章指令微调 SFT 与偏好对齐 DPO 反迎合、第 10 章思维链 CoT 与可验证奖励 RLVR/GRPO 逐行验算、第 11 章工具调用 MCP 最小权限与提示词注入防御、第 12 章稀疏专家混合 MoE、知识蒸馏、INT4 离群值量化与毕业工坊）。每章遵循五拍闭环：1. 驻岛导师配合可点按 3D 教具讲原理 -> 2. 同伴角色交代操作要领 -> 3. 操作 6 大类 3D 机关连闯三小关 -> 4. 导师结合实测指标复盘 -> 5. 守关 3D Boss 三波变体实战考核。
@@ -225,19 +225,19 @@ ArkheCamp 内置 **1,060 门官方双语结构化课程**，覆盖 **7 大课程
 
 | 航线模式 / 站点 | 角色剧场、3D 交互机关、开源 3D 群像与大模型核心机制 | 内置直达试玩 |
 | :--- | :--- | :--- |
-| **12 章有声闯关航线（`?campaign=1..12`）** | 48 场交互关卡 · 五拍角色剧场 · 6 大类 3D 机关（切词激光台、三维向量弹弓、皇家词车、损失山谷铁轨矿车、木马 X 光海关闸、八塔水晶弹珠台）与 12 尊 3D Boss | [中文闯关](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=en) |
-| **毕业迷你大模型工坊（`?studio=1`）** | 语料自由混搭、模型层数与 `Top-1`/`Top-2` MoE 路由、MCP 三岗护栏、30 步双线损失曲线与现场试聊内部分词/注意力/专家路由透视 | [中文打开](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?studio=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?studio=1&lang=en) |
-| **开场电影（`84 秒 · 11 镜`）** | 四幕实时 3D 电影：信风群岛磁暴、炉火精灵咕嘟、舰桥领航员星梭与 140 册领航藏书舱 | [中文观看](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=en) |
-| **实验台第 1-3 岛（`?campaign=0`）** | 高山草海信驿（自注意力与核采样）、双生偏好灯塔（SFT / DPO 与 KL 系数）、水上藏书院（混合 RAG 与 KV 缓存跨岛水晶返还） | [第 1 岛](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&island=1&lang=zh-CN) · [第 2 岛](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&island=2&lang=zh-CN) · [第 3 岛](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&island=3&lang=zh-CN) |
-| **实验台第 4-6 岛（`?campaign=0`）** | 哥特八角钟塔（CoT 与 RLVR 逐行验算）、百工干船坞（MCP 三方验权与缺证追问）、八路水晶亭（Top-2 稀疏 MoE 与软标签蒸馏） | [第 4 岛](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&island=4&lang=zh-CN) · [第 5 岛](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&island=5&lang=zh-CN) · [第 6 岛](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?campaign=0&island=6&lang=zh-CN) |
-| **夜海古剧场与天工造物港** | 夜海风暴古剧场 5 尊巨兽新工单盲测（`?mode=clinic`）、大理石柱廊 5 槽造物铁砧与 `1200x1600` 塔罗导出（`?mode=forge`）、8 站图鉴（`?codex=1`） | [五兽剧场](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [造物港](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [原理图鉴](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN) |
+| **12 章有声闯关航线（`?campaign=1..12`）** | 48 场交互关卡 · 五拍角色剧场 · 6 大类 3D 机关（切词激光台、三维向量弹弓、皇家词车、损失山谷铁轨矿车、木马 X 光海关闸、八塔水晶弹珠台）与 12 尊 3D Boss | [中文闯关](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=1&lang=en) |
+| **毕业迷你大模型工坊（`?studio=1`）** | 语料自由混搭、模型层数与 `Top-1`/`Top-2` MoE 路由、MCP 三岗护栏、30 步双线损失曲线与现场试聊内部分词/注意力/专家路由透视 | [中文打开](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?studio=1&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?studio=1&lang=en) |
+| **开场电影（`84 秒 · 11 镜`）** | 四幕实时 3D 电影：信风群岛磁暴、炉火精灵咕嘟、舰桥领航员星梭与 140 册领航藏书舱 | [中文观看](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?cinema=1&lang=en) |
+| **实验台第 1-3 岛（`?campaign=0`）** | 高山草海信驿（自注意力与核采样）、双生偏好灯塔（SFT / DPO 与 KL 系数）、水上藏书院（混合 RAG 与 KV 缓存跨岛水晶返还） | [第 1 岛](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&island=1&lang=zh-CN) · [第 2 岛](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&island=2&lang=zh-CN) · [第 3 岛](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&island=3&lang=zh-CN) |
+| **实验台第 4-6 岛（`?campaign=0`）** | 哥特八角钟塔（CoT 与 RLVR 逐行验算）、百工干船坞（MCP 三方验权与缺证追问）、八路水晶亭（Top-2 稀疏 MoE 与软标签蒸馏） | [第 4 岛](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&island=4&lang=zh-CN) · [第 5 岛](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&island=5&lang=zh-CN) · [第 6 岛](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?campaign=0&island=6&lang=zh-CN) |
+| **夜海古剧场与天工造物港** | 夜海风暴古剧场 5 尊巨兽新工单盲测（`?mode=clinic`）、大理石柱廊 5 槽造物铁砧与 `1200x1600` 塔罗导出（`?mode=forge`）、8 站图鉴（`?codex=1`） | [五兽剧场](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?mode=clinic&lang=zh-CN) · [造物港](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?mode=forge&lang=zh-CN) · [原理图鉴](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?codex=1&lang=zh-CN) |
 
 #### 已上线游戏对比（更多游戏持续开发中）
 
 | 知识小游戏 | 形态与技术栈 | 单局时长 | 最适合的学习重点 | 在线试玩 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Transformer 王国大冒险** | 2D 16-bit 像素闯关，5 大独立世界（单文件离线 HTML，`MIT`） | 15-30 分钟（分关卡） | 逐项拆解 Transformer 推理底层机制：BPE 分词与词向量、RoPE 旋转位置编码、多头注意力与因果遮罩、残差/RMSNorm/KV-Cache GQA、温度与 `Top-p` 投机解码 | [中文试玩](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/transformer-kingdom.html?lang=en) |
-| **词灵号：玩懂大模型（TokenCraft 1.01）** | 3D WebGL2 有声角色闯关与因果实验台：12 章 48 关五拍剧场、30 位奇幻角色、142 套开源 3D 模型与 `34,275+` Blender 烘焙部件、168 条带 12Hz 口型同步语音、6 类 3D 机关、迷你大模型工坊与 23 张灵枢卡（`Three.js r187` + `Meshopt`，`MIT`） | 5-30 分钟（单章/单岛）或 1-2 小时（12 章全通） | 覆盖大模型与智能体全栈 12 大模块（分词、词向量、RoPE、多头注意力、残差/FFN、预训练梯度下降、核采样、KV 缓存与 RAG、SFT/DPO、CoT/RLVR、MCP 安全与注入防御、MoE/蒸馏/INT4 量化）、30 步训练双线曲线与 `9-11` / `12-15` / `16+` PyTorch 代码对照 | [独立 Demo](https://jiangweiken22-cmd.github.io/tokencraft/) · [内置中文](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [EN](https://jiangweiken22-cmd.github.io/arkhe-camp/tokencraft.html?lang=en) · [独立仓库](https://github.com/jiangweiken22-cmd/tokencraft) · `01:48` `60fps` 视频：[16:9](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [9:16](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [3:4](https://github.com/jiangweiken22-cmd/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4) |
+| **Transformer 王国大冒险** | 2D 16-bit 像素闯关，5 大独立世界（单文件离线 HTML，`MIT`） | 15-30 分钟（分关卡） | 逐项拆解 Transformer 推理底层机制：BPE 分词与词向量、RoPE 旋转位置编码、多头注意力与因果遮罩、残差/RMSNorm/KV-Cache GQA、温度与 `Top-p` 投机解码 | [中文试玩](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/transformer-kingdom.html?lang=en) |
+| **词灵号：玩懂大模型（TokenCraft 1.01）** | 3D WebGL2 有声角色闯关与因果实验台：12 章 48 关五拍剧场、30 位奇幻角色、142 套开源 3D 模型与 `34,275+` Blender 烘焙部件、168 条带 12Hz 口型同步语音、6 类 3D 机关、迷你大模型工坊与 23 张灵枢卡（`Three.js r187` + `Meshopt`，`MIT`） | 5-30 分钟（单章/单岛）或 1-2 小时（12 章全通） | 覆盖大模型与智能体全栈 12 大模块（分词、词向量、RoPE、多头注意力、残差/FFN、预训练梯度下降、核采样、KV 缓存与 RAG、SFT/DPO、CoT/RLVR、MCP 安全与注入防御、MoE/蒸馏/INT4 量化）、30 步训练双线曲线与 `9-11` / `12-15` / `16+` PyTorch 代码对照 | [独立 Demo](https://arkhe-youth.github.io/tokencraft/) · [内置中文](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?lang=zh-CN) · [EN](https://arkhe-youth.github.io/arkhe-camp/tokencraft.html?lang=en) · [独立仓库](https://github.com/Arkhe-Youth/tokencraft) · `01:48` `60fps` 视频：[16:9](https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-16x9.mp4) / [9:16](https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-9x16.mp4) / [3:4](https://github.com/Arkhe-Youth/tokencraft/releases/download/v1.01/tokencraft-1.01-3x4.mp4) |
 | **更多社区互动学习游戏** | 零安装单文件离线 HTML（`MIT`，中英双语） | 模块化短局 | 持续扩展多模态系统、评测基准与商业推演仿真等游戏化主题 | 正在持续研发并陆续上线 |
 
 #### TokenCraft 1.01 3D 实机画面图集
@@ -512,12 +512,12 @@ python3 contracts/tools/scan_secrets.py
 
 ## 视频在线观看与下载
 
-- **在线双语视频播放页（GitHub Pages）**：<https://jiangweiken22-cmd.github.io/arkhe-camp/>
-  - 中文功能演示（`07:30` · `1080p`）：<https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=zh>
-  - 英文功能演示（`07:55` · `1080p`）：<https://jiangweiken22-cmd.github.io/arkhe-camp/?lang=en>
-- **Release 视频文件下载（[`v1.0.0`](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/tag/v1.0.0)）**：
-  - 中文 1080p MP4（`07:30` · `69 MB`）：[`ArkheCamp-Overview-ZH.mp4`](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-ZH.mp4)
-  - 英文 1080p MP4（`07:55` · `88 MB`）：[`ArkheCamp-Overview-EN.mp4`](https://github.com/jiangweiken22-cmd/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-EN.mp4)
+- **在线双语视频播放页（GitHub Pages）**：<https://arkhe-youth.github.io/arkhe-camp/>
+  - 中文功能演示（`07:30` · `1080p`）：<https://arkhe-youth.github.io/arkhe-camp/?lang=zh>
+  - 英文功能演示（`07:55` · `1080p`）：<https://arkhe-youth.github.io/arkhe-camp/?lang=en>
+- **Release 视频文件下载（[`v1.0.0`](https://github.com/Arkhe-Youth/arkhe-camp/releases/tag/v1.0.0)）**：
+  - 中文 1080p MP4（`07:30` · `69 MB`）：[`ArkheCamp-Overview-ZH.mp4`](https://github.com/Arkhe-Youth/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-ZH.mp4)
+  - 英文 1080p MP4（`07:55` · `88 MB`）：[`ArkheCamp-Overview-EN.mp4`](https://github.com/Arkhe-Youth/arkhe-camp/releases/download/v1.0.0/ArkheCamp-Overview-EN.mp4)
 
 ---
 
@@ -532,9 +532,9 @@ python3 contracts/tools/scan_secrets.py
 
 | 项目 | 功能范围 | 适用对象 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [**源策 · ArkheOS**](https://github.com/jiangweiken22-cmd/arkhe-os) | 多顾问商业推演、否决规则、实时白板与语音投票、12 个多币种财务测算与谈判推演工具 | 创业者、OPC 独立经营者、小团队、跨境顾问 | MIT |
-| [**源点少年 · ArkheCamp**](https://github.com/jiangweiken22-cmd/arkhe-camp) *（本仓库）* | 开源 AI 学习社区：因材施教课程（1,060+ 门）、9 个零 API 实验室、持续更新的 2D/3D 学习游戏、DeepTutor、OpenMAIC 与幕后高校导师及投资伙伴支持 | 非专业开发者、跨行业创业者、孵化营青少年（`9-18` 岁）、`18+` 远程成人学习者与 OPC 创业者 | MIT + CC-BY-4.0 |
-| [**源创 · ArkheCoplay**](https://github.com/jiangweiken22-cmd/arkhe-coplay) | 独立游戏与微应用作品发行流程：开发 -> 上架 -> 月度订阅试玩试用 -> 流量共享与流量红利 -> 众创众筹众付 -> IP 打造 -> 跨界联名变现 -> 迭代裂变与新开发者 | 独立游戏与微应用开发者、试玩用户、共创协作者、合作品牌方 | MIT |
+| [**源策 · ArkheOS**](https://github.com/Arkhe-Youth/arkhe-os) | 多顾问商业推演、否决规则、实时白板与语音投票、12 个多币种财务测算与谈判推演工具 | 创业者、OPC 独立经营者、小团队、跨境顾问 | MIT |
+| [**源点少年 · ArkheCamp**](https://github.com/Arkhe-Youth/arkhe-camp) *（本仓库）* | 开源 AI 学习社区：因材施教课程（1,060+ 门）、9 个零 API 实验室、持续更新的 2D/3D 学习游戏、DeepTutor、OpenMAIC 与幕后高校导师及投资伙伴支持 | 非专业开发者、跨行业创业者、孵化营青少年（`9-18` 岁）、`18+` 远程成人学习者与 OPC 创业者 | MIT + CC-BY-4.0 |
+| [**源创 · ArkheCoplay**](https://github.com/Arkhe-Youth/arkhe-coplay) | 独立游戏与微应用作品发行流程：开发 -> 上架 -> 月度订阅试玩试用 -> 流量共享与流量红利 -> 众创众筹众付 -> IP 打造 -> 跨界联名变现 -> 迭代裂变与新开发者 | 独立游戏与微应用开发者、试玩用户、共创协作者、合作品牌方 | MIT |
 
 ---
 
